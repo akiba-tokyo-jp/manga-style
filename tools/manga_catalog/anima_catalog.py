@@ -119,12 +119,16 @@ def add_to_export(stage,rows,store,main,write,image_records):
     index=json.loads((stage/'_public/catalogue.json').read_text(encoding='utf-8'))
     routes=json.loads((stage/'_data/routes.json').read_text(encoding='utf-8'))
     require(not any(row['id'] in routes['visible'] for row in rows),'Anima/GPT identifier collision')
-    old_visible=list(routes['visible'])
+    old_visible=list(routes.get('model_visible',{}).get('gpt-image',routes['visible']))
     anima_roots=list(routes['roots'])
     anima_roots.extend(sid for sid in EXTRA_CATEGORIES if any(row['category']==sid for row in rows))
-    routes['model_roots']={'gpt-image':list(routes['roots']),MODEL:anima_roots}
+    model_roots=dict(routes.get('model_roots') or {'gpt-image':list(routes['roots'])})
+    model_roots[MODEL]=anima_roots
+    routes['model_roots']=model_roots
     index['model_roots']=copy.deepcopy(routes['model_roots'])
-    index['category_labels']={MODEL:{sid:EXTRA_CATEGORIES[sid] for sid in anima_roots if sid in EXTRA_CATEGORIES}}
+    category_labels=dict(index.get('category_labels') or {})
+    category_labels[MODEL]={sid:EXTRA_CATEGORIES[sid] for sid in anima_roots if sid in EXTRA_CATEGORIES}
+    index['category_labels']=category_labels
     def category_title(sid,lang):return EXTRA_CATEGORIES[sid][lang] if sid in EXTRA_CATEGORIES else store.title(sid,lang)
     def image_url(row,key,sample=None):return main.SITE_ORIGIN+'/files/'+MODEL+'/'+row['id']+'/'+(row['sample'] if sample is None else sample)[key]
     def context(lang,path,title):
@@ -174,7 +178,9 @@ def add_to_export(stage,rows,store,main,write,image_records):
         index['records'].append({'id':sid,'model':MODEL,'level':3,'chain':[root,sid],'look_group':False,'features':row['features'],'labels':labels})
     write('_public/catalogue.json',index)
     routes['visible']+= [r['id'] for r in rows]
-    routes['model_visible']={'gpt-image':old_visible,MODEL:[r['id'] for r in rows]}
+    model_visible=dict(routes.get('model_visible') or {'gpt-image':old_visible})
+    model_visible[MODEL]=[r['id'] for r in rows]
+    routes['model_visible']=model_visible
     routes['health']['anima_styles']=len(rows)
     routes['empty']={'ja':'<section class="model-empty"><h2>この絵柄の Anima 見本は未登録です</h2></section>',
                      'en':'<section class="model-empty"><h2>No Anima example is registered for this style.</h2></section>'}

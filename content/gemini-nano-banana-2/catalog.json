@@ -1,0 +1,1133 @@
+{
+  "schema": 2,
+  "repository": "akiba-tokyo-jp/manga-style",
+  "bundles": [
+    {
+      "tag": "gemini-initial-001",
+      "asset": "gemini-initial-001.zip",
+      "sha256": "a2771b0e4f156dd13e4a42ad056b3cb23cbae69337787d6ecd57f0af46b89747"
+    }
+  ],
+  "entries": [
+    {
+      "id": "gemini-shonen-clean-gpen-mono",
+      "category": "shonen",
+      "title": {
+        "ja": "余白を活かした現代Gペン少年線",
+        "en": "Restrained contemporary shonen G-pen ink"
+      },
+      "summary": {
+        "ja": "強弱の効いたGペン主線と黒ベタのメリハリを効かせつつ、肌の白さと背景の余白を残した現代週刊少年漫画調のモノクロ描法。",
+        "en": "Contemporary weekly shonen monochrome ink balancing crisp variable-weight G-pen contours and bold black hair fills with clean unshaded skin and open white space."
+      },
+      "features": {
+        "expression": [
+          "mono"
+        ],
+        "line": [
+          "thin"
+        ],
+        "proportion": [
+          "standard"
+        ],
+        "finish": [
+          "tone"
+        ]
+      },
+      "prompt": {
+        "en": "Authentic contemporary Japanese shonen manga monochrome ink drawing, pure black G-pen ink on flat white paper, zero color, zero painterly shading, zero airbrush gradients, zero 3D lighting. Clean crisp variable-weight G-pen outlines, uncluttered faces with sharp medium-sized expressive eyes, minimal short nose line, simple clean mouth, pure white unshaded skin with no cheek hatching. Bold selective solid black fills only on dark hair masses and small clothing accents, minimal sparse flat halftone screentone limited to small shadow patches, very few decisive folds on clothes. Generous open white paper space and a sparse minimal background sketched with only a few thin window-frame lines. Flat 2D Japanese weekly magazine manga line economy, no over-detailing, no panel borders, no speech bubbles, no text, no sound effects, no signature."
+      },
+      "model_version": "nano-banana-2",
+      "version": 1,
+      "updated_at": "2026-12-06T00:55:00Z",
+      "references": [
+        {
+          "title": "少年ジャンプ+ 公式連載一覧",
+          "url": "https://shonenjumpplus.com/series"
+        }
+      ],
+      "limitations": {
+        "ja": "複数コマ連続時の同一人物維持や激しいアクション構図での再現性は未検証。純白キャンバス指定を省くとわずかに生成紙調が乗ることがある。",
+        "en": "Character consistency across multi-panel sequences and extreme action poses are untested; omitting explicit neutral white canvas guidance can introduce subtle paper tint."
+      },
+      "samples": [
+        {
+          "role": "mixed-gender",
+          "file": "cbc2f0a397e8bb5649ca49fb979f77458b72d90f80eb2926ed161dd06bcdd3f4.jpg",
+          "sha256": "cbc2f0a397e8bb5649ca49fb979f77458b72d90f80eb2926ed161dd06bcdd3f4",
+          "width": 1024,
+          "height": 1024,
+          "thumb": "fba8c724b0062156b45ef2242008b4b2c75b3c3d074dcd83c57ae3095b06a7b3.jpg",
+          "thumb_sha256": "fba8c724b0062156b45ef2242008b4b2c75b3c3d074dcd83c57ae3095b06a7b3",
+          "prompt": {
+            "en": "Single continuous scene framed from the waist up: an original sixteen-year-old Japanese high school boy with messy short black hair in an open school blazer over a white shirt stands on the left of a sunlit school corridor beside an original sixteen-year-old girl with a neat dark shoulder-length bob and a cardigan on the right, both turning slightly toward each other in casual conversation with natural relaxed expressions. Authentic contemporary Japanese shonen manga monochrome ink drawing, pure black G-pen ink on flat white paper, zero color, zero painterly shading, zero airbrush gradients, zero 3D lighting. Clean crisp variable-weight G-pen outlines, uncluttered faces with sharp medium-sized expressive eyes, minimal short nose line, simple clean mouth, pure white unshaded skin with no cheek hatching. Bold selective solid black fills only on dark hair masses and small clothing accents, minimal sparse flat halftone screentone limited to small shadow patches, very few decisive folds on clothes. Generous open white paper space and a sparse minimal background sketched with only a few thin window-frame lines. Flat 2D Japanese weekly magazine manga line economy, no over-detailing, no panel borders, no speech bubbles, no text, no sound effects, no signature."
+          },
+          "native_job_id": "99fa37d9-0d9a-49a0-a084-24cbb5f1966d",
+          "requested_settings": {
+            "model": "nano-banana-2",
+            "aspect_ratio": "square",
+            "negative_prompt": null,
+            "references_used": [],
+            "source_images_used": []
+          },
+          "reported_settings": {
+            "model": "nano-banana-2",
+            "provider": "antigravity",
+            "mode": "text2img",
+            "native_job_id": "99fa37d9-0d9a-49a0-a084-24cbb5f1966d"
+          },
+          "visual_review": {
+            "status": "self-reviewed",
+            "sha256": "cbc2f0a397e8bb5649ca49fb979f77458b72d90f80eb2926ed161dd06bcdd3f4",
+            "observation": {
+              "ja": "男女高校生2名の廊下会話構図。純白背景・黒ベタ髪・控えめなトーンで週刊少年誌らしい省線と視線の一致を確認。テキスト・枠線なし。",
+              "en": "Two high school students conversing in a corridor. Crisp black-and-white separation, bold black hair fills, restrained folds, aligned gaze, and no stray text or borders."
+            }
+          }
+        },
+        {
+          "role": "showcase",
+          "file": "c717f5e31e5d51b60d481b774527b1a96ba6b43c71d368a4d9d6587481c74ccf.jpg",
+          "sha256": "c717f5e31e5d51b60d481b774527b1a96ba6b43c71d368a4d9d6587481c74ccf",
+          "width": 1024,
+          "height": 1024,
+          "thumb": "abcdf0315eca294f4e0a5feeac961f5a63e7348d34b4c9b02c9fd495c73865dd.jpg",
+          "thumb_sha256": "abcdf0315eca294f4e0a5feeac961f5a63e7348d34b4c9b02c9fd495c73865dd",
+          "prompt": {
+            "en": "Single dynamic three-quarter waist-up shot rendered on a strictly neutral pure white #FFFFFF digital canvas with zero ivory or cream tint and zero paper grain: an original sixteen-year-old Japanese high school boy with messy short black hair and an open school blazer over a white shirt turns briskly over his shoulder in a sunlit corridor with both hands relaxed at his sides, looking toward the viewer with a confident lively smirk. Authentic contemporary Japanese shonen manga monochrome ink drawing, pure black G-pen ink on flat white paper, zero color, zero painterly shading, zero airbrush gradients, zero 3D lighting. Clean crisp variable-weight G-pen outlines, uncluttered faces with sharp medium-sized expressive eyes, minimal short nose line, simple clean mouth, pure white unshaded skin with no cheek hatching. Bold selective solid black fills only on dark hair masses and small clothing accents, minimal sparse flat halftone screentone limited to small shadow patches, very few decisive folds on clothes. Generous open white paper space and a sparse minimal background sketched with only a few thin window-frame lines. Flat 2D Japanese weekly magazine manga line economy, no over-detailing, no panel borders, no speech bubbles, no text, no sound effects, no signature."
+          },
+          "native_job_id": "b52714c8-5300-4939-b5e3-d71f1ef3403b",
+          "requested_settings": {
+            "model": "nano-banana-2",
+            "aspect_ratio": "square",
+            "negative_prompt": null,
+            "references_used": [],
+            "source_images_used": []
+          },
+          "reported_settings": {
+            "model": "nano-banana-2",
+            "provider": "antigravity",
+            "mode": "text2img",
+            "native_job_id": "b52714c8-5300-4939-b5e3-d71f1ef3403b"
+          },
+          "visual_review": {
+            "status": "self-reviewed",
+            "sha256": "c717f5e31e5d51b60d481b774527b1a96ba6b43c71d368a4d9d6587481c74ccf",
+            "observation": {
+              "ja": "振り返り構図の少年単独見本。純白背景で紙調のにじみがなく、両手・表情・ブレザーの簡潔なシワ表現が安定。",
+              "en": "Three-quarter over-the-shoulder solo sample on neutral pure white background with clean G-pen contours, coherent hands and expression, and minimal corridor lines."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "gemini-shojo-airy-marupen-mono",
+      "category": "shojo",
+      "title": {
+        "ja": "繊細丸ペンと白余白の現代少女モノクロ",
+        "en": "Delicate contemporary shojo maru-pen monochrome"
+      },
+      "summary": {
+        "ja": "細い丸ペン主線と白抜きを残した軽やかな髪表現、過度な装飾を省いた澄んだ瞳と広い余白で仕上げる現代少女漫画調のモノクロ描法。",
+        "en": "Contemporary shojo monochrome using delicate fine maru-pen lines, airy light-filled hair strands, luminous clear eyes, and abundant uncluttered white space."
+      },
+      "features": {
+        "expression": [
+          "mono"
+        ],
+        "line": [
+          "thin"
+        ],
+        "proportion": [
+          "standard"
+        ],
+        "finish": [
+          "tone"
+        ]
+      },
+      "prompt": {
+        "en": "Authentic contemporary Japanese shojo manga monochrome ink drawing, pure black fine maru-pen ink on flat white paper, zero color, zero painterly shading, zero heavy black shadows, zero 3D lighting. Delicate fine uniform-leaning pen outlines, slender graceful neck and hands, luminous clear eyes with delicate upper eyelashes and crisp small white highlights, very thin minimal nose bridge and soft small lips, clean unshaded white skin. Hair rendered in light airy fine ink strands with plenty of white space, minimal pale flat screentone accents kept very light and sparse, simple light clothing folds. Abundant open white paper background with only faint minimal window lines, zero sparkles, zero decorative clutter, zero over-detailing. Flat 2D Japanese shojo magazine line economy, no panel borders, no speech bubbles, no text, no sound effects, no signature."
+      },
+      "model_version": "nano-banana-2",
+      "version": 1,
+      "updated_at": "2026-12-06T00:55:00Z",
+      "references": [
+        {
+          "title": "花とゆめ 公式作品一覧",
+          "url": "https://www.hanayume.com/"
+        }
+      ],
+      "limitations": {
+        "ja": "装飾効果や花背景を加えた華やかな見開き表現への拡張は未検証。人物全身や背景密度が高い場面では線の細さが崩れる場合がある。",
+        "en": "Decorative floral spreads and dense backgrounds are untested; very fine line weights can vary in full-body or crowded scenes."
+      },
+      "samples": [
+        {
+          "role": "mixed-gender",
+          "file": "4c6cd91ade6cb505dd2f5b445af6073bef84e12f10266ed2bf10e2edb6177323.jpg",
+          "sha256": "4c6cd91ade6cb505dd2f5b445af6073bef84e12f10266ed2bf10e2edb6177323",
+          "width": 1024,
+          "height": 1024,
+          "thumb": "927b2a4a08af229099e7b6192f12b5bc89b7ca0eb3180c9b577bb98ad1f45961.jpg",
+          "thumb_sha256": "927b2a4a08af229099e7b6192f12b5bc89b7ca0eb3180c9b577bb98ad1f45961",
+          "prompt": {
+            "en": "Single continuous scene framed from the waist up: an original sixteen-year-old Japanese high school girl with soft dark hair tucked behind one ear in a light sweater stands on the left near a quiet classroom window, while an original seventeen-year-old boy with slightly long clean-cut bangs in a crisp button-down shirt stands slightly behind her on the right, both exchanging a gentle quiet glance. Authentic contemporary Japanese shojo manga monochrome ink drawing, pure black fine maru-pen ink on flat white paper, zero color, zero painterly shading, zero heavy black shadows, zero 3D lighting. Delicate fine uniform-leaning pen outlines, slender graceful neck and hands, luminous clear eyes with delicate upper eyelashes and crisp small white highlights, very thin minimal nose bridge and soft small lips, clean unshaded white skin. Hair rendered in light airy fine ink strands with plenty of white space, minimal pale flat screentone accents kept very light and sparse, simple light clothing folds. Abundant open white paper background with only faint minimal window lines, zero sparkles, zero decorative clutter, zero over-detailing. Flat 2D Japanese shojo magazine line economy, no panel borders, no speech bubbles, no text, no sound effects, no signature."
+          },
+          "native_job_id": "d9b0a2e0-faa3-494b-9c44-f6231420c3d8",
+          "requested_settings": {
+            "model": "nano-banana-2",
+            "aspect_ratio": "square",
+            "negative_prompt": null,
+            "references_used": [],
+            "source_images_used": []
+          },
+          "reported_settings": {
+            "model": "nano-banana-2",
+            "provider": "antigravity",
+            "mode": "text2img",
+            "native_job_id": "d9b0a2e0-faa3-494b-9c44-f6231420c3d8"
+          },
+          "visual_review": {
+            "status": "self-reviewed",
+            "sha256": "4c6cd91ade6cb505dd2f5b445af6073bef84e12f10266ed2bf10e2edb6177323",
+            "observation": {
+              "ja": "窓辺の男女視線交換構図。繊細な線幅・透き通る瞳・落ち着いた黒と淡いトーンの配分を確認。装飾過多・文字なし。",
+              "en": "Quiet windowside two-shot showing fine maru-pen contours, delicate eyelashes, balanced hair strands, subtle screentone, and generous white negative space."
+            }
+          }
+        },
+        {
+          "role": "showcase",
+          "file": "480654350c795e46615618ca84eec1a4a3a71f96e6ebd7011778a8a3860817e7.jpg",
+          "sha256": "480654350c795e46615618ca84eec1a4a3a71f96e6ebd7011778a8a3860817e7",
+          "width": 1024,
+          "height": 1024,
+          "thumb": "90374b9f88fbb2a619c30b552f710b26393cb3f00b61ae0b10fa7dedd3042619.jpg",
+          "thumb_sha256": "90374b9f88fbb2a619c30b552f710b26393cb3f00b61ae0b10fa7dedd3042619",
+          "prompt": {
+            "en": "Single close waist-up portrait: an original sixteen-year-old Japanese high school girl with soft dark hair gently lifted by a breeze stands beside an open classroom window in a light knit cardigan, looking slightly back toward the viewer with a quiet wistful half-smile, one delicate hand resting lightly near her collarbone. Authentic contemporary Japanese shojo manga monochrome ink drawing, pure black fine maru-pen ink on flat white paper, zero color, zero painterly shading, zero heavy black shadows, zero 3D lighting. Delicate fine uniform-leaning pen outlines, slender graceful neck and hands, luminous clear eyes with delicate upper eyelashes and crisp small white highlights, very thin minimal nose bridge and soft small lips, clean unshaded white skin. Hair rendered in light airy fine ink strands with plenty of white space, minimal pale flat screentone accents kept very light and sparse, simple light clothing folds. Abundant open white paper background with only faint minimal window lines, zero sparkles, zero decorative clutter, zero over-detailing. Flat 2D Japanese shojo magazine line economy, no panel borders, no speech bubbles, no text, no sound effects, no signature."
+          },
+          "native_job_id": "62dbc830-9b6f-480d-be27-1c94f84c07cf",
+          "requested_settings": {
+            "model": "nano-banana-2",
+            "aspect_ratio": "square",
+            "negative_prompt": null,
+            "references_used": [],
+            "source_images_used": []
+          },
+          "reported_settings": {
+            "model": "nano-banana-2",
+            "provider": "antigravity",
+            "mode": "text2img",
+            "native_job_id": "62dbc830-9b6f-480d-be27-1c94f84c07cf"
+          },
+          "visual_review": {
+            "status": "self-reviewed",
+            "sha256": "480654350c795e46615618ca84eec1a4a3a71f96e6ebd7011778a8a3860817e7",
+            "observation": {
+              "ja": "鎖骨に手を添える少女単独見本。純白背景、自然な指先、風になびく繊細な髪線と控えめな網点トーンを確認。",
+              "en": "Close waist-up portrait with delicate hand gesture near collarbone, neutral pure white paper ground, airy hair linework, and restrained screentone."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "gemini-seinen-drypen-everyday-mono",
+      "category": "seinen",
+      "title": {
+        "ja": "乾いた細ペンの日常青年モノクロ",
+        "en": "Dry-pen everyday contemporary seinen monochrome"
+      },
+      "summary": {
+        "ja": "7頭身前後の現実的な人体バランスと乾いた細ペン主線、最小限の黒ベタと静かなトーンで日常会話の空気を描く現代青年漫画調。",
+        "en": "Grounded slice-of-life seinen monochrome with realistic 7-head proportions, slightly dry fine pen outlines, selective black accents, and quiet sparse screentone."
+      },
+      "features": {
+        "expression": [
+          "mono"
+        ],
+        "line": [
+          "thin"
+        ],
+        "proportion": [
+          "realistic"
+        ],
+        "finish": [
+          "tone"
+        ]
+      },
+      "prompt": {
+        "en": "Authentic contemporary Japanese seinen manga monochrome ink drawing, dry black pen ink on flat white paper, zero color, zero painterly gray washes, zero 3D lighting, zero photorealistic rendering. Slightly dry hand-drawn fine pen outlines, realistic 7-head human proportions, grounded naturalistic facial structure with modestly sized eyes, natural nose and ears, clean unshaded white skin with minimal sparse ink lines. Selective solid black ink fills on hair and dark accents, very restrained sparse flat halftone screentone limited to small quiet shadow areas, economical clothing folds. Open uncluttered white space in the background with only a few minimal counter and shelf ink lines, zero over-detailing, no heavy crosshatching, no panel borders, no speech bubbles, no text, no sound effects, no signature."
+      },
+      "model_version": "nano-banana-2",
+      "version": 1,
+      "updated_at": "2026-12-06T00:55:00Z",
+      "references": [
+        {
+          "title": "ビッグコミックBROS.NET",
+          "url": "https://bigcomicbros.net/"
+        }
+      ],
+      "limitations": {
+        "ja": "複雑な室内小物や密集背景では描き込み過多になりやすい。純白キャンバス指定を入れないと紙色の黄みが出ることがある。",
+        "en": "Complex cluttered interiors can trigger over-detailing; explicit pure white #FFFFFF canvas wording helps prevent warm paper tint."
+      },
+      "samples": [
+        {
+          "role": "mixed-gender",
+          "file": "6c31aef5febe2eef9255fbdcbf5881df94d7422f7cef969ec85e77c9d38e4af0.jpg",
+          "sha256": "6c31aef5febe2eef9255fbdcbf5881df94d7422f7cef969ec85e77c9d38e4af0",
+          "width": 1024,
+          "height": 1024,
+          "thumb": "130e5808c36c08bfd6667a81cab7600e5da6c730d644c423115c604e03334096.jpg",
+          "thumb_sha256": "130e5808c36c08bfd6667a81cab7600e5da6c730d644c423115c604e03334096",
+          "prompt": {
+            "en": "Single continuous scene framed from the waist up: an original twenty-eight-year-old Japanese office man with slightly tousled dark hair and a loosened necktie over a plain dress shirt sits on the left at a quiet neighborhood counter beside an original twenty-seven-year-old woman with tied-back dark hair in a simple cardigan on the right, both talking quietly with understated tired smiles. Authentic contemporary Japanese seinen manga monochrome ink drawing, dry black pen ink on flat white paper, zero color, zero painterly gray washes, zero 3D lighting, zero photorealistic rendering. Slightly dry hand-drawn fine pen outlines, realistic 7-head human proportions, grounded naturalistic facial structure with modestly sized eyes, natural nose and ears, clean unshaded white skin with minimal sparse ink lines. Selective solid black ink fills on hair and dark accents, very restrained sparse flat halftone screentone limited to small quiet shadow areas, economical clothing folds. Open uncluttered white space in the background with only a few minimal counter and shelf ink lines, zero over-detailing, no heavy crosshatching, no panel borders, no speech bubbles, no text, no sound effects, no signature."
+          },
+          "native_job_id": "57658a31-fc02-44e5-8e7f-6ef42a5a77c9",
+          "requested_settings": {
+            "model": "nano-banana-2",
+            "aspect_ratio": "square",
+            "negative_prompt": null,
+            "references_used": [],
+            "source_images_used": []
+          },
+          "reported_settings": {
+            "model": "nano-banana-2",
+            "provider": "antigravity",
+            "mode": "text2img",
+            "native_job_id": "57658a31-fc02-44e5-8e7f-6ef42a5a77c9"
+          },
+          "visual_review": {
+            "status": "self-reviewed",
+            "sha256": "6c31aef5febe2eef9255fbdcbf5881df94d7422f7cef969ec85e77c9d38e4af0",
+            "observation": {
+              "ja": "カウンター越しの社会人男女見本。自然な顔立ちと控えめな笑顔、乾いたペンタッチと余白の静けさを確認。",
+              "en": "Two adults talking quietly at a neighborhood counter; naturalistic proportions, dry pen contours, selective black hair and tie fills, and uncluttered monochrome space."
+            }
+          }
+        },
+        {
+          "role": "showcase",
+          "file": "259002814a13c2250eaa524208690be03d4c738784eea130c7a0adf001d8d93f.jpg",
+          "sha256": "259002814a13c2250eaa524208690be03d4c738784eea130c7a0adf001d8d93f",
+          "width": 1024,
+          "height": 1024,
+          "thumb": "83a645ed368e528ea2f49ace9b6239799f5a926fd2e4105a957f6cd3475b996d.jpg",
+          "thumb_sha256": "83a645ed368e528ea2f49ace9b6239799f5a926fd2e4105a957f6cd3475b996d",
+          "prompt": {
+            "en": "Single quiet waist-up three-quarter shot rendered on a strictly neutral pure white #FFFFFF digital canvas with zero ivory or cream tint and zero paper texture: an original twenty-eight-year-old Japanese office man with slightly tousled dark hair and a loosened dark necktie over a plain white dress shirt stands beside a minimalist cafe counter, one hand resting calmly in his trouser pocket and the other lightly holding a clean simple ceramic cup, gazing off-frame in thoughtful silence. Authentic contemporary Japanese seinen manga monochrome ink drawing, dry black pen ink on flat white paper, zero color, zero painterly gray washes, zero 3D lighting, zero photorealistic rendering. Slightly dry hand-drawn fine pen outlines, realistic 7-head human proportions, grounded naturalistic facial structure with modestly sized eyes, natural nose and ears, clean unshaded white skin with minimal sparse ink lines. Selective solid black ink fills on hair and dark accents, very restrained sparse flat halftone screentone limited to small quiet shadow areas, economical clothing folds. Open uncluttered white space in the background with only a few minimal counter and shelf ink lines, zero over-detailing, no heavy crosshatching, no panel borders, no speech bubbles, no text, no sound effects, no signature."
+          },
+          "native_job_id": "37c8e7ba-7620-4d4c-a105-3ebced21f415",
+          "requested_settings": {
+            "model": "nano-banana-2",
+            "aspect_ratio": "square",
+            "negative_prompt": null,
+            "references_used": [],
+            "source_images_used": []
+          },
+          "reported_settings": {
+            "model": "nano-banana-2",
+            "provider": "antigravity",
+            "mode": "text2img",
+            "native_job_id": "37c8e7ba-7620-4d4c-a105-3ebced21f415"
+          },
+          "visual_review": {
+            "status": "self-reviewed",
+            "sha256": "259002814a13c2250eaa524208690be03d4c738784eea130c7a0adf001d8d93f",
+            "observation": {
+              "ja": "カップを持つ青年男性の単独見本。黄みや紙粒のない純白背景で、シャツの自然なシワと落ち着いた三分の二角度の視線を確認。",
+              "en": "Quiet three-quarter solo study on strictly neutral pure white canvas with clean shirt folds, natural face, readable cup grip, and minimal counter contours."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "gemini-josei-minimal-ink-mono",
+      "category": "josei",
+      "title": {
+        "ja": "余白と細描線の都会派女性モノクロ",
+        "en": "Urban minimalist fine-line josei monochrome"
+      },
+      "summary": {
+        "ja": "7.5頭身寄りのすっきりした大人体型と硬質な細線、ファッション輪郭を引き立てる広い白余白で構成する都会派女性漫画調のモノクロ描法。",
+        "en": "Chic urban josei monochrome featuring slender 7.5-head adult proportions, crisp fine technical-pen outlines, tailored silhouettes, and stark white negative space."
+      },
+      "features": {
+        "expression": [
+          "mono"
+        ],
+        "line": [
+          "thin"
+        ],
+        "proportion": [
+          "realistic"
+        ],
+        "finish": [
+          "tone"
+        ]
+      },
+      "prompt": {
+        "en": "Authentic contemporary Japanese josei manga monochrome ink drawing, pure black crisp fine technical-pen ink on neutral pure white #FFFFFF digital canvas with zero ivory tint and zero paper texture, zero color, zero painterly shading, zero 3D lighting. Clean minimalist slender 7.5-head adult proportions, understated chic urban faces with calm almond-shaped eyes, fine neat eyelashes, refined straight nose line, subtle unshaded lips, pure white unshaded skin. Light sparse ink lines for hair with selective clean dark ink accents, minimal flat pale gray halftone screentone limited to small modern clothing shadows, crisp minimal fashion silhouettes. Generous stark white negative space with only a few minimal cafe architectural lines, zero sparkles, zero romantic clutter, zero over-detailing, no panel borders, no speech bubbles, no text, no sound effects, no signature."
+      },
+      "model_version": "nano-banana-2",
+      "version": 1,
+      "updated_at": "2026-12-06T00:55:00Z",
+      "references": [
+        {
+          "title": "FEEL web 公式作品一覧",
+          "url": "https://feelweb.jp/"
+        }
+      ],
+      "limitations": {
+        "ja": "コメディ寄りの崩し表情や激しい感情表現では線が硬くなりやすい。小道具が多い構図ではファッション誌挿絵寄りになることがある。",
+        "en": "Comedic distortion or intense emotional breakdowns can look overly stiff; prop-heavy scenes may lean toward editorial fashion illustration."
+      },
+      "samples": [
+        {
+          "role": "mixed-gender",
+          "file": "5fa5cd401c2f32f1d1f278f955324034222c75473bdc7cb47720057d2cd969a6.jpg",
+          "sha256": "5fa5cd401c2f32f1d1f278f955324034222c75473bdc7cb47720057d2cd969a6",
+          "width": 1024,
+          "height": 1024,
+          "thumb": "b89756d1c5afb51d4800067d68bb87f92cca007123ad195506fcdc616e549992.jpg",
+          "thumb_sha256": "b89756d1c5afb51d4800067d68bb87f92cca007123ad195506fcdc616e549992",
+          "prompt": {
+            "en": "Single continuous scene framed from the waist up: an original twenty-nine-year-old Japanese woman with sleek chin-length dark hair in a tailored trench coat over a knit turtleneck sits on the left of a minimalist cafe table beside an original thirty-one-year-old man with neatly parted dark hair in a clean dark wool coat on the right, both exchanging a poised understated glance over simple coffee cups. Authentic contemporary Japanese josei manga monochrome ink drawing, pure black crisp fine technical-pen ink on neutral pure white #FFFFFF digital canvas with zero ivory tint and zero paper texture, zero color, zero painterly shading, zero 3D lighting. Clean minimalist slender 7.5-head adult proportions, understated chic urban faces with calm almond-shaped eyes, fine neat eyelashes, refined straight nose line, subtle unshaded lips, pure white unshaded skin. Light sparse ink lines for hair with selective clean dark ink accents, minimal flat pale gray halftone screentone limited to small modern clothing shadows, crisp minimal fashion silhouettes. Generous stark white negative space with only a few minimal cafe architectural lines, zero sparkles, zero romantic clutter, zero over-detailing, no panel borders, no speech bubbles, no text, no sound effects, no signature."
+          },
+          "native_job_id": "d140a05e-bdbb-4d1e-a539-1f012bef7257",
+          "requested_settings": {
+            "model": "nano-banana-2",
+            "aspect_ratio": "square",
+            "negative_prompt": null,
+            "references_used": [],
+            "source_images_used": []
+          },
+          "reported_settings": {
+            "model": "nano-banana-2",
+            "provider": "antigravity",
+            "mode": "text2img",
+            "native_job_id": "d140a05e-bdbb-4d1e-a539-1f012bef7257"
+          },
+          "visual_review": {
+            "status": "self-reviewed",
+            "sha256": "5fa5cd401c2f32f1d1f278f955324034222c75473bdc7cb47720057d2cd969a6",
+            "observation": {
+              "ja": "カフェテーブル越しの大人男女見本。純白背景・洗練されたコート輪郭・落ち着いた視線と均一トーンを確認。",
+              "en": "Two urban adults seated across a minimalist cafe table; crisp neutral black-and-white ink, tailored outerwear, poised mutual glance, and clean negative space."
+            }
+          }
+        },
+        {
+          "role": "showcase",
+          "file": "29ebdd02ac91ddc85c1248332d02d89cb468525fc2e801c06c703d7752494c15.jpg",
+          "sha256": "29ebdd02ac91ddc85c1248332d02d89cb468525fc2e801c06c703d7752494c15",
+          "width": 1024,
+          "height": 1024,
+          "thumb": "00632c1ff0e8d55d2b8a19353a48992424743c55587172185480c5894051d440.jpg",
+          "thumb_sha256": "00632c1ff0e8d55d2b8a19353a48992424743c55587172185480c5894051d440",
+          "prompt": {
+            "en": "Single poised waist-up portrait: an original twenty-nine-year-old Japanese woman with sleek chin-length dark hair tucked neatly behind one ear and small simple hoop earrings wears a crisp tailored blazer over a plain blouse near a tall minimalist glass window, turning slightly with a cool calm expression and one slender hand resting lightly on her shoulder bag strap. Authentic contemporary Japanese josei manga monochrome ink drawing, pure black crisp fine technical-pen ink on neutral pure white #FFFFFF digital canvas with zero ivory tint and zero paper texture, zero color, zero painterly shading, zero 3D lighting. Clean minimalist slender 7.5-head adult proportions, understated chic urban faces with calm almond-shaped eyes, fine neat eyelashes, refined straight nose line, subtle unshaded lips, pure white unshaded skin. Light sparse ink lines for hair with selective clean dark ink accents, minimal flat pale gray halftone screentone limited to small modern clothing shadows, crisp minimal fashion silhouettes. Generous stark white negative space with only a few minimal cafe architectural lines, zero sparkles, zero romantic clutter, zero over-detailing, no panel borders, no speech bubbles, no text, no sound effects, no signature."
+          },
+          "native_job_id": "6b7976c9-0a3d-415f-a33b-916e03b14a01",
+          "requested_settings": {
+            "model": "nano-banana-2",
+            "aspect_ratio": "square",
+            "negative_prompt": null,
+            "references_used": [],
+            "source_images_used": []
+          },
+          "reported_settings": {
+            "model": "nano-banana-2",
+            "provider": "antigravity",
+            "mode": "text2img",
+            "native_job_id": "6b7976c9-0a3d-415f-a33b-916e03b14a01"
+          },
+          "visual_review": {
+            "status": "self-reviewed",
+            "sha256": "29ebdd02ac91ddc85c1248332d02d89cb468525fc2e801c06c703d7752494c15",
+            "observation": {
+              "ja": "バッグストラップに手を添える女性単独見本。細い輪郭線・端正な顔立ち・広い白余白と清潔なモノクロ品質を確認。",
+              "en": "Poised solo portrait in tailored blazer with clean bag-strap grip, neutral white ground, chic facial economy, and minimal window lines."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "gemini-kodomo-bold-line-mono",
+      "category": "kodomo",
+      "title": {
+        "ja": "太め元気線と大デフォルメの児童モノクロ",
+        "en": "Bold energetic lineart kodomo manga monochrome"
+      },
+      "summary": {
+        "ja": "太く滑らかな黒主線と3.5頭身の元気なデフォルメ、大きな瞳と明快な黒ベタ髪で視認性を高めた現代児童漫画調のモノクロ描法。",
+        "en": "Energetic children-magazine kodomo monochrome built on bold smooth black outlines, compact 3.5-head proportions, bright expressive eyes, and clean solid-black shapes."
+      },
+      "features": {
+        "expression": [
+          "mono"
+        ],
+        "line": [
+          "thick"
+        ],
+        "proportion": [
+          "chibi"
+        ],
+        "finish": [
+          "solid"
+        ]
+      },
+      "prompt": {
+        "en": "Authentic contemporary Japanese kodomo children's magazine manga monochrome ink drawing, pure black bold lively round-pen ink on neutral pure white #FFFFFF digital canvas with zero cream tint and zero paper grain, zero color, zero painterly gray washes, zero 3D lighting. Thick confident smooth black outlines, energetic 3.5-head compact chibi-leaning kid proportions, big bright simple cartoon eyes with large white catchlights, small button nose, wide cheerful open smile, pure white unshaded skin. Bold simple solid black hair chunks with clean jagged highlights, zero complex screentone, minimal simple flat halftone or pure black-and-white contrast, bold oversized simple clothing shapes with almost no wrinkle lines. Wide open pure white background with only a couple of minimal park lines, zero over-detailing, no panel borders, no speech bubbles, no text, no sound effects, no signature."
+      },
+      "model_version": "nano-banana-2",
+      "version": 1,
+      "updated_at": "2026-12-06T00:55:00Z",
+      "references": [
+        {
+          "title": "週刊コロコロコミック 公式",
+          "url": "https://www.corocoro.jp/"
+        }
+      ],
+      "limitations": {
+        "ja": "年齢層の高いキャラクターやシリアスな陰影場面には不向き。複雑なメカ・背景と組み合わせると主線の太さが均一化しにくい。",
+        "en": "Not suited for older adult casts or heavy dramatic shading; intricate mechanical backgrounds can disrupt the bold simplified line hierarchy."
+      },
+      "samples": [
+        {
+          "role": "mixed-gender",
+          "file": "1cd292ac7787c4b285d58e28244a241e868bab7bf3d55935b3018531b5a418b0.jpg",
+          "sha256": "1cd292ac7787c4b285d58e28244a241e868bab7bf3d55935b3018531b5a418b0",
+          "width": 1024,
+          "height": 1024,
+          "thumb": "70e53fed808b305c1f8720dc79ed6c37e93e041841c6e2f813d29e211aaa501b.jpg",
+          "thumb_sha256": "70e53fed808b305c1f8720dc79ed6c37e93e041841c6e2f813d29e211aaa501b",
+          "prompt": {
+            "en": "Single continuous scene framed from the waist up: an original energetic ten-year-old Japanese boy with spiky black hair in a bold striped hoodie and shorts stands on the left grinning widely with one fist pumped, beside an original ten-year-old Japanese girl with twin short ponytails in a sporty jacket on the right pointing excitedly forward with a big cheerful smile. Authentic contemporary Japanese kodomo children's magazine manga monochrome ink drawing, pure black bold lively round-pen ink on neutral pure white #FFFFFF digital canvas with zero cream tint and zero paper grain, zero color, zero painterly gray washes, zero 3D lighting. Thick confident smooth black outlines, energetic 3.5-head compact chibi-leaning kid proportions, big bright simple cartoon eyes with large white catchlights, small button nose, wide cheerful open smile, pure white unshaded skin. Bold simple solid black hair chunks with clean jagged highlights, zero complex screentone, minimal simple flat halftone or pure black-and-white contrast, bold oversized simple clothing shapes with almost no wrinkle lines. Wide open pure white background with only a couple of minimal park lines, zero over-detailing, no panel borders, no speech bubbles, no text, no sound effects, no signature."
+          },
+          "native_job_id": "20ed971a-ffba-447c-812b-d4877e2ee8b7",
+          "requested_settings": {
+            "model": "nano-banana-2",
+            "aspect_ratio": "square",
+            "negative_prompt": null,
+            "references_used": [],
+            "source_images_used": []
+          },
+          "reported_settings": {
+            "model": "nano-banana-2",
+            "provider": "antigravity",
+            "mode": "text2img",
+            "native_job_id": "20ed971a-ffba-447c-812b-d4877e2ee8b7"
+          },
+          "visual_review": {
+            "status": "self-reviewed",
+            "sha256": "1cd292ac7787c4b285d58e28244a241e868bab7bf3d55935b3018531b5a418b0",
+            "observation": {
+              "ja": "元気な男女児童2名の見本。太い主線、躍動感のある指差しパース、明快な白黒コントラストを確認。",
+              "en": "Two cheerful kids with pumped fist and dynamic pointing foreshortening; crisp bold black lines, pure white canvas, and high visual readability."
+            }
+          }
+        },
+        {
+          "role": "showcase",
+          "file": "5ddfc542c0839b2a9d30f041a31feba75a8f221af534e64be5e02a179c8d1be1.jpg",
+          "sha256": "5ddfc542c0839b2a9d30f041a31feba75a8f221af534e64be5e02a179c8d1be1",
+          "width": 1024,
+          "height": 1024,
+          "thumb": "153783206153cd3883cfc5944ae14a2efc3ffe3eb52388d35197415cd5d766d7.jpg",
+          "thumb_sha256": "153783206153cd3883cfc5944ae14a2efc3ffe3eb52388d35197415cd5d766d7",
+          "prompt": {
+            "en": "Single energetic waist-up action pose: an original ten-year-old Japanese boy with spiky black hair, a sporty visor pushed up, and a bold star-emblem t-shirt leans forward dynamically giving a confident thumbs-up with a huge beaming grin on a bright open background. Authentic contemporary Japanese kodomo children's magazine manga monochrome ink drawing, pure black bold lively round-pen ink on neutral pure white #FFFFFF digital canvas with zero cream tint and zero paper grain, zero color, zero painterly gray washes, zero 3D lighting. Thick confident smooth black outlines, energetic 3.5-head compact chibi-leaning kid proportions, big bright simple cartoon eyes with large white catchlights, small button nose, wide cheerful open smile, pure white unshaded skin. Bold simple solid black hair chunks with clean jagged highlights, zero complex screentone, minimal simple flat halftone or pure black-and-white contrast, bold oversized simple clothing shapes with almost no wrinkle lines. Wide open pure white background with only a couple of minimal park lines, zero over-detailing, no panel borders, no speech bubbles, no text, no sound effects, no signature."
+          },
+          "native_job_id": "77af9e55-12bc-4678-8cfd-9794164ff6fd",
+          "requested_settings": {
+            "model": "nano-banana-2",
+            "aspect_ratio": "square",
+            "negative_prompt": null,
+            "references_used": [],
+            "source_images_used": []
+          },
+          "reported_settings": {
+            "model": "nano-banana-2",
+            "provider": "antigravity",
+            "mode": "text2img",
+            "native_job_id": "77af9e55-12bc-4678-8cfd-9794164ff6fd"
+          },
+          "visual_review": {
+            "status": "self-reviewed",
+            "sha256": "5ddfc542c0839b2a9d30f041a31feba75a8f221af534e64be5e02a179c8d1be1",
+            "observation": {
+              "ja": "親指を立てる少年の単独見本。5本指の破綻なし、純白背景に太線とギザギザ白ハイライトが明快。",
+              "en": "Dynamic thumbs-up solo pose with clean five-finger anatomy, bold smooth contours, jagged black-hair highlights, and spotless pure white background."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "gemini-yonkoma-clean-pastel-color",
+      "category": "yonkoma",
+      "title": {
+        "ja": "均一線と軽快パステルの日常4コマカラー",
+        "en": "Clean uniform-line slice-of-life yonkoma pastel color"
+      },
+      "summary": {
+        "ja": "均一寄りのすっきりしたデジタル主線と4.5頭身の親しみやすい等身、明快なパステル系アニメ塗りで仕上げる日常4コマ誌扉・カラー調。",
+        "en": "Bright slice-of-life yonkoma magazine color style with crisp uniform digital outlines, approachable 4.5-head proportions, and light pastel cel fills on open white backgrounds."
+      },
+      "features": {
+        "expression": [
+          "color"
+        ],
+        "line": [
+          "thin"
+        ],
+        "proportion": [
+          "chibi"
+        ],
+        "finish": [
+          "solid"
+        ]
+      },
+      "prompt": {
+        "en": "Authentic contemporary Japanese slice-of-life yonkoma four-panel magazine color manga illustration, clean crisp uniform-weight dark-gray digital pen outlines on neutral pure white #FFFFFF background, cute 4.5-head moe-adjacent compact everyday proportions, bright readable faces with large clear simple anime-manga eyes, minimal tiny dot nose, lively friendly expressions, clean flat cel skin. Crisp completely flat unshaded digital anime-style color fills in a light cheerful pastel palette (sky blue, soft lemon, coral pink, warm white) with only minimal crisp hard-edged cel shadows and zero gradients, zero painterly blending, zero 3D lighting. Simple neat everyday school or cafe outfits with minimal folds, clean open white background with minimal crisp interior contour lines, zero over-detailing, no panel borders, no speech bubbles, no text, no sound effects, no signature."
+      },
+      "model_version": "nano-banana-2",
+      "version": 1,
+      "updated_at": "2026-12-06T00:55:00Z",
+      "references": [
+        {
+          "title": "まんがタイムきららWeb",
+          "url": "https://www.dokidokivisual.com/"
+        }
+      ],
+      "limitations": {
+        "ja": "本見本は1枚絵の絵柄指定であり、4コマ枠組みや起承転結の連続コマ構成までは制御しない。広い面ではわずかな明暗差が出ることがある。",
+        "en": "Controls visual art style for a single scene rather than four-panel grid layout; larger surfaces can show mild cel shading transitions."
+      },
+      "samples": [
+        {
+          "role": "mixed-gender",
+          "file": "5e725f9894ab37092a2fcff64f61f58643b876420adf04f7194d0df4721b38e5.jpg",
+          "sha256": "5e725f9894ab37092a2fcff64f61f58643b876420adf04f7194d0df4721b38e5",
+          "width": 1024,
+          "height": 1024,
+          "thumb": "c6cb31684739f1129f794099f21f0e30c5ab2833724ab0fe2f12d2a63f68d08d.jpg",
+          "thumb_sha256": "c6cb31684739f1129f794099f21f0e30c5ab2833724ab0fe2f12d2a63f68d08d",
+          "prompt": {
+            "en": "Single continuous scene framed from the waist up: an original bright seventeen-year-old Japanese high school girl with a neat chestnut side-ponytail in a pale sky-blue cardigan stands on the left of a tidy classroom desk holding a small notebook, beside an original seventeen-year-old boy with short dark hair in a neat light-gray vest over a white shirt on the right, both chatting cheerfully with bright friendly expressions. Authentic contemporary Japanese slice-of-life yonkoma four-panel magazine color manga illustration, clean crisp uniform-weight dark-gray digital pen outlines on neutral pure white #FFFFFF background, cute 4.5-head moe-adjacent compact everyday proportions, bright readable faces with large clear simple anime-manga eyes, minimal tiny dot nose, lively friendly expressions, clean flat cel skin. Crisp completely flat unshaded digital anime-style color fills in a light cheerful pastel palette (sky blue, soft lemon, coral pink, warm white) with only minimal crisp hard-edged cel shadows and zero gradients, zero painterly blending, zero 3D lighting. Simple neat everyday school or cafe outfits with minimal folds, clean open white background with minimal crisp interior contour lines, zero over-detailing, no panel borders, no speech bubbles, no text, no sound effects, no signature."
+          },
+          "native_job_id": "2e2f3d56-a0db-4fe8-ac40-b5f6b5b30e37",
+          "requested_settings": {
+            "model": "nano-banana-2",
+            "aspect_ratio": "square",
+            "negative_prompt": null,
+            "references_used": [],
+            "source_images_used": []
+          },
+          "reported_settings": {
+            "model": "nano-banana-2",
+            "provider": "antigravity",
+            "mode": "text2img",
+            "native_job_id": "2e2f3d56-a0db-4fe8-ac40-b5f6b5b30e37"
+          },
+          "visual_review": {
+            "status": "self-reviewed",
+            "sha256": "5e725f9894ab37092a2fcff64f61f58643b876420adf04f7194d0df4721b38e5",
+            "observation": {
+              "ja": "教室の机越しに会話する男女見本。明るく読みやすい表情、簡潔な制服輪郭、パステル配色と白余白を確認。",
+              "en": "Two cheerful high school students chatting across a classroom desk; clean uniform outlines, light pastel palette, readable hands, and open white space."
+            }
+          }
+        },
+        {
+          "role": "showcase",
+          "file": "144ad591516d764fedf5ac7718e1408573e583ad48325d3904bbfb0eea4c9968.jpg",
+          "sha256": "144ad591516d764fedf5ac7718e1408573e583ad48325d3904bbfb0eea4c9968",
+          "width": 1024,
+          "height": 1024,
+          "thumb": "93b20e9d67ecbd9166246045512f2f110bcf134e57a12d17f7da48f152af1214.jpg",
+          "thumb_sha256": "93b20e9d67ecbd9166246045512f2f110bcf134e57a12d17f7da48f152af1214",
+          "prompt": {
+            "en": "Single cheerful waist-up portrait: an original seventeen-year-old Japanese high school girl with a neat chestnut side-ponytail in a pale sky-blue cardigan and soft lemon ribbon tie leans forward slightly with sparkling bright eyes and a happy grin, giving a neat peace sign with one hand against an open clean white cafe interior background. Authentic contemporary Japanese slice-of-life yonkoma four-panel magazine color manga illustration, clean crisp uniform-weight dark-gray digital pen outlines on neutral pure white #FFFFFF background, cute 4.5-head moe-adjacent compact everyday proportions, bright readable faces with large clear simple anime-manga eyes, minimal tiny dot nose, lively friendly expressions, clean flat cel skin. Crisp completely flat unshaded digital anime-style color fills in a light cheerful pastel palette (sky blue, soft lemon, coral pink, warm white) with only minimal crisp hard-edged cel shadows and zero gradients, zero painterly blending, zero 3D lighting. Simple neat everyday school or cafe outfits with minimal folds, clean open white background with minimal crisp interior contour lines, zero over-detailing, no panel borders, no speech bubbles, no text, no sound effects, no signature."
+          },
+          "native_job_id": "c0ff34a3-3217-4f8f-8246-1d08b3fbded7",
+          "requested_settings": {
+            "model": "nano-banana-2",
+            "aspect_ratio": "square",
+            "negative_prompt": null,
+            "references_used": [],
+            "source_images_used": []
+          },
+          "reported_settings": {
+            "model": "nano-banana-2",
+            "provider": "antigravity",
+            "mode": "text2img",
+            "native_job_id": "c0ff34a3-3217-4f8f-8246-1d08b3fbded7"
+          },
+          "visual_review": {
+            "status": "self-reviewed",
+            "sha256": "144ad591516d764fedf5ac7718e1408573e583ad48325d3904bbfb0eea4c9968",
+            "observation": {
+              "ja": "ピースサインの女子高生単独見本。破綻のない指表現、爽やかなパステルセル塗りと控えめな背景線を確認。",
+              "en": "Bright solo portrait giving a clean peace sign; crisp cel coloring, cohesive proportions, lively expression, and minimal background contours."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "gemini-gag-snappy-ink-mono",
+      "category": "gag",
+      "title": {
+        "ja": "メリハリ太線と誇張表情の現代ギャグモノクロ",
+        "en": "Snappy bold-ink expressive gag manga monochrome"
+      },
+      "summary": {
+        "ja": "トーンを極力使わずキレのある太線と黒ベタの対比、ツッコミとジト目の極端な表情差で瞬時に笑いを伝える現代週刊誌ギャグ漫画調。",
+        "en": "Punchy weekly-magazine gag manga monochrome relying on snappy bold ink contours, stark black-and-white contrast, and sharp contrast between extreme shock and deadpan faces."
+      },
+      "features": {
+        "expression": [
+          "mono"
+        ],
+        "line": [
+          "thick"
+        ],
+        "proportion": [
+          "standard"
+        ],
+        "finish": [
+          "solid"
+        ]
+      },
+      "prompt": {
+        "en": "Authentic contemporary Japanese weekly magazine gag manga monochrome ink drawing, pure black punchy G-pen ink on neutral pure white #FFFFFF digital canvas with zero cream tint and zero paper texture, zero color, zero painterly shading, zero 3D lighting. Snappy bold variable-weight black outlines, humorous exaggerated manga facial expressions (wide shocked white eyes, comically deadpan straight eyes, dramatic open shouting or smug mouth, crisp manga sweat-drop or vein icon kept clean without text), pure white unshaded skin. Stark graphic solid black ink fills on hair and dark outfits, almost zero screentone relying on punchy black-and-white ink contrast, crisp snappy simple clothing lines. Generous stark white background with at most a few simple minimal room lines, zero over-detailing, no panel borders, no speech bubbles, no text, no sound effects, no signature."
+      },
+      "model_version": "nano-banana-2",
+      "version": 1,
+      "updated_at": "2026-12-06T00:55:00Z",
+      "references": [
+        {
+          "title": "少年ジャンプ+ ギャグ・コメディ連載",
+          "url": "https://shonenjumpplus.com/"
+        }
+      ],
+      "limitations": {
+        "ja": "静かな心理描写や繊細な恋愛シーンには誇張が強すぎる。漫符は文字なし指定でも場面により数が変動する。",
+        "en": "Too exaggerated for subtle drama or quiet romance; comedic sweat/reaction marks vary slightly in frequency by pose."
+      },
+      "samples": [
+        {
+          "role": "mixed-gender",
+          "file": "74374d1d844e7513f2edc8714382b3ef7ffdb236ae4d7e844f6e6fefc3c1eb46.jpg",
+          "sha256": "74374d1d844e7513f2edc8714382b3ef7ffdb236ae4d7e844f6e6fefc3c1eb46",
+          "width": 1024,
+          "height": 1024,
+          "thumb": "b169408433e002e97459d867062c7d57affb54aa0afb8baf0fdef882b6fac99a.jpg",
+          "thumb_sha256": "b169408433e002e97459d867062c7d57affb54aa0afb8baf0fdef882b6fac99a",
+          "prompt": {
+            "en": "Single continuous scene framed from the waist up: an original twenty-year-old Japanese college guy with messy spiky black hair in a plain hoodie on the left recoils dramatically in comic shock with wide staring white eyes and a huge yelling mouth, beside an original twenty-year-old woman with straight black hair in a cardigan on the right staring straight at him with an utterly flat deadpan half-lidded expression. Authentic contemporary Japanese weekly magazine gag manga monochrome ink drawing, pure black punchy G-pen ink on neutral pure white #FFFFFF digital canvas with zero cream tint and zero paper texture, zero color, zero painterly shading, zero 3D lighting. Snappy bold variable-weight black outlines, humorous exaggerated manga facial expressions (wide shocked white eyes, comically deadpan straight eyes, dramatic open shouting or smug mouth, crisp manga sweat-drop or vein icon kept clean without text), pure white unshaded skin. Stark graphic solid black ink fills on hair and dark outfits, almost zero screentone relying on punchy black-and-white ink contrast, crisp snappy simple clothing lines. Generous stark white background with at most a few simple minimal room lines, zero over-detailing, no panel borders, no speech bubbles, no text, no sound effects, no signature."
+          },
+          "native_job_id": "058be735-b717-4c03-a638-79552810e30e",
+          "requested_settings": {
+            "model": "nano-banana-2",
+            "aspect_ratio": "square",
+            "negative_prompt": null,
+            "references_used": [],
+            "source_images_used": []
+          },
+          "reported_settings": {
+            "model": "nano-banana-2",
+            "provider": "antigravity",
+            "mode": "text2img",
+            "native_job_id": "058be735-b717-4c03-a638-79552810e30e"
+          },
+          "visual_review": {
+            "status": "self-reviewed",
+            "sha256": "74374d1d844e7513f2edc8714382b3ef7ffdb236ae4d7e844f6e6fefc3c1eb46",
+            "observation": {
+              "ja": "驚愕リアクションとジト目ボケの男女対比見本。純白背景に白黒シルエット対比と表情の落差が明快。文字なし。",
+              "en": "Two-person comedic contrast pitting frantic wide-eyed shock against flat deadpan indifference; clean pure white monochrome and bold graphic silhouettes."
+            }
+          }
+        },
+        {
+          "role": "showcase",
+          "file": "87aeea1bf92bbce270bbbc8add3df22f7e66051aa69ed3d733b82313841f7bfd.jpg",
+          "sha256": "87aeea1bf92bbce270bbbc8add3df22f7e66051aa69ed3d733b82313841f7bfd",
+          "width": 1024,
+          "height": 1024,
+          "thumb": "92a92eedc4d3d7095b38c61b602cc1f46e6a0885bfccca505320989cee75b9aa.jpg",
+          "thumb_sha256": "92a92eedc4d3d7095b38c61b602cc1f46e6a0885bfccca505320989cee75b9aa",
+          "prompt": {
+            "en": "Single punchy waist-up comedic reaction shot: an original twenty-year-old Japanese college guy with messy spiky black hair in a plain dark t-shirt thrusts one finger forward while shouting in outrageous comic disbelief, eyes popping wide open and mouth gaping in classic Japanese gag manga exaggeration against a stark open white background. Authentic contemporary Japanese weekly magazine gag manga monochrome ink drawing, pure black punchy G-pen ink on neutral pure white #FFFFFF digital canvas with zero cream tint and zero paper texture, zero color, zero painterly shading, zero 3D lighting. Snappy bold variable-weight black outlines, humorous exaggerated manga facial expressions (wide shocked white eyes, comically deadpan straight eyes, dramatic open shouting or smug mouth, crisp manga sweat-drop or vein icon kept clean without text), pure white unshaded skin. Stark graphic solid black ink fills on hair and dark outfits, almost zero screentone relying on punchy black-and-white ink contrast, crisp snappy simple clothing lines. Generous stark white background with at most a few simple minimal room lines, zero over-detailing, no panel borders, no speech bubbles, no text, no sound effects, no signature."
+          },
+          "native_job_id": "ed12ce2f-809b-46d1-a1ed-7a99f50e244d",
+          "requested_settings": {
+            "model": "nano-banana-2",
+            "aspect_ratio": "square",
+            "negative_prompt": null,
+            "references_used": [],
+            "source_images_used": []
+          },
+          "reported_settings": {
+            "model": "nano-banana-2",
+            "provider": "antigravity",
+            "mode": "text2img",
+            "native_job_id": "ed12ce2f-809b-46d1-a1ed-7a99f50e244d"
+          },
+          "visual_review": {
+            "status": "self-reviewed",
+            "sha256": "87aeea1bf92bbce270bbbc8add3df22f7e66051aa69ed3d733b82313841f7bfd",
+            "observation": {
+              "ja": "大きく指差しツッコミを入れる単独見本。誇張パースの5本指が明瞭で、純白背景に黒ベタと太線の勢いが強い。",
+              "en": "Foreshortened pointing reaction shot with clear five-digit hand, stark black-on-white contrast, bold snappy contours, and zero stray text."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "gemini-essay-flat-web-color",
+      "category": "essay",
+      "title": {
+        "ja": "ベタ塗り省線Webコミックエッセイ",
+        "en": "Flat-fill minimalist web comic-essay color"
+      },
+      "summary": {
+        "ja": "少し揺らぎのある茶系の細い手描き線と3.5頭身の丸いデフォルメ、3〜4色のくすみベタ塗りと広い白余白で読みやすくまとめる現代SNS・Webエッセイ漫画調。",
+        "en": "Minimalist contemporary Japanese web/SNS comic-essay color style with gently hand-drawn dark-brown lines, 3.5-head simplified characters, and 3-4 muted flat fills on crisp white."
+      },
+      "features": {
+        "expression": [
+          "color"
+        ],
+        "line": [
+          "thin"
+        ],
+        "proportion": [
+          "chibi"
+        ],
+        "finish": [
+          "solid"
+        ]
+      },
+      "prompt": {
+        "en": "Authentic contemporary Japanese web comic-essay color manga drawing, slightly wobbly hand-drawn thin dark-brown pen outlines on pure flat white paper, simplified 3.5-head chibi-leaning proportions, expressive minimalist round faces with simple small dot-or-oval eyes, tiny nose hint, clear comedic or everyday facial expressions, zero realistic anatomy shading. Strict completely flat unshaded solid digital color fills limited to three or four muted colors (warm cream, soft sage, pale terracotta, muted navy) with zero watercolor texture, zero mottling, zero gradients, and generous untouched pure white background with only a couple of minimal prop lines. Flat 2D Japanese SNS essay-manga minimalism, zero 3D lighting, zero glossy textures, zero cluttered props, zero over-detailing, no panel borders, no speech bubbles, no text, no sound effects, no signature."
+      },
+      "model_version": "nano-banana-2",
+      "version": 1,
+      "updated_at": "2026-12-06T00:55:00Z",
+      "references": [
+        {
+          "title": "レタスクラブ コミックエッセイ一覧",
+          "url": "https://www.lettuceclub.net/news/serial/"
+        }
+      ],
+      "limitations": {
+        "ja": "完全な単一ピクセル均一ベタではなく面積の広い服や髪にごくわずかな色ムラが残ることがある。小物が増えると日常挿絵寄りに傾く。",
+        "en": "Large colored zones can retain very subtle tonal variation rather than mathematically flat single-hex fills; adding many props shifts it toward lifestyle spot art."
+      },
+      "samples": [
+        {
+          "role": "mixed-gender",
+          "file": "2a06fce6e8b69139479c50c99bfd9931975c43a5040d2775fc29eb8981df6c3e.jpg",
+          "sha256": "2a06fce6e8b69139479c50c99bfd9931975c43a5040d2775fc29eb8981df6c3e",
+          "width": 1024,
+          "height": 1024,
+          "thumb": "39d2e512e67d2aa10e75bdc11c2c7e8509ff994ae849705d51d14f3460e3a68b.jpg",
+          "thumb_sha256": "39d2e512e67d2aa10e75bdc11c2c7e8509ff994ae849705d51d14f3460e3a68b",
+          "prompt": {
+            "en": "Single continuous scene framed from the waist up: an original thirty-year-old Japanese woman with a simple tied ponytail in a loose cream sweater sits on the left of a plain kitchen table looking mildly exasperated while holding up a single teacup, beside an original thirty-two-year-old man with short hair and round glasses in a muted navy shirt on the right scratching the back of his head with an awkward sheepish grin. Authentic contemporary Japanese web comic-essay color manga drawing, slightly wobbly hand-drawn thin dark-brown pen outlines on pure flat white paper, simplified 3.5-head chibi-leaning proportions, expressive minimalist round faces with simple small dot-or-oval eyes, tiny nose hint, clear comedic or everyday facial expressions, zero realistic anatomy shading. Strict completely flat unshaded solid digital color fills limited to three or four muted colors (warm cream, soft sage, pale terracotta, muted navy) with zero watercolor texture, zero mottling, zero gradients, and generous untouched pure white background with only a couple of minimal prop lines. Flat 2D Japanese SNS essay-manga minimalism, zero 3D lighting, zero glossy textures, zero cluttered props, zero over-detailing, no panel borders, no speech bubbles, no text, no sound effects, no signature."
+          },
+          "native_job_id": "4a13ae00-6464-437d-be82-ce8719afe63c",
+          "requested_settings": {
+            "model": "nano-banana-2",
+            "aspect_ratio": "square",
+            "negative_prompt": null,
+            "references_used": [],
+            "source_images_used": []
+          },
+          "reported_settings": {
+            "model": "nano-banana-2",
+            "provider": "antigravity",
+            "mode": "text2img",
+            "native_job_id": "4a13ae00-6464-437d-be82-ce8719afe63c"
+          },
+          "visual_review": {
+            "status": "self-reviewed",
+            "sha256": "2a06fce6e8b69139479c50c99bfd9931975c43a5040d2775fc29eb8981df6c3e",
+            "observation": {
+              "ja": "食卓越しの呆れ顔×照れ笑いの男女見本。茶系省線、落ち着いた3〜4色配色、広い白余白とWebエッセイらしい反応表現を確認。",
+              "en": "Deadpan exasperation versus sheepish embarrassment across a bare kitchen table; soft dark-brown contours, muted flat-leaning palette, and clean white space."
+            }
+          }
+        },
+        {
+          "role": "showcase",
+          "file": "99bfa02073edfc8c3dddaf3201c922045834a34a00a5c4d3a95d3384aaf7d836.jpg",
+          "sha256": "99bfa02073edfc8c3dddaf3201c922045834a34a00a5c4d3a95d3384aaf7d836",
+          "width": 1024,
+          "height": 1024,
+          "thumb": "a4143ac814e805a31e1ef6b3ed0c0bf4f6fccaacbd90d85ec1a8011dc17e7b05.jpg",
+          "thumb_sha256": "a4143ac814e805a31e1ef6b3ed0c0bf4f6fccaacbd90d85ec1a8011dc17e7b05",
+          "prompt": {
+            "en": "Single lighthearted waist-up portrait: an original thirty-year-old Japanese woman with a messy low ponytail in a loose cream sweater and soft sage apron leans forward slightly with wide amused dot eyes and a small happy grin, holding a simple pale terracotta mug in both hands with an almost empty white background behind her. Authentic contemporary Japanese web comic-essay color manga drawing, slightly wobbly hand-drawn thin dark-brown pen outlines on pure flat white paper, simplified 3.5-head chibi-leaning proportions, expressive minimalist round faces with simple small dot-or-oval eyes, tiny nose hint, clear comedic or everyday facial expressions, zero realistic anatomy shading. Strict completely flat unshaded solid digital color fills limited to three or four muted colors (warm cream, soft sage, pale terracotta, muted navy) with zero watercolor texture, zero mottling, zero gradients, and generous untouched pure white background with only a couple of minimal prop lines. Flat 2D Japanese SNS essay-manga minimalism, zero 3D lighting, zero glossy textures, zero cluttered props, zero over-detailing, no panel borders, no speech bubbles, no text, no sound effects, no signature."
+          },
+          "native_job_id": "f0082458-926d-478d-a230-ee9ade508ed2",
+          "requested_settings": {
+            "model": "nano-banana-2",
+            "aspect_ratio": "square",
+            "negative_prompt": null,
+            "references_used": [],
+            "source_images_used": []
+          },
+          "reported_settings": {
+            "model": "nano-banana-2",
+            "provider": "antigravity",
+            "mode": "text2img",
+            "native_job_id": "f0082458-926d-478d-a230-ee9ade508ed2"
+          },
+          "visual_review": {
+            "status": "self-reviewed",
+            "sha256": "99bfa02073edfc8c3dddaf3201c922045834a34a00a5c4d3a95d3384aaf7d836",
+            "observation": {
+              "ja": "マグカップを持つ女性の単独見本。点目と省線、クリーム・セージ・テラコッタの抑制された配色、白背景の抜けを確認。",
+              "en": "Cozy solo portrait holding a mug with minimalist dot eyes, muted cream/sage/terracotta fills, gentle dark-brown linework, and uncluttered white background."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "gemini-horror-scratchy-ink-mono",
+      "category": "horror",
+      "title": {
+        "ja": "ざらつく細ペンと深い黒ベタの和風ホラーモノクロ",
+        "en": "Scratchy fine-pen deep-black Japanese horror monochrome"
+      },
+      "summary": {
+        "ja": "緊張感のある不均一な細ペン線と小さな瞳孔の凝視、画面を圧迫する深い黒ベタと純白余白の落差で不穏さを生む非グロテスク系和風心理ホラー描法。",
+        "en": "Non-gory Japanese psychological horror monochrome pairing tense uneven fine-pen contours and sharp small-iris gazes with oppressive solid black shadow masses against stark white."
+      },
+      "features": {
+        "expression": [
+          "mono"
+        ],
+        "line": [
+          "rough"
+        ],
+        "proportion": [
+          "realistic"
+        ],
+        "finish": [
+          "solid"
+        ]
+      },
+      "prompt": {
+        "en": "Authentic contemporary Japanese psychological horror manga monochrome ink drawing, stark pure black scratchy fine-pen and brush ink on neutral pure white #FFFFFF digital canvas with zero sepia tint and zero paper mottling, zero color, zero painterly gray airbrush, zero 3D lighting. Tense delicate uneven black ink outlines, realistic 7-head grounded human proportions, uneasy realistic faces with intense sharp small-iris staring eyes, subtle dark ink under-eye lines, tense closed mouths, stark pale unshaded skin. Heavy oppressive solid black ink shadow masses contrasting sharply against stark white areas, controlled fine dry-pen ink hatching only in key shadows around eyes, hair, and dark hallway corners, restrained sparse dark screentone. Uncluttered eerie quiet background with stark dark shadow silhouette and bare minimal doorway ink lines, non-gory unsettling suspense atmosphere, no panel borders, no speech bubbles, no text, no sound effects, no signature."
+      },
+      "model_version": "nano-banana-2",
+      "version": 1,
+      "updated_at": "2026-12-06T00:55:00Z",
+      "references": [
+        {
+          "title": "Nemuki+（ネムキプラス）公式",
+          "url": "https://publications.asahi.com/ecs/24.shtml"
+        }
+      ],
+      "limitations": {
+        "ja": "怪異・クリーチャー造形や直接的なスプラッター描写の検証は対象外。明るい屋外シーンでは黒ベタ主体の緊張感が弱まる。",
+        "en": "Monster design and graphic gore are out of scope; bright outdoor scenes reduce the oppressive solid-black suspense contrast."
+      },
+      "samples": [
+        {
+          "role": "mixed-gender",
+          "file": "6b3d459e168d4a4baa5cfd5829c44ea2e6e52041c2871f96d465a9453091aceb.jpg",
+          "sha256": "6b3d459e168d4a4baa5cfd5829c44ea2e6e52041c2871f96d465a9453091aceb",
+          "width": 1024,
+          "height": 1024,
+          "thumb": "f48d9171c736a01b5ab466bbe2c78e106c5d4c2bd996bd73f1a4f279729a4d29.jpg",
+          "thumb_sha256": "f48d9171c736a01b5ab466bbe2c78e106c5d4c2bd996bd73f1a4f279729a4d29",
+          "prompt": {
+            "en": "Single continuous scene framed from the waist up: an original twenty-four-year-old Japanese woman with long straight dark hair in a plain high-neck dark sweater stands slightly forward on the left looking back uneasily, beside an original twenty-five-year-old man with short dark hair in a dark coat on the right staring quietly down an unlit hallway with a tense watchful expression. Authentic contemporary Japanese psychological horror manga monochrome ink drawing, stark pure black scratchy fine-pen and brush ink on neutral pure white #FFFFFF digital canvas with zero sepia tint and zero paper mottling, zero color, zero painterly gray airbrush, zero 3D lighting. Tense delicate uneven black ink outlines, realistic 7-head grounded human proportions, uneasy realistic faces with intense sharp small-iris staring eyes, subtle dark ink under-eye lines, tense closed mouths, stark pale unshaded skin. Heavy oppressive solid black ink shadow masses contrasting sharply against stark white areas, controlled fine dry-pen ink hatching only in key shadows around eyes, hair, and dark hallway corners, restrained sparse dark screentone. Uncluttered eerie quiet background with stark dark shadow silhouette and bare minimal doorway ink lines, non-gory unsettling suspense atmosphere, no panel borders, no speech bubbles, no text, no sound effects, no signature."
+          },
+          "native_job_id": "46b87ab4-fab0-45a2-8424-161cf2642987",
+          "requested_settings": {
+            "model": "nano-banana-2",
+            "aspect_ratio": "square",
+            "negative_prompt": null,
+            "references_used": [],
+            "source_images_used": []
+          },
+          "reported_settings": {
+            "model": "nano-banana-2",
+            "provider": "antigravity",
+            "mode": "text2img",
+            "native_job_id": "46b87ab4-fab0-45a2-8424-161cf2642987"
+          },
+          "visual_review": {
+            "status": "self-reviewed",
+            "sha256": "6b3d459e168d4a4baa5cfd5829c44ea2e6e52041c2871f96d465a9453091aceb",
+            "observation": {
+              "ja": "暗い廊下を背に振り返る男女見本。純白の壁と深い黒闇の対比、緊張した視線と不穏な静けさを確認。文字・枠線なし。",
+              "en": "Woman and man pausing in a stark corridor backed by a deep black passage; clean pure-white monochrome, tense realistic eyes, and strong psychological suspense."
+            }
+          }
+        },
+        {
+          "role": "showcase",
+          "file": "81fc6a8ab82dba4ab928bb758513ab242e16dded87993897c76d3692e874171f.jpg",
+          "sha256": "81fc6a8ab82dba4ab928bb758513ab242e16dded87993897c76d3692e874171f",
+          "width": 1024,
+          "height": 1024,
+          "thumb": "2c2250bfc3c4316281654e5c127835881b4f36ddee564d5d62b03f3e630cc26c.jpg",
+          "thumb_sha256": "2c2250bfc3c4316281654e5c127835881b4f36ddee564d5d62b03f3e630cc26c",
+          "prompt": {
+            "en": "Single tense waist-up portrait: an original twenty-four-year-old Japanese woman with long straight dark hair partially shadowing one side of her face wears a plain pale collar shirt near a stark dark doorway, turning sharply toward the viewer with wide uneasy small-iris eyes and a silent frozen expression. Authentic contemporary Japanese psychological horror manga monochrome ink drawing, stark pure black scratchy fine-pen and brush ink on neutral pure white #FFFFFF digital canvas with zero sepia tint and zero paper mottling, zero color, zero painterly gray airbrush, zero 3D lighting. Tense delicate uneven black ink outlines, realistic 7-head grounded human proportions, uneasy realistic faces with intense sharp small-iris staring eyes, subtle dark ink under-eye lines, tense closed mouths, stark pale unshaded skin. Heavy oppressive solid black ink shadow masses contrasting sharply against stark white areas, controlled fine dry-pen ink hatching only in key shadows around eyes, hair, and dark hallway corners, restrained sparse dark screentone. Uncluttered eerie quiet background with stark dark shadow silhouette and bare minimal doorway ink lines, non-gory unsettling suspense atmosphere, no panel borders, no speech bubbles, no text, no sound effects, no signature."
+          },
+          "native_job_id": "4c08f3ba-6390-46e8-80fa-25530893a7ab",
+          "requested_settings": {
+            "model": "nano-banana-2",
+            "aspect_ratio": "square",
+            "negative_prompt": null,
+            "references_used": [],
+            "source_images_used": []
+          },
+          "reported_settings": {
+            "model": "nano-banana-2",
+            "provider": "antigravity",
+            "mode": "text2img",
+            "native_job_id": "4c08f3ba-6390-46e8-80fa-25530893a7ab"
+          },
+          "visual_review": {
+            "status": "self-reviewed",
+            "sha256": "81fc6a8ab82dba4ab928bb758513ab242e16dded87993897c76d3692e874171f",
+            "observation": {
+              "ja": "暗い戸口から振り返る女性単独見本。目の下の繊細な斜線と黒髪に溶ける闇、白シャツの省線コントラストを確認。",
+              "en": "Frozen doorway portrait with small-iris stare, controlled under-eye hatching, solid black doorway mass merging with hair, and crisp neutral white margins."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "gemini-gekiga-brush-hatch-mono",
+      "category": "gekiga",
+      "title": {
+        "ja": "重厚ペン線と硬質彫りの現代劇画モノクロ",
+        "en": "Heavy sculpted-line contemporary gekiga monochrome"
+      },
+      "summary": {
+        "ja": "角張った重厚なGペン・乾筆主線と彫りの深い陰影ハッチング、黒ベタの強い明暗対比で大人の緊張感を描く正統派劇画モノクロ描法。",
+        "en": "Dramatic Japanese gekiga monochrome built on heavy angular G-pen and dry-brush contours, sculpted facial shadow planes, crisp directional hatching, and deep solid blacks."
+      },
+      "features": {
+        "expression": [
+          "mono"
+        ],
+        "line": [
+          "thick"
+        ],
+        "proportion": [
+          "realistic"
+        ],
+        "finish": [
+          "solid"
+        ]
+      },
+      "prompt": {
+        "en": "Authentic Japanese gekiga dramatic manga monochrome ink drawing, bold heavy pure black G-pen and dry brush ink on neutral pure white #FFFFFF digital canvas with zero cream tint and zero paper texture, zero color, zero soft gray painterly washes, zero 3D lighting. Strong angular sculpted black outlines, solid realistic 7.5-head adult anatomy, weathered dramatic faces with strong brows, defined cheekbones, sculpted noses, resolute serious eyes, crisp ink shadow planes on jaw and neck. Rich deep solid black ink masses with deliberate crisp directional pen hatching for dramatic chiaroscuro contrast and minimal coarse halftone screentone, structured crisp jacket and collar folds. Stark dramatic minimal city-street background lines with high-contrast black-and-white graphic economy, no panel borders, no speech bubbles, no text, no sound effects, no signature."
+      },
+      "model_version": "nano-banana-2",
+      "version": 1,
+      "updated_at": "2026-12-06T00:55:00Z",
+      "references": [
+        {
+          "title": "リイド社 コミック乱・劇画作品",
+          "url": "https://www.leed.co.jp/"
+        }
+      ],
+      "limitations": {
+        "ja": "幼い人物や軽快なコメディには彫り込みと陰影が重すぎる。背景密度が上がる構図では画面全体が暗めに寄りやすい。",
+        "en": "Too heavy and sculpted for young children or light comedy; denser urban backgrounds can push overall tonal balance darker."
+      },
+      "samples": [
+        {
+          "role": "mixed-gender",
+          "file": "9aa6cef552c540eed4fd76d21c2761bf8db38ff91a7002365408fa3a2aa09ee2.jpg",
+          "sha256": "9aa6cef552c540eed4fd76d21c2761bf8db38ff91a7002365408fa3a2aa09ee2",
+          "width": 1024,
+          "height": 1024,
+          "thumb": "fd412e53109aaf3f2efc7280237ec0d54c2f6bd462668555327093ba1c427f6f.jpg",
+          "thumb_sha256": "fd412e53109aaf3f2efc7280237ec0d54c2f6bd462668555327093ba1c427f6f",
+          "prompt": {
+            "en": "Single continuous scene framed from the waist up: an original weathered forty-year-old Japanese detective with swept-back dark hair and strong brows in a structured trench coat stands on the left, beside an original thirty-six-year-old woman with sharp composed features and dark hair pulled back in a tailored dark jacket on the right, both facing slightly toward each other in grim quiet conversation on a stark evening street. Authentic Japanese gekiga dramatic manga monochrome ink drawing, bold heavy pure black G-pen and dry brush ink on neutral pure white #FFFFFF digital canvas with zero cream tint and zero paper texture, zero color, zero soft gray painterly washes, zero 3D lighting. Strong angular sculpted black outlines, solid realistic 7.5-head adult anatomy, weathered dramatic faces with strong brows, defined cheekbones, sculpted noses, resolute serious eyes, crisp ink shadow planes on jaw and neck. Rich deep solid black ink masses with deliberate crisp directional pen hatching for dramatic chiaroscuro contrast and minimal coarse halftone screentone, structured crisp jacket and collar folds. Stark dramatic minimal city-street background lines with high-contrast black-and-white graphic economy, no panel borders, no speech bubbles, no text, no sound effects, no signature."
+          },
+          "native_job_id": "94c25b42-5ea6-4b72-b1b2-1a35ce93f61c",
+          "requested_settings": {
+            "model": "nano-banana-2",
+            "aspect_ratio": "square",
+            "negative_prompt": null,
+            "references_used": [],
+            "source_images_used": []
+          },
+          "reported_settings": {
+            "model": "nano-banana-2",
+            "provider": "antigravity",
+            "mode": "text2img",
+            "native_job_id": "94c25b42-5ea6-4b72-b1b2-1a35ce93f61c"
+          },
+          "visual_review": {
+            "status": "self-reviewed",
+            "sha256": "9aa6cef552c540eed4fd76d21c2761bf8db38ff91a7002365408fa3a2aa09ee2",
+            "observation": {
+              "ja": "夕暮れの街頭で話し込む刑事と女性の男女見本。硬質な筆致・明瞭な手元のメモ帳・力強い白黒明暗を確認。",
+              "en": "Weathered detective and composed woman conversing on a stark street; sculpted faces, heavy black masses, crisp hatching, coherent hands, and neutral monochrome."
+            }
+          }
+        },
+        {
+          "role": "showcase",
+          "file": "e0303595ad7fbe15c2e64d50176c33c3d3b8f3edaaf23c7c5805b6d281d3ccad.jpg",
+          "sha256": "e0303595ad7fbe15c2e64d50176c33c3d3b8f3edaaf23c7c5805b6d281d3ccad",
+          "width": 1024,
+          "height": 1024,
+          "thumb": "ccd6758a4705d0882a064e68211b46cd8774ca05e99e15eb2bd30173b6f8945b.jpg",
+          "thumb_sha256": "ccd6758a4705d0882a064e68211b46cd8774ca05e99e15eb2bd30173b6f8945b",
+          "prompt": {
+            "en": "Single dramatic waist-up three-quarter portrait: an original weathered forty-year-old Japanese detective with swept-back dark hair, firm jaw, and resolute shadowed gaze pulls the lapel of his structured trench coat closed against a stark minimalist evening street corner. Authentic Japanese gekiga dramatic manga monochrome ink drawing, bold heavy pure black G-pen and dry brush ink on neutral pure white #FFFFFF digital canvas with zero cream tint and zero paper texture, zero color, zero soft gray painterly washes, zero 3D lighting. Strong angular sculpted black outlines, solid realistic 7.5-head adult anatomy, weathered dramatic faces with strong brows, defined cheekbones, sculpted noses, resolute serious eyes, crisp ink shadow planes on jaw and neck. Rich deep solid black ink masses with deliberate crisp directional pen hatching for dramatic chiaroscuro contrast and minimal coarse halftone screentone, structured crisp jacket and collar folds. Stark dramatic minimal city-street background lines with high-contrast black-and-white graphic economy, no panel borders, no speech bubbles, no text, no sound effects, no signature."
+          },
+          "native_job_id": "218abeaa-8a6b-4bab-be97-56fe0f2b7603",
+          "requested_settings": {
+            "model": "nano-banana-2",
+            "aspect_ratio": "square",
+            "negative_prompt": null,
+            "references_used": [],
+            "source_images_used": []
+          },
+          "reported_settings": {
+            "model": "nano-banana-2",
+            "provider": "antigravity",
+            "mode": "text2img",
+            "native_job_id": "218abeaa-8a6b-4bab-be97-56fe0f2b7603"
+          },
+          "visual_review": {
+            "status": "self-reviewed",
+            "sha256": "e0303595ad7fbe15c2e64d50176c33c3d3b8f3edaaf23c7c5805b6d281d3ccad",
+            "observation": {
+              "ja": "コートの襟を引く刑事の単独見本。襟を掴む手の構造が自然で、頬・顎の硬質陰影と乾筆タッチが明快。",
+              "en": "Dramatic solo detective gripping his trench-coat lapel; coherent hand anatomy, carved facial shadow planes, bold dry-brush accents, and clean pure-white highlights."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

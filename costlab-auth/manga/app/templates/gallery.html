@@ -13,7 +13,7 @@
   {% for c in roots %}<a href="{{ c.url }}"{% if selected.root == c.id %} aria-current="true"{% endif %}>{{ c.title }}</a>{% endfor %}
 </nav>
 {% if active_model != 'gpt-image' and not model_ready|default(false) %}
-{{ empty(newui) }}
+{{ empty(newui, model_info.name) }}
 {% else %}
 <div class="gallery-layout">
   <details class="filter-panel" open>

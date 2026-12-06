@@ -2,6 +2,6 @@
 {% from "_model_empty.html" import empty %}
 {% block content %}
 <div class="gallery-intro"><p class="eyebrow">{{ model_info.name }} · {{ 'モデル別の見本' if lang == 'ja' else 'Model-specific examples' }}</p><h1>{{ empty_title }}</h1>{% if empty_path %}<p class="quiet-note">{{ empty_path }}</p>{% endif %}</div>
-{{ empty(newui) }}
+{{ empty(newui, model_info.name) }}
 <a class="text-link" href="{{ home_url }}">{{ newui.back }}</a>
 {% endblock %}
