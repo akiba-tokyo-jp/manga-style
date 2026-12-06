@@ -2,7 +2,7 @@
 {% block content %}
 <a class="text-link detail-back" href="{{ search_url }}">← {{ newui.back }}</a>
 <div class="node-head">
-<p class="eyebrow">Anima Turbo · {{ newui.detail }}</p>
+<p class="eyebrow">{{ model_info.name if model_info is defined else 'Anima Turbo' }} · {{ newui.detail }}</p>
 <h1>{{ title }}</h1><p class="node-summary">{{ summary }}</p>
 <p class="node-id">ID: <code>{{ entry.id }}</code></p>
 <p class="quiet-note">{{ newui.model_note }} {{ newui.requested_version }}: {{ entry.model_version }}</p>

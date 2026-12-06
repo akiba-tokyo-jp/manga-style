@@ -61,13 +61,19 @@ def main():
     actual_images = {'/' + p.relative_to(assets).as_posix() for p in (assets / 'files').rglob('*') if p.suffix in ('.jpg', '.png')}
     if actual_images != set(receipt['images']):
         raise RuntimeError('Exported image inventory differs from receipt')
-    tasks = [('json', '/v1/models', json.loads((assets / '_data/models.json').read_text(encoding='utf-8')))]
+    models_doc = json.loads((assets / '_data/models.json').read_text(encoding='utf-8'))
+    tasks = [('json', '/v1/models', models_doc)]
+    model_ids = [m['id'] for m in models_doc['models']]
     for lang in ('ja', 'en'):
-        for model in ('gpt-image', 'anima-turbo'):
+        for model in model_ids:
             tasks.append(('json', f'/v1/tree?lang={lang}&model={model}', json.loads((assets / f'_data/tree/{lang}-{model}.json').read_text(encoding='utf-8'))))
+    owner_by_nid = {}
+    for mid, nids in meta.get('model_visible', {}).items():
+        for nid in nids:
+            owner_by_nid[nid] = mid
     for nid in meta['visible']:
-        model = 'anima-turbo' if nid in meta.get('model_visible', {}).get('anima-turbo', []) else GPT
-        folder = assets / '_data/styles' / ('anima-turbo' if model != GPT else '')
+        model = owner_by_nid.get(nid, GPT)
+        folder = assets / '_data/styles' / (model if model != GPT else '')
         values = json.loads((folder / (nid + '.json')).read_text(encoding='utf-8'))
         for lang in ('ja', 'en'):
             tasks.append(('json', f'/v1/styles/{nid}?lang={lang}&model={model}', values[lang]))

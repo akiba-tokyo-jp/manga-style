@@ -1,7 +1,9 @@
 import { validateFilters } from './site/catalogue.mjs';
 
 const PLACEHOLDER = 'https://static.manga.invalid';
-const GPT = 'gpt-image', ANIMA = 'anima-turbo';
+const GPT = 'gpt-image', ANIMA = 'anima-turbo', GEMINI = 'gemini-nano-banana-2';
+const EXTRA_MODELS = new Set([ANIMA, GEMINI]);
+const ALL_MODELS = new Set([GPT, ...EXTRA_MODELS]);
 const CORS = { 'Access-Control-Allow-Origin': '*', 'Access-Control-Allow-Methods': 'GET',
   'Access-Control-Allow-Headers': 'Authorization', 'Access-Control-Max-Age': '600' };
 const CSP = "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'";
@@ -24,11 +26,11 @@ function routes(env, url) {
 function modelOf(request, url, api) {
   const explicit = url.searchParams.get('model');
   if (explicit !== null) {
-    if (explicit !== GPT && explicit !== ANIMA) throw new Error('unknown model');
+    if (!ALL_MODELS.has(explicit)) throw new Error('unknown model');
     return explicit;
   }
   const cookie = !api && request.headers.get('Cookie')?.split(';').map(v => v.trim()).find(v => v.startsWith('manga_model='))?.slice(12);
-  return cookie === ANIMA ? ANIMA : GPT;
+  return EXTRA_MODELS.has(cookie) ? cookie : GPT;
 }
 function result(body, request, { status = 200, type = 'application/json; charset=utf-8', cache = 'no-cache', model } = {}) {
   const url = new URL(request.url);
@@ -57,7 +59,7 @@ function page(body, request, lang, model, meta) {
   const genko = url.searchParams.get('client') === 'genko' || (request.headers.get('User-Agent') || '').includes('GenkoStudio');
   const compare = model === GPT && url.searchParams.get('view') === 'compare';
   const plang = url.searchParams.get('plang');
-  const keepPromptLanguage = model === ANIMA && ['ja', 'en'].includes(plang);
+  const keepPromptLanguage = EXTRA_MODELS.has(model) && ['ja', 'en'].includes(plang);
   const response = result(body.replaceAll(PLACEHOLDER, url.origin), request, { type: 'text/html; charset=utf-8', model });
   if (request.method === 'HEAD' || (!genko && !compare && !keepPromptLanguage)) return response;
   let rewriter = new HTMLRewriter();
@@ -98,13 +100,14 @@ export default {
       try { model = modelOf(request, url, api || path.startsWith('/files/')); } catch { return error(request, 400, 'unknown model'); }
       const style = path.match(/^\/v1\/styles\/([a-z0-9]+(?:-[a-z0-9]+)*)$/);
       if (style) {
-        const prefix = model === GPT ? '' : 'anima-turbo/';
+        const prefix = model === GPT ? '' : `${model}/`;
         const response = await asset(env, url, `/_data/styles/${prefix}${style[1]}.json`);
         return response.status === 200 ? json((await response.json())[lang], request) : error(request, 404, 'not found');
       }
       if (path === '/v1/tree') return json(await (await asset(env, url, `/_data/tree/${lang}-${model}.json`, true)).json(), request);
-      if (/^\/files\/anima-turbo\/[a-z0-9]+(?:-[a-z0-9]+)*\/[a-zA-Z0-9_.-]+\.(?:png|jpg)$/.test(path)) {
-        if (url.searchParams.has('model') && model !== ANIMA) return error(request, 404, 'not found');
+      const namespacedFile = path.match(/^\/files\/(anima-turbo|gemini-nano-banana-2)\/[a-z0-9]+(?:-[a-z0-9]+)*\/[a-zA-Z0-9_.-]+\.(?:png|jpg)$/);
+      if (namespacedFile) {
+        if (url.searchParams.has('model') && model !== namespacedFile[1]) return error(request, 404, 'not found');
         const response = await asset(env, url, path);
         const type = path.endsWith('.png') ? 'image/png' : 'image/jpeg';
         return response.status === 200 ? result(response.body, request, { type, cache: 'public, max-age=31536000, immutable' }) : error(request, 404, 'not found');
@@ -125,7 +128,8 @@ export default {
         const modelRoots = meta.model_roots?.[model] ?? meta.roots;
         const modelMeta = { ...meta, roots: modelRoots };
         const rootCategory = node?.[1] === 'n' && modelRoots.includes(node[2]);
-        const visible = model === GPT ? (meta.model_visible?.[GPT] || meta.visible) : meta.visible;
+        const gptVisible = meta.model_visible?.[GPT] || meta.visible;
+        const visible = model === GPT ? gptVisible : (meta.model_visible?.[model] ? [...gptVisible, ...meta.model_visible[model]] : meta.visible);
         if (node && !rootCategory && !visible.includes(node[2])) {
           const body = await (await asset(env, url, `/_data/error/${lang}-${model}.html`, true)).text();
           return result(body.replaceAll(PLACEHOLDER, url.origin), request, { status: 404, type: 'text/html; charset=utf-8', model });
@@ -137,6 +141,10 @@ export default {
         }
         if (path === '/api') return page(await (await asset(env, url, `/_data/guide/${lang}-${model}.html`, true)).text(), request, lang, model, meta);
         const bundle = await (await asset(env, url, `/_data/pages/${node[2]}.json`, true)).json();
+        if (!bundle[lang]?.[model]) {
+          const body = await (await asset(env, url, `/_data/error/${lang}-${model}.html`, true)).text();
+          return result(body.replaceAll(PLACEHOLDER, url.origin), request, { status: 404, type: 'text/html; charset=utf-8', model });
+        }
         const plang = model !== GPT ? 'en' : ['ja', 'en'].includes(url.searchParams.get('plang')) ? url.searchParams.get('plang') : lang;
         const body = bundle[lang][model][plang] ?? bundle[lang][model].ja;
         return page(body, request, lang, model, meta);

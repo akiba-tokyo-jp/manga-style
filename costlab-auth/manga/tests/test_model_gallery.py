@@ -220,6 +220,22 @@ class ModelGalleryTests(unittest.TestCase):
         self.assertEqual(models['anima-turbo']['name'], 'Anima Turbo')
         self.assertEqual(models['anima-turbo']['style_count'], 0)
         self.assertEqual(models['anima-turbo']['status'], 'preparing')
+        self.assertEqual(models['gemini-nano-banana-2']['name'], 'Gemini (Nano Banana 2)')
+        self.assertEqual(models['gemini-nano-banana-2']['style_count'], 0)
+        self.assertEqual(models['gemini-nano-banana-2']['status'], 'preparing')
+
+    def test_gemini_preparing_routes_stay_isolated_from_GPT(self):
+        r = self.client.get('/?model=gemini-nano-banana-2&lang=ja')
+        self.assertEqual(r.status_code, 200)
+        self.assertEqual(self.client.cookies.get('manga_model'), 'gemini-nano-banana-2')
+        self.assertIn('Gemini (Nano Banana 2)', r.text)
+        self.assertIn('準備中', r.text)
+        self.assertNotIn('/files/', r.text)
+        tree = self.client.get('/v1/tree?model=gemini-nano-banana-2')
+        self.assertEqual(tree.status_code, 200)
+        self.assertEqual(tree.json()['nodes'], [])
+        self.assertEqual(tree.json()['model']['id'], 'gemini-nano-banana-2')
+        self.assertEqual(self.client.get('/v1/styles/shonen-battle-bold-black?model=gemini-nano-banana-2').status_code, 404)
 
 
 class RunnerInventoryTests(unittest.TestCase):

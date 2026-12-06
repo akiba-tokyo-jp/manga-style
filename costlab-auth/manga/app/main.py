@@ -360,7 +360,7 @@ def api_guide(request: Request):
                examples=[f"{SITE_ORIGIN}/v1/tree"] + [f"{SITE_ORIGIN}/v1/styles/{i}" for i in EXAMPLE_IDS])
     model = requested_model(request)
     if model != GPT:
-        ctx.update(empty_title=TEXT[lang]['empty_heading'], empty_path='')
+        ctx.update(empty_title=TEXT[lang]['empty_heading'].replace('Anima Turbo', MODELS[model]['name']), empty_path='')
         return public_page('model_empty.html', request, ctx, model)
     return public_page("api.html", request, ctx, model)
 
