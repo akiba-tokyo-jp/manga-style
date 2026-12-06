@@ -1,5 +1,8 @@
 {% extends "base.html" %}
 {% block content %}
+{% set prompt_lang = prompt_lang if prompt_lang is defined else 'en' %}
+{% set show_negative = show_negative if show_negative is defined else true %}
+{% set prompt_lang_label = ('日本語' if lang == 'ja' else 'Japanese') if prompt_lang == 'ja' else 'English' %}
 <a class="text-link detail-back" href="{{ search_url }}">← {{ newui.back }}</a>
 <div class="node-head">
 <p class="eyebrow">{{ model_info.name if model_info is defined else 'Anima Turbo' }} · {{ newui.detail }}</p>
@@ -17,8 +20,8 @@
 <h3>{% if current.get('role') == 'mixed-gender' %}{{ '男女が登場する場面' if lang == 'ja' else 'Man and woman in one scene' }}{% elif current.get('role') == 'showcase' %}{{ '絵柄の魅力を見せる構図' if lang == 'ja' else 'Style showcase' }}{% else %}{{ ui.sample_heading }}{% endif %}</h3>
 <img class="sample-image" src="{{ view.url }}" width="{{ current.width }}" height="{{ current.height }}" alt="{{ title }} — {{ loop.index }}">
 
-<details class="sample-prompt"><summary>{{ ui.sample_prompt_heading }} — English</summary>
-<p id="sample-prompt-{{ loop.index0 }}" lang="en">{{ current.prompt.en }}</p>
+<details class="sample-prompt"><summary>{{ ui.sample_prompt_heading }} — {{ prompt_lang_label }}</summary>
+<p id="sample-prompt-{{ loop.index0 }}" lang="{{ prompt_lang }}">{{ current.prompt[prompt_lang] }}</p>
 <button class="button" type="button" data-copy-target="sample-prompt-{{ loop.index0 }}" data-copied="{{ ui.copied }}" data-failed="{{ ui.copy_failed }}">{{ newui.sample_copy }}</button><span class="copy-status" aria-live="polite"></span></details>
 
 
@@ -27,11 +30,12 @@
 </div>
 </section>
 <section class="prompt">
-<h2 id="prompt-heading">{{ ui.prompt_heading }} — English</h2>
-<p class="quiet-note">{{ '日本語は絵柄の説明です。生成に使った指示は英語です。' if lang == 'ja' else 'Descriptions are translated; the generation instructions are English.' }}</p>
-<textarea class="prompt-text" id="prompt-text" rows="12" readonly spellcheck="false" lang="en" aria-labelledby="prompt-heading">{{ style_text }}</textarea>
+<h2 id="prompt-heading">{{ ui.prompt_heading }} — {{ prompt_lang_label }}</h2>
+<p class="quiet-note">{% if prompt_lang == 'ja' %}{{ '生成に使った指示は日本語です。英語ページでも実送信した日本語プロンプトをそのまま表示します。' if lang == 'ja' else 'Titles and descriptions are translated; the exact generation instructions submitted to the model are Japanese.' }}{% else %}{{ '日本語は絵柄の説明です。生成に使った指示は英語です。' if lang == 'ja' else 'Descriptions are translated; the generation instructions are English.' }}{% endif %}</p>
+<textarea class="prompt-text" id="prompt-text" rows="12" readonly spellcheck="false" lang="{{ prompt_lang }}" aria-labelledby="prompt-heading">{{ style_text }}</textarea>
 <div class="copy-row"><button class="button" type="button" data-copy-target="prompt-text" data-copied="{{ ui.copied }}" data-failed="{{ ui.copy_failed }}">{{ newui.style_copy }}</button><span class="copy-status" aria-live="polite"></span></div>
 
+{% if show_negative %}
 <section class="negative-prompt" aria-labelledby="negative-heading">
 {% set negative = sample_views[0].sample.requested_settings.get('negative_prompt') %}
 {% set shared = namespace(matches=true) %}
@@ -45,6 +49,7 @@
 {% else %}<div class="copy-row"><button class="button" type="button" data-copy-target="negative-prompt-text" data-copied="{{ ui.copied }}" data-failed="{{ ui.copy_failed }}">{{ 'ネガティブをコピー' if lang == 'ja' else 'Copy negative prompt' }}</button><span class="copy-status" aria-live="polite"></span></div>{% endif %}
 {% else %}<p class="quiet-note" id="negative-not-shared">{{ '見本の生成条件が異なるため、共通のネガティブはありません。' if lang == 'ja' else 'The samples used different negative conditions; there is no shared negative prompt.' }}</p>{% endif %}
 </section>
+{% endif %}
 </section>
 <div class="actions"><div class="url-field"><label class="field-label" for="api-url">{{ ui.api_url_label }}</label><input class="url-input" id="api-url" value="{{ api_url }}" readonly><button class="button" type="button" data-copy-target="api-url" data-copied="{{ ui.copied }}" data-failed="{{ ui.copy_failed }}">{{ ui.copy_url }}</button><span class="copy-status" aria-live="polite"></span></div></div>
 </div>
