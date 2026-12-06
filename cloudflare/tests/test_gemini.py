@@ -32,8 +32,8 @@ class GeminiCatalogTests(unittest.TestCase):
         archive = root / 'test-gemini.zip'
         with zipfile.ZipFile(archive, 'w') as z:
             for idx, (role, color, job_id, scene) in enumerate((
-                ('mixed-gender', 'white', '11111111-1111-4111-8111-111111111111', 'One adult man and one adult woman at a station platform.'),
-                ('showcase', 'gray', '22222222-2222-4222-8222-222222222222', 'An adult character turning back on a quiet staircase.'),
+                ('mixed-gender', 'white', '11111111-1111-4111-8111-111111111111', '駅のホームで話す大人の男女2名。'),
+                ('showcase', 'gray', '22222222-2222-4222-8222-222222222222', '静かな階段で振り返る人物。'),
             )):
                 a = io.BytesIO()
                 Image.new('RGB', (1024, 1024), color).save(a, orig_format)
@@ -53,7 +53,7 @@ class GeminiCatalogTests(unittest.TestCase):
                     'height': 1024,
                     'thumb': tn,
                     'thumb_sha256': sha(thumb),
-                    'prompt': {'en': scene + ' Clean restrained Japanese manga ink lines, open white space.'},
+                    'prompt': {'ja': scene + '描き込みを抑えた日本のモノクロ漫画線、広い純白の余白。'},
                     'native_job_id': job_id,
                     'requested_settings': {
                         'model': 'nano-banana-2',
@@ -80,7 +80,7 @@ class GeminiCatalogTests(unittest.TestCase):
             'title': {'ja': '余白を活かした現代少年漫画線', 'en': 'Restrained contemporary shonen ink'},
             'summary': {'ja': '描き込みを抑えた少年漫画調', 'en': 'Restrained contemporary shonen lineart with open white space'},
             'features': {'expression': ['mono'], 'line': ['thin'], 'proportion': ['standard'], 'finish': ['tone']},
-            'prompt': {'en': 'Clean restrained Japanese manga ink lines, open white space.'},
+            'prompt': {'ja': '描き込みを抑えた日本のモノクロ漫画線、広い純白の余白。'},
             'model_version': 'nano-banana-2',
             'references': [{'title': 'Official manga preview', 'url': 'https://shonenjumpplus.com/series'}],
             'limitations': {'ja': '別人物での再現性は未検証', 'en': 'Repeatability across other casts is not established'},
@@ -109,6 +109,16 @@ class GeminiCatalogTests(unittest.TestCase):
                 bad['entries'][0]['samples'][0]['requested_settings']['references_used'] = [{'url': 'https://example.com/ref.png'}]
                 path.write_text(json.dumps(bad), encoding='utf-8')
                 with self.assertRaisesRegex(ValueError, 'prompt-only'):
+                    mod.load_catalog(path, root)
+                bad_lang = copy.deepcopy(original)
+                bad_lang['entries'][0]['prompt'] = {'en': 'English prompt'}
+                path.write_text(json.dumps(bad_lang), encoding='utf-8')
+                with self.assertRaisesRegex(ValueError, 'Japanese-only'):
+                    mod.load_catalog(path, root)
+                bad_neg = copy.deepcopy(original)
+                bad_neg['entries'][0]['samples'][0]['requested_settings']['negative_prompt'] = 'blurry'
+                path.write_text(json.dumps(bad_neg), encoding='utf-8')
+                with self.assertRaisesRegex(ValueError, 'negative'):
                     mod.load_catalog(path, root)
 
     def test_export_coexists_with_gpt_and_anima_without_mixing(self):
@@ -148,10 +158,23 @@ class GeminiCatalogTests(unittest.TestCase):
             self.assertEqual(routes['model_visible']['gemini-nano-banana-2'], ['gemini-clean-shonen-line'])
             api = json.loads((output / '_data/styles/gemini-nano-banana-2/gemini-clean-shonen-line.json').read_text(encoding='utf-8'))
             self.assertEqual(api['ja']['model'], {'id': 'gemini-nano-banana-2', 'version': 'nano-banana-2'})
+            self.assertEqual(set(api['ja']['prompt']), {'ja'})
             self.assertEqual(len(api['ja']['samples']), 2)
-            self.assertIsNone(api['ja']['samples'][0]['negative_prompt'])
+            self.assertEqual(set(api['ja']['samples'][0]['prompt']), {'ja'})
+            self.assertNotIn('negative_prompt', api['ja']['samples'][0])
             pages = json.loads((output / '_data/pages/gemini-clean-shonen-line.json').read_text(encoding='utf-8'))
-            self.assertIn('Gemini (Nano Banana 2)', pages['ja']['gemini-nano-banana-2']['en'])
+            detail_ja = pages['ja']['gemini-nano-banana-2']['ja']
+            detail_en = pages['en']['gemini-nano-banana-2']['ja']
+            self.assertIn('Gemini (Nano Banana 2)', detail_ja)
+            self.assertIn('lang="ja"', detail_ja)
+            self.assertIn('描き込みを抑えた日本のモノクロ漫画線、広い純白の余白。', detail_en)
+            for html_body in (detail_ja, detail_en):
+                self.assertNotIn('negative-prompt', html_body)
+                self.assertNotIn('negative-heading', html_body)
+                self.assertNotIn('negative-not-specified', html_body)
+            guide_ja = (output / '_data/guide/ja-gemini-nano-banana-2.html').read_text(encoding='utf-8')
+            self.assertIn('prompt.ja', guide_ja)
+            self.assertNotIn('ネガティブ欄', guide_ja)
             self.assertEqual(main.MODELS['gemini-nano-banana-2']['status'], 'preparing')
 
 

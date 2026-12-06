@@ -66,7 +66,7 @@ def load_catalog(path, archive_dir):
             url = urlsplit(reference['url'])
             require(url.scheme == 'https' and url.hostname and not url.username and not url.password, 'Unsafe Gemini reference URL')
         prompt = entry.get('prompt')
-        require(isinstance(prompt, dict) and set(prompt) == {'en'} and isinstance(prompt['en'], str) and prompt['en'].strip(), 'Gemini requires exact English-only prompts')
+        require(isinstance(prompt, dict) and set(prompt) == {'ja'} and isinstance(prompt['ja'], str) and prompt['ja'].strip(), 'Gemini requires exact Japanese-only prompts')
         require(isinstance(entry.get('features'), dict) and set(entry['features']) == set(FACETS), 'Invalid Gemini facets')
         for key, values in entry['features'].items():
             require(isinstance(values, list) and all(v in FACETS[key] for v in values), 'Unknown Gemini facet value')
@@ -76,8 +76,8 @@ def load_catalog(path, archive_dir):
         require(len({s.get('native_job_id') for s in samples}) == 2 and len({s.get('sha256') for s in samples}) == 2, 'Two independent original generations required')
         for sample in samples:
             sprompt = sample.get('prompt')
-            require(isinstance(sprompt, dict) and set(sprompt) == {'en'} and isinstance(sprompt['en'], str) and sprompt['en'].strip(), 'Gemini requires exact English-only prompts')
-            require(entry['prompt']['en'] in sprompt['en'], 'Sample omits the exact shared style recipe')
+            require(isinstance(sprompt, dict) and set(sprompt) == {'ja'} and isinstance(sprompt['ja'], str) and sprompt['ja'].strip(), 'Gemini requires exact Japanese-only prompts')
+            require(entry['prompt']['ja'] in sprompt['ja'], 'Sample omits the exact shared style recipe')
             review = sample.get('visual_review')
             require(isinstance(review, dict) and review.get('status') == 'self-reviewed' and review.get('sha256') == sample.get('sha256'), 'Missing hash-bound visual review')
             observation = review.get('observation')
@@ -85,7 +85,7 @@ def load_catalog(path, archive_dir):
             reported = sample.get('reported_settings', {})
             requested = sample.get('requested_settings', {})
             negative = requested.get('negative_prompt')
-            require(negative is None or (isinstance(negative, str) and len(negative.encode('utf-8')) <= 4096), 'Invalid Gemini negative prompt')
+            require(negative is None, 'Gemini does not accept negative prompts')
             require(reported.get('mode') == 'text2img' and not requested.get('references_used') and not requested.get('source_images_used'), 'Gemini examples must be prompt-only; image conditioning is not allowed')
             require(reported.get('model') == entry['model_version'] and requested.get('model') == entry['model_version'] and reported.get('provider') == PROVIDER, 'Gemini provenance model mismatch')
             require(isinstance(sample.get('native_job_id'), str) and JOB_ID.fullmatch(sample['native_job_id']) and reported.get('native_job_id') == sample['native_job_id'], 'Missing native generation job')
@@ -198,7 +198,6 @@ def add_to_export(stage, rows, store, main, write, image_records):
                         'subject': s.get('role', 'example'),
                         'url': image_url(row, 'file', s),
                         'prompt': s['prompt'],
-                        'negative_prompt': ({'en': s['requested_settings']['negative_prompt']} if s['requested_settings'].get('negative_prompt') is not None else None),
                     }
                     for s in row['samples']
                 ],
@@ -221,8 +220,10 @@ def add_to_export(stage, rows, store, main, write, image_records):
                 limitation=row['limitations'][lang],
                 sample_views=[{'sample': s, 'url': image_url(row, 'file', s)} for s in row['samples']],
                 sample=sample,
-                style_text=row['prompt']['en'],
-                full_prompt=sample['prompt']['en'],
+                prompt_lang='ja',
+                show_negative=False,
+                style_text=row['prompt']['ja'],
+                full_prompt=sample['prompt']['ja'],
                 api_url=main.SITE_ORIGIN + '/v1/styles/' + sid + '?model=' + MODEL,
                 copy_prefix=DISPLAY_NAME + ' / ' + category_title(root, lang) + ' / ' + sid,
                 category_notice=(((( '成人向け漫画の描法を参考にした別枠です。見本は成人の着衣・非露骨な表現です。' if lang == 'ja' else 'A separate adult-manga drawing-reference category. Samples show fully clothed adults in non-explicit scenes.')) if root == 'other' else None)),
@@ -238,7 +239,7 @@ def add_to_export(stage, rows, store, main, write, image_records):
                 'model_name': DISPLAY_NAME,
                 'thumb_url': '/files/' + MODEL + '/' + sid + '/' + sample['thumb'],
                 'url': model_url('/styles/' + sid, lang, False, MODEL),
-                'hay': ' '.join([sid, *row['title'].values(), *row['summary'].values(), row['prompt']['en']]).casefold(),
+                'hay': ' '.join([sid, *row['title'].values(), *row['summary'].values(), row['prompt']['ja']]).casefold(),
             }
         write('_data/styles/' + MODEL + '/' + sid + '.json', payloads)
         write('_data/pages/' + sid + '.json', pages)
@@ -302,4 +303,6 @@ def add_to_export(stage, rows, store, main, write, image_records):
         write('_data/gallery/' + lang + '-' + MODEL + '.html', gallery)
         guide_ctx = context(lang, '/api', DISPLAY_NAME + ' API')
         guide_ctx['example_id'] = rows[0]['id']
+        guide_ctx['prompt_lang'] = 'ja'
+        guide_ctx['show_negative'] = False
         write('_data/guide/' + lang + '-' + MODEL + '.html', main.env.get_template('anima_api.html').render(**guide_ctx))

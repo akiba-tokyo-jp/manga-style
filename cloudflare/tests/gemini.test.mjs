@@ -4,7 +4,7 @@ import worker from '../worker.mjs';
 
 test('Gemini API and namespaced images are independent from GPT and Anima', async () => {
   const seen = [];
-  const payload = { id: 'gemini-example', model: { id: 'gemini-nano-banana-2', version: 'nano-banana-2' }, prompt: { en: 'clean ink contours' } };
+  const payload = { id: 'gemini-example', model: { id: 'gemini-nano-banana-2', version: 'nano-banana-2' }, prompt: { ja: 'すっきりした純黒インク線' } };
   const env = { ASSETS: { async fetch(request) {
     const path = new URL(request.url).pathname; seen.push(path);
     if (path === '/_data/styles/gemini-nano-banana-2/gemini-example.json') return Response.json({ ja: payload, en: payload });
@@ -44,7 +44,7 @@ test('Gemini routes and cross-model style isolation never leak between Anima and
     if (path === '/_data/gallery/ja-gemini-nano-banana-2.html') return new Response('GEMINI GALLERY');
     if (path === '/_data/error/ja-gemini-nano-banana-2.html') return new Response('GEMINI NOT FOUND');
     if (path === '/_data/error/ja-anima-turbo.html') return new Response('ANIMA NOT FOUND');
-    if (path === '/_data/pages/gemini-example.json') return Response.json({ ja: { 'gemini-nano-banana-2': { en: 'GEMINI DETAIL' } } });
+    if (path === '/_data/pages/gemini-example.json') return Response.json({ ja: { 'gemini-nano-banana-2': { ja: 'GEMINI DETAIL JA' } } });
     return new Response('missing', { status: 404 });
   } } };
   const get = (path, init) => worker.fetch(new Request('https://preview.example' + path, init), env);

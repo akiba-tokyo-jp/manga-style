@@ -145,7 +145,7 @@ export default {
           const body = await (await asset(env, url, `/_data/error/${lang}-${model}.html`, true)).text();
           return result(body.replaceAll(PLACEHOLDER, url.origin), request, { status: 404, type: 'text/html; charset=utf-8', model });
         }
-        const plang = model !== GPT ? 'en' : ['ja', 'en'].includes(url.searchParams.get('plang')) ? url.searchParams.get('plang') : lang;
+        const plang = model !== GPT ? (model === GEMINI ? 'ja' : 'en') : ['ja', 'en'].includes(url.searchParams.get('plang')) ? url.searchParams.get('plang') : lang;
         const body = bundle[lang][model][plang] ?? bundle[lang][model].ja;
         return page(body, request, lang, model, meta);
       }
