@@ -61,6 +61,11 @@
       "tag": "gemini-ja-012",
       "asset": "gemini-ja-012.zip",
       "sha256": "ffe2eb5ae4cac3fb30baeadea3762deed5b1c7699ccd0101059fbfc99be3878c"
+    },
+    {
+      "tag": "gemini-ja-013",
+      "asset": "gemini-ja-013.zip",
+      "sha256": "1372189a5c3e5901109b275ab70a825aac2c107e26bf6c456ba1d918ccb7ec74"
     }
   ],
   "entries": [
@@ -13499,6 +13504,1126 @@
             "observation": {
               "ja": "太い眉と深い眉間の皺・鋭い眼光の短髪壮年男性が、襟を立てた腰丈の黒いジップ革ジャケットと細身の黒パンツ姿で片手を自然に下ろし片手をポケット付近に添えて正面を見据える膝下単独見本。硬質な黒つけペン主線と大胆な黒ベタ・鋭い白抜き、完全無トーン・無グレーの白肌と純白背景、下端の自然な接続、文字・枠線なしを確認。",
               "en": "Solo tone-free neo-gekiga monochrome portrait (below-knee framing) of a rugged chiseled short-haired man fixing a sharp forward gaze with one arm down and one hand near his pocket in a high-collar waist-length black leather zip jacket and slim black pants; expressive dip-pen ink, bold solid blacks cut by crisp white reflections, zero screentone or gray on pure white, and no text or borders."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "gemini-shonen-bold-millipen-slash-mono",
+      "category": "shonen",
+      "title": {
+        "ja": "少年・キレ太ミリペンと斜線カゲの無トーンモノクロ",
+        "en": "Shonen Bold Millipen & Diagonal Slash-Shadow Mono"
+      },
+      "summary": {
+        "ja": "キレのある中太の黒ミリペン主線とシャープな髪束・幾何学的に締まった黒ベタを軸に、衣服や首元の陰影にはトーンを使わず鋭い平行斜線ハッチングだけを最小限に入れ、肌と背景を完全な純白で抜いた現代週刊・Web少年漫画誌のスタイリッシュな無トーンモノクロ本編風。",
+        "en": "Stylish tone-free contemporary weekly/web shonen monochrome pairing crisp medium-bold black millipen contours, sharp hair spikes, and clean solid-black garment fills with minimal diagonal slash hatching on pure white."
+      },
+      "features": {
+        "expression": [
+          "mono"
+        ],
+        "line": [
+          "thick"
+        ],
+        "proportion": [
+          "standard"
+        ],
+        "finish": [
+          "solid"
+        ]
+      },
+      "prompt": {
+        "ja": "現代日本の週刊・Web少年漫画誌のスタイリッシュな無トーンモノクロ本編風。キレのある中太の黒ミリペン主線とシャープな髪束、幾何学的に締まった黒ベタを軸に、衣服の陰影にはトーンを使わず鋭い平行斜線ハッチングだけを最小限に入れ、肌と余白は完全な白のまま残し、グレー塗り・過剰な描き込み・紙目・文字・枠線・吹き出しを一切入れず、完全な純白（#FFFFFF）背景にクリアなモノクロ2D仕上げで描く。"
+      },
+      "model_version": "nano-banana-2",
+      "version": 1,
+      "updated_at": "2026-12-09T00:45:00Z",
+      "references": [
+        {
+          "title": "少年ジャンプ+ 公式連載一覧",
+          "url": "https://shonenjumpplus.com/series"
+        }
+      ],
+      "limitations": {
+        "ja": "中太ミリペン主線・まとまった黒ベタ・最小限の平行斜線カゲによる無トーンのキレが軸のため、網点トーンや中間グレー塗り・過剰な描き込みを加えると現代少年誌のすっきりしたモノクロ輪郭が重くなります。",
+        "en": "Built on crisp medium-bold millipen outlines, compact black masses, and sparse diagonal slash hatching without tones; adding screentones, gray washes, or dense rendering weighs down its clean shonen monochrome snap."
+      },
+      "samples": [
+        {
+          "role": "mixed-gender",
+          "file": "bcc90a5c62f884a0703fc151d30b5d117ffe13c73bcc6a552556b6ad9bee8f66.jpg",
+          "sha256": "bcc90a5c62f884a0703fc151d30b5d117ffe13c73bcc6a552556b6ad9bee8f66",
+          "width": 768,
+          "height": 1376,
+          "thumb": "f81195fef694d8ecbd25a72c94844af8b33c4321cde2dbf1e73b150d65e07044.jpg",
+          "thumb_sha256": "f81195fef694d8ecbd25a72c94844af8b33c4321cde2dbf1e73b150d65e07044",
+          "prompt": {
+            "ja": "黒のハーフジッププルオーバーを着て片手をポケットに入れた短髪少年と、白シャツにゆったりした黒カーディガンを羽織ったポニーテール少女が並んで立つ、膝下あたりで画面下端に自然につながる立ち絵構図、頭上と左右に十分な白余白。現代日本の週刊・Web少年漫画誌のスタイリッシュな無トーンモノクロ本編風。キレのある中太の黒ミリペン主線とシャープな髪束、幾何学的に締まった黒ベタを軸に、衣服の陰影にはトーンを使わず鋭い平行斜線ハッチングだけを最小限に入れ、肌と余白は完全な白のまま残し、グレー塗り・過剰な描き込み・紙目・文字・枠線・吹き出しを一切入れず、完全な純白（#FFFFFF）背景にクリアなモノクロ2D仕上げで描く。"
+          },
+          "native_job_id": "43d0ba2f-18b3-4ba6-836f-e978917a3ac3",
+          "requested_settings": {
+            "model": "nano-banana-2",
+            "aspect_ratio": "portrait",
+            "negative_prompt": null,
+            "references_used": [],
+            "source_images_used": []
+          },
+          "reported_settings": {
+            "model": "nano-banana-2",
+            "provider": "antigravity",
+            "mode": "text2img",
+            "native_job_id": "43d0ba2f-18b3-4ba6-836f-e978917a3ac3"
+          },
+          "visual_review": {
+            "status": "self-reviewed",
+            "sha256": "bcc90a5c62f884a0703fc151d30b5d117ffe13c73bcc6a552556b6ad9bee8f66",
+            "observation": {
+              "ja": "短い逆立ち黒髪に黒いハーフジップ立ち襟トップス・黒パンツ姿で片手をポケットに入れた少年と、黒ポニーテールに白襟付きシャツ・ゆったりした黒カーディガン・黒ミニスカート・黒靴下姿の少女が並んで立つ膝下〜すね付近の2人立ち絵見本。明瞭な黒ミリペン主線と大きく整理された黒ベタ、首元やスカート下の最小限の平行斜線カゲ、無トーン・白肌・純白背景、下端の自然な接続、文字・枠線なしを確認。",
+              "en": "Tone-free contemporary shonen monochrome pair (lower-shin framing) of a spiky-black-haired boy with one hand pocketed in a black half-zip stand-collar top and black pants beside a black-ponytail girl in a white collared shirt, loose black cardigan, short black skirt, and black socks; crisp black millipen lines, clean solid-black fills, minimal diagonal slash hatching on pure white, and no text or borders."
+            }
+          }
+        },
+        {
+          "role": "showcase",
+          "file": "135e7e220414999a8b94178ceecdf6565aea9a0bdf945a758bd1c62965653ba2.jpg",
+          "sha256": "135e7e220414999a8b94178ceecdf6565aea9a0bdf945a758bd1c62965653ba2",
+          "width": 768,
+          "height": 1376,
+          "thumb": "35ae5adfd6172ff5b0498d7310c57d669afb6212bf45da2c52ce5b6e82888328.jpg",
+          "thumb_sha256": "35ae5adfd6172ff5b0498d7310c57d669afb6212bf45da2c52ce5b6e82888328",
+          "prompt": {
+            "ja": "袖をまくった白シャツの上から黒のナイロンベストを着て前を向いて立つ短髪少年、膝下あたりで画面下端に自然につながる立ち絵構図、頭上と左右に十分な白余白。現代日本の週刊・Web少年漫画誌のスタイリッシュな無トーンモノクロ本編風。キレのある中太の黒ミリペン主線とシャープな髪束、幾何学的に締まった黒ベタを軸に、衣服の陰影にはトーンを使わず鋭い平行斜線ハッチングだけを最小限に入れ、肌と余白は完全な白のまま残し、グレー塗り・過剰な描き込み・紙目・文字・枠線・吹き出しを一切入れず、完全な純白（#FFFFFF）背景にクリアなモノクロ2D仕上げで描く。"
+          },
+          "native_job_id": "ecc12935-76d5-4860-b695-b3cb0216bd34",
+          "requested_settings": {
+            "model": "nano-banana-2",
+            "aspect_ratio": "portrait",
+            "negative_prompt": null,
+            "references_used": [],
+            "source_images_used": []
+          },
+          "reported_settings": {
+            "model": "nano-banana-2",
+            "provider": "antigravity",
+            "mode": "text2img",
+            "native_job_id": "ecc12935-76d5-4860-b695-b3cb0216bd34"
+          },
+          "visual_review": {
+            "status": "self-reviewed",
+            "sha256": "135e7e220414999a8b94178ceecdf6565aea9a0bdf945a758bd1c62965653ba2",
+            "observation": {
+              "ja": "短い黒髪の少年が袖をまくった白いボタンシャツの上から前開きの黒い立ち襟ナイロンベストと白い長ズボンを着て正面に立つすね付近の単独見本。中太の外形線と細めの内部線、髪とベストの締まった黒ベタ、首元・袖口・腰回りの控えめな斜線カゲ、無トーン・白肌・純白背景、下端の自然な接続、文字・枠線なしを確認。",
+              "en": "Solo tone-free shonen monochrome portrait (lower-shin framing) of a short-black-haired boy standing straight in a rolled-sleeve white button shirt under an open black stand-collar nylon vest and white trousers; crisp medium-bold contours, solid black hair and vest blocks, sparse diagonal slash hatching, pure white background, and no text or borders."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "gemini-shojo-soft-signpen-gloss-mono",
+      "category": "shojo",
+      "title": {
+        "ja": "少女・柔らか細サインペンと黒髪ツヤの白余白モノクロ",
+        "en": "Shojo Soft Fine-Signpen & Glossy Hair Mono"
+      },
+      "summary": {
+        "ja": "わずかに丸みがあり視認性の高い黒の細サインペン主線で柔らかな髪束と澄んだ瞳を描き、黒髪のツヤと瞳の要所だけをすっきりした黒ベタと白抜きハイライトで締め、トーンやグレー塗りを一切使わず広い純白余白を生かした現代少女漫画誌の透明感ある無トーンモノクロ本編風。",
+        "en": "Airy tone-free contemporary shojo monochrome drawn with slightly rounded legible fine black sign-pen contours, clear expressive eyes, and glossy solid-black hair accented by crisp white highlights against wide pure-white space."
+      },
+      "features": {
+        "expression": [
+          "mono"
+        ],
+        "line": [
+          "thin"
+        ],
+        "proportion": [
+          "standard"
+        ],
+        "finish": [
+          "solid"
+        ]
+      },
+      "prompt": {
+        "ja": "現代日本の少女漫画誌の透明感ある無トーンモノクロ本編風。わずかに丸みがあり視認性の高い黒の細サインペン主線で柔らかな髪束と澄んだ瞳を描き、黒髪のツヤと瞳の要所だけをすっきりした黒ベタと白抜きハイライトで締め、トーンやグレー塗りを一切使わず肌と余白は完全な白のまま残し、過剰な装飾・描き込み・紙目・文字・枠線・吹き出しを一切入れず、完全な純白（#FFFFFF）背景に軽やかなモノクロ2D仕上げで描く。"
+      },
+      "model_version": "nano-banana-2",
+      "version": 1,
+      "updated_at": "2026-12-09T00:45:00Z",
+      "references": [
+        {
+          "title": "別冊マーガレット 公式",
+          "url": "https://betsuma.shueisha.co.jp/"
+        }
+      ],
+      "limitations": {
+        "ja": "柔らかな細サインペン線・黒髪の白抜きツヤ・無トーンの広い白余白で透明感を保つため、網点トーンや灰色ぼかし・過剰な背景装飾を加えると現代少女漫画本編の軽やかな抜きの美しさが損なわれます。",
+        "en": "Relies on soft fine sign-pen lines, glossy white-highlighted black hair, and generous tone-free white margins; adding screentones, gray gradients, or ornate backgrounds crowds its clean shojo translucency."
+      },
+      "samples": [
+        {
+          "role": "mixed-gender",
+          "file": "7af29fb90cff9333cdb3b5ad1d815a1088e4e66cc250eb98f283df60772fa4ac.jpg",
+          "sha256": "7af29fb90cff9333cdb3b5ad1d815a1088e4e66cc250eb98f283df60772fa4ac",
+          "width": 768,
+          "height": 1376,
+          "thumb": "67214404284f76f2411379044d88a7a50c0832f47b8bafc3f7fa5fab2f7a3fd2.jpg",
+          "thumb_sha256": "67214404284f76f2411379044d88a7a50c0832f47b8bafc3f7fa5fab2f7a3fd2",
+          "prompt": {
+            "ja": "ツヤのある黒ロングヘアに白ブラウスの少女と、爽やかな黒短髪にニットベスト姿の少年が穏やかに微笑んで並ぶ、膝下あたりで画面下端に自然につながる立ち絵構図、頭上と左右に十分な白余白。現代日本の少女漫画誌の透明感ある無トーンモノクロ本編風。わずかに丸みがあり視認性の高い黒の細サインペン主線で柔らかな髪束と澄んだ瞳を描き、黒髪のツヤと瞳の要所だけをすっきりした黒ベタと白抜きハイライトで締め、トーンやグレー塗りを一切使わず肌と余白は完全な白のまま残し、過剰な装飾・描き込み・紙目・文字・枠線・吹き出しを一切入れず、完全な純白（#FFFFFF）背景に軽やかなモノクロ2D仕上げで描く。"
+          },
+          "native_job_id": "1650c3c7-f200-4799-b6b0-33b044070002",
+          "requested_settings": {
+            "model": "nano-banana-2",
+            "aspect_ratio": "portrait",
+            "negative_prompt": null,
+            "references_used": [],
+            "source_images_used": []
+          },
+          "reported_settings": {
+            "model": "nano-banana-2",
+            "provider": "antigravity",
+            "mode": "text2img",
+            "native_job_id": "1650c3c7-f200-4799-b6b0-33b044070002"
+          },
+          "visual_review": {
+            "status": "self-reviewed",
+            "sha256": "7af29fb90cff9333cdb3b5ad1d815a1088e4e66cc250eb98f283df60772fa4ac",
+            "observation": {
+              "ja": "長い黒髪に白抜きツヤと大きな瞳の丸襟長袖ブラウス・プリーツスカート姿の少女と、短い黒髪に襟付きシャツ・Vネックベスト・長ズボン姿の背の高い少年が正面を向いて穏やかに微笑む膝下〜すね付近の2人立ち絵見本。滑らかな細サインペン主線、黒髪のツヤベタと白抜き、無トーン・無グレー・白肌・純白背景、下端の自然な接続、文字・枠線なしを確認。",
+              "en": "Tone-free shojo monochrome pair (below-knee/shin framing) of a smiling long-black-haired girl in a round-collar long-sleeve blouse and pleated skirt beside a taller short-black-haired boy in a collared shirt, V-neck vest, and trousers; soft fine sign-pen contours, crisp white hair gloss highlights, zero screentone or gray on pure white, and no text or borders."
+            }
+          }
+        },
+        {
+          "role": "showcase",
+          "file": "1fc1a8634d38b7d8675e56df433edaef25662500ad7820d06095a5f48afe3ff1.jpg",
+          "sha256": "1fc1a8634d38b7d8675e56df433edaef25662500ad7820d06095a5f48afe3ff1",
+          "width": 768,
+          "height": 1376,
+          "thumb": "4ddbd2939b85609e2d7c82f7935c040d3479d1e479a11599f0bfa0fc8c1c02ec.jpg",
+          "thumb_sha256": "4ddbd2939b85609e2d7c82f7935c040d3479d1e479a11599f0bfa0fc8c1c02ec",
+          "prompt": {
+            "ja": "白抜きハイライトが映える黒髪のセミロング少女が、リボン付きブラウスとロングスカートを着て軽く振り返り微笑む、膝下あたりで画面下端に自然につながる立ち絵構図、頭上と左右に十分な白余白。現代日本の少女漫画誌の透明感ある無トーンモノクロ本編風。わずかに丸みがあり視認性の高い黒の細サインペン主線で柔らかな髪束と澄んだ瞳を描き、黒髪のツヤと瞳の要所だけをすっきりした黒ベタと白抜きハイライトで締め、トーンやグレー塗りを一切使わず肌と余白は完全な白のまま残し、過剰な装飾・描き込み・紙目・文字・枠線・吹き出しを一切入れず、完全な純白（#FFFFFF）背景に軽やかなモノクロ2D仕上げで描く。"
+          },
+          "native_job_id": "85285079-55ab-48b1-8f65-4aa1ff8f8808",
+          "requested_settings": {
+            "model": "nano-banana-2",
+            "aspect_ratio": "portrait",
+            "negative_prompt": null,
+            "references_used": [],
+            "source_images_used": []
+          },
+          "reported_settings": {
+            "model": "nano-banana-2",
+            "provider": "antigravity",
+            "mode": "text2img",
+            "native_job_id": "85285079-55ab-48b1-8f65-4aa1ff8f8808"
+          },
+          "visual_review": {
+            "status": "self-reviewed",
+            "sha256": "1fc1a8634d38b7d8675e56df433edaef25662500ad7820d06095a5f48afe3ff1",
+            "observation": {
+              "ja": "白抜きハイライトが映える長い黒髪の少女が、首元にリボンを結んだ長袖ブラウスと広がるロングスカートを着て体を斜めに向け軽く振り返り微笑む裾下〜すね付近の単独見本。柔らかな黒細サインペン主線と艶やかな黒髪ベタ、無トーン・白肌・純白背景、下端への自然な連続、文字・枠線なしを確認。",
+              "en": "Solo tone-free shojo monochrome portrait (below-skirt/shin framing) of a smiling long-black-haired girl glancing back over her shoulder in a bow-tie long-sleeve blouse and flowing long skirt; soft legible fine black sign-pen lines, glossy solid-black hair with white ribbons of light, zero tones on pure white, and no text or borders."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "gemini-seinen-crisp-gpen-rust-slate-color",
+      "category": "seinen",
+      "title": {
+        "ja": "青年・硬質細Gペンと錆朱・墨グレーのモダン扉カラー",
+        "en": "Seinen Crisp G-Pen & Rust-Slate Modern Opener Color"
+      },
+      "summary": {
+        "ja": "硬質で端正な黒の細Gペン主線で自然な写実寄り頭身と落ち着いた表情を簡潔に描き、衣服の配色だけにマットな錆朱と落ち着いた墨グレーの2色をフラットに置き、肌と背景を完全な純白のまま残した現代青年漫画誌のモダンな限定2色カラー扉風。",
+        "en": "Modern contemporary seinen two-color opener combining crisp disciplined fine black G-pen linework, realistic calm proportions, and flat matte rust-vermilion and sumi-gray garment fills over pure-white skin and background."
+      },
+      "features": {
+        "expression": [
+          "color"
+        ],
+        "line": [
+          "thin"
+        ],
+        "proportion": [
+          "realistic"
+        ],
+        "finish": [
+          "solid"
+        ]
+      },
+      "prompt": {
+        "ja": "現代日本の青年漫画誌のモダンな限定2色カラー扉風。硬質で端正な黒の細Gペン主線で自然な写実寄り頭身と落ち着いた表情を簡潔に描き、衣服の配色だけにマットな錆朱と落ち着いた墨グレーの2色をフラットに置き、肌と余白は完全な白のまま残し、グラデーション・厚塗り・過剰な描き込み・紙目・文字・枠線・吹き出しを一切入れず、完全な純白（#FFFFFF）背景に端正な2D仕上げで描く。"
+      },
+      "model_version": "nano-banana-2",
+      "version": 1,
+      "updated_at": "2026-12-09T00:45:00Z",
+      "references": [
+        {
+          "title": "アフタヌーン 公式",
+          "url": "https://afternoon.kodansha.co.jp/"
+        }
+      ],
+      "limitations": {
+        "ja": "硬質な細Gペン線・黒髪ベタ・錆朱と墨グレーのフラット2色配色・白肌の抑制された構成が核のため、第3の有彩色やグラデーション・厚塗り陰影を加えるとモダン青年誌扉の引き締まった静けさが崩れます。",
+        "en": "Anchored by crisp fine G-pen lines, black hair accents, and flat matte rust-red and sumi-gray clothing over white skin; adding extra hues, gradients, or painterly modeling breaks its restrained modern seinen editorial tone."
+      },
+      "samples": [
+        {
+          "role": "mixed-gender",
+          "file": "29f273cbff93adc20a199ff45e7e353bc7cd5aeead08428515374f7e741eea77.jpg",
+          "sha256": "29f273cbff93adc20a199ff45e7e353bc7cd5aeead08428515374f7e741eea77",
+          "width": 768,
+          "height": 1376,
+          "thumb": "f9c74343a6885f729a799e5c32f635daa474f766b106a10d76bc3fbdead158cd.jpg",
+          "thumb_sha256": "f9c74343a6885f729a799e5c32f635daa474f766b106a10d76bc3fbdead158cd",
+          "prompt": {
+            "ja": "墨グレーのジャケットに白Tシャツの30代前後短髪男性と、錆朱のロングシャツに黒パンツのボブヘア女性が並んで立つ、膝下あたりで画面下端に自然につながる立ち絵構図、頭上と左右に十分な白余白。現代日本の青年漫画誌のモダンな限定2色カラー扉風。硬質で端正な黒の細Gペン主線で自然な写実寄り頭身と落ち着いた表情を簡潔に描き、衣服の配色だけにマットな錆朱と落ち着いた墨グレーの2色をフラットに置き、肌と余白は完全な白のまま残し、グラデーション・厚塗り・過剰な描き込み・紙目・文字・枠線・吹き出しを一切入れず、完全な純白（#FFFFFF）背景に端正な2D仕上げで描く。"
+          },
+          "native_job_id": "72a60640-800c-4c42-8580-e962599e998a",
+          "requested_settings": {
+            "model": "nano-banana-2",
+            "aspect_ratio": "portrait",
+            "negative_prompt": null,
+            "references_used": [],
+            "source_images_used": []
+          },
+          "reported_settings": {
+            "model": "nano-banana-2",
+            "provider": "antigravity",
+            "mode": "text2img",
+            "native_job_id": "72a60640-800c-4c42-8580-e962599e998a"
+          },
+          "visual_review": {
+            "status": "self-reviewed",
+            "sha256": "29f273cbff93adc20a199ff45e7e353bc7cd5aeead08428515374f7e741eea77",
+            "observation": {
+              "ja": "短い黒髪に墨グレーのジャケットとパンツ・白い丸首Tシャツ姿で片手をポケットに入れた30代前後男性と、黒いボブヘアに錆朱のロングシャツ・黒パンツ姿の落ち着いた女性が並んで立つ膝下〜すね付近の2人立ち絵見本。硬質な黒細Gペン主線と黒髪ベタ、マットな錆朱・墨グレーのフラット塗り、白肌・純白背景、下端の自然な接続、文字・枠線なしを確認。",
+              "en": "Modern seinen two-color pair (below-knee/shin framing) of a calm short-black-haired man with one hand pocketed in a matte sumi-gray jacket, matching trousers, and white tee beside a black-bobbed woman in a flat rust-red long shirt and black pants; crisp fine black G-pen contours, solid black hair, white skin on pure white, and no text or borders."
+            }
+          }
+        },
+        {
+          "role": "showcase",
+          "file": "62f08ef5446808b2548fee532e8777b0c0f858bd7fac95197e668d0028839a9a.jpg",
+          "sha256": "62f08ef5446808b2548fee532e8777b0c0f858bd7fac95197e668d0028839a9a",
+          "width": 768,
+          "height": 1376,
+          "thumb": "70a09b4595380dfbf3aa4db74ef75f99e13a5335a65db00f3f05eea7b821cc1b.jpg",
+          "thumb_sha256": "70a09b4595380dfbf3aa4db74ef75f99e13a5335a65db00f3f05eea7b821cc1b",
+          "prompt": {
+            "ja": "錆朱のワークジャケットを羽織り墨グレーのインナーを着て軽く斜め前を見つめる無造作な黒髪の青年男性、膝下あたりで画面下端に自然につながる立ち絵構図、頭上と左右に十分な白余白。現代日本の青年漫画誌のモダンな限定2色カラー扉風。硬質で端正な黒の細Gペン主線で自然な写実寄り頭身と落ち着いた表情を簡潔に描き、衣服の配色だけにマットな錆朱と落ち着いた墨グレーの2色をフラットに置き、肌と余白は完全な白のまま残し、グラデーション・厚塗り・過剰な描き込み・紙目・文字・枠線・吹き出しを一切入れず、完全な純白（#FFFFFF）背景に端正な2D仕上げで描く。"
+          },
+          "native_job_id": "71c3ad63-4377-4504-b5f0-1180bee5bd75",
+          "requested_settings": {
+            "model": "nano-banana-2",
+            "aspect_ratio": "portrait",
+            "negative_prompt": null,
+            "references_used": [],
+            "source_images_used": []
+          },
+          "reported_settings": {
+            "model": "nano-banana-2",
+            "provider": "antigravity",
+            "mode": "text2img",
+            "native_job_id": "71c3ad63-4377-4504-b5f0-1180bee5bd75"
+          },
+          "visual_review": {
+            "status": "self-reviewed",
+            "sha256": "62f08ef5446808b2548fee532e8777b0c0f858bd7fac95197e668d0028839a9a",
+            "observation": {
+              "ja": "毛先の跳ねる無造作な黒短髪の青年男性が、マットな錆朱の襟付きワークジャケットの下に墨グレーの丸首インナーとパンツを合わせてわずかに斜め向きで立つ太もも〜膝上の単独見本。端正な黒細Gペン主線と黒髪ベタ、錆朱・墨グレー2色フラット塗り、白肌・純白背景、下端の自然な接続、文字・枠線なしを確認。",
+              "en": "Solo modern seinen two-color portrait (mid-thigh framing) of a composed tousled-black-haired young man standing slightly angled in a flat matte rust-red collared work jacket over a sumi-gray crew-neck top and trousers; disciplined fine black G-pen lines, flat two-color garments, pure white skin and background, and no text or borders."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "gemini-josei-brownpen-latte-steel-color",
+      "category": "josei",
+      "title": {
+        "ja": "女性・濃茶細ペンとカフェオレ・くすみ青の都会派カラー",
+        "en": "Josei Dark-Brown Pen & Latte-Steel Editorial Color"
+      },
+      "summary": {
+        "ja": "温かみのあるこげ茶の細ペン主線ですらりとした自然な頭身と上品な表情を省線気味に描き、衣服と小物だけにカフェオレベージュとくすみスレートブルーの2色をフラットに置き、髪と肌・背景を純白で抜いた現代女性漫画誌の洗練された都会派カラー扉風。",
+        "en": "Refined urban contemporary josei editorial color opener using warm dark-brown fine-pen contours, slender spare linework, and flat cafe-au-lait beige and muted slate-blue garment accents against white hair, skin, and pure-white space."
+      },
+      "features": {
+        "expression": [
+          "color"
+        ],
+        "line": [
+          "thin"
+        ],
+        "proportion": [
+          "realistic"
+        ],
+        "finish": [
+          "solid"
+        ]
+      },
+      "prompt": {
+        "ja": "現代日本の女性漫画誌の洗練された都会派カラー扉風。温かみのあるこげ茶の細ペン主線ですらりとした自然な頭身と上品な表情を省線気味に描き、衣服と小物だけにカフェオレベージュとくすみスレートブルーの2色をフラットに置き、肌と余白は完全な白のまま残し、グラデーション・厚塗り・過剰な装飾・紙目・文字・枠線・吹き出しを一切入れず、完全な純白（#FFFFFF）背景に軽やかな2D仕上げで描く。"
+      },
+      "model_version": "nano-banana-2",
+      "version": 1,
+      "updated_at": "2026-12-09T00:45:00Z",
+      "references": [
+        {
+          "title": "FEEL web 公式作品一覧",
+          "url": "https://feelweb.jp/"
+        }
+      ],
+      "limitations": {
+        "ja": "こげ茶細ペンの省線表現・白抜きの髪と肌・カフェオレベージュとくすみスレートブルーの抑えた配色バランスが核のため、黒の重いベタや高彩度色・厚塗り陰影を足すと都会派女性漫画の洗練された軽やかさが損なわれます。",
+        "en": "Relies on spare dark-brown fine-pen ink, unfilled white hair and skin, and understated cafe-au-lait and slate-blue tones; heavy black fills, saturated colors, or painterly shading diminish its chic urban josei lightness."
+      },
+      "samples": [
+        {
+          "role": "mixed-gender",
+          "file": "378a1f4759127190f27fb84b8f690bd1d833c14798c14062616c3489e1e04c5f.jpg",
+          "sha256": "378a1f4759127190f27fb84b8f690bd1d833c14798c14062616c3489e1e04c5f",
+          "width": 768,
+          "height": 1376,
+          "thumb": "d9c1db2fcf25f36f359a6da9c1139121a8625906384c564be2e7bff4ac2dfc1a.jpg",
+          "thumb_sha256": "d9c1db2fcf25f36f359a6da9c1139121a8625906384c564be2e7bff4ac2dfc1a",
+          "prompt": {
+            "ja": "カフェオレ色のノーカラーコートを着たまとめ髪女性と、白シャツにくすみブルーのカーディガンを羽織った穏やかな短髪男性が並んで立つ、膝下あたりで画面下端に自然につながる立ち絵構図、頭上と左右に十分な白余白。現代日本の女性漫画誌の洗練された都会派カラー扉風。温かみのあるこげ茶の細ペン主線ですらりとした自然な頭身と上品な表情を省線気味に描き、衣服と小物だけにカフェオレベージュとくすみスレートブルーの2色をフラットに置き、肌と余白は完全な白のまま残し、グラデーション・厚塗り・過剰な装飾・紙目・文字・枠線・吹き出しを一切入れず、完全な純白（#FFFFFF）背景に軽やかな2D仕上げで描く。"
+          },
+          "native_job_id": "6b3534ec-fd91-4c6c-819b-9f781cae83aa",
+          "requested_settings": {
+            "model": "nano-banana-2",
+            "aspect_ratio": "portrait",
+            "negative_prompt": null,
+            "references_used": [],
+            "source_images_used": []
+          },
+          "reported_settings": {
+            "model": "nano-banana-2",
+            "provider": "antigravity",
+            "mode": "text2img",
+            "native_job_id": "6b3534ec-fd91-4c6c-819b-9f781cae83aa"
+          },
+          "visual_review": {
+            "status": "self-reviewed",
+            "sha256": "378a1f4759127190f27fb84b8f690bd1d833c14798c14062616c3489e1e04c5f",
+            "observation": {
+              "ja": "低い位置で髪をまとめた穏やかな女性（カフェオレベージュのノーカラーロングコート・白インナー・白パンツ・小型ショルダーバッグ）と、横分け短髪の男性（白襟付きシャツ・くすみスレートブルーのカーディガン・青灰色パンツ）が並んで微笑む膝下〜すね付近の2人立ち絵見本。細いこげ茶ペン主線と白抜きの髪・肌、控えめな都会派配色、純白背景、下端の自然な接続、文字・枠線なしを確認。",
+              "en": "Urban josei editorial color pair (below-knee/shin framing) of a smiling low-bun woman in a cafe-au-lait collarless long coat, white inner/pants, and small shoulder bag beside a taller short-haired man in a white shirt, muted slate-blue cardigan, and blue-gray pants; spare fine dark-brown pen contours, unfilled hair and skin on pure white, and no text or borders."
+            }
+          }
+        },
+        {
+          "role": "showcase",
+          "file": "c2aaf3e9dfd35ba4a12fe18c9b2c86037b42cd1a05508bf7e87e36ba6a8a2732.jpg",
+          "sha256": "c2aaf3e9dfd35ba4a12fe18c9b2c86037b42cd1a05508bf7e87e36ba6a8a2732",
+          "width": 768,
+          "height": 1376,
+          "thumb": "1707490f590ccb95932504008332c75e7e488fa6004bf313f5db27492456ff15.jpg",
+          "thumb_sha256": "1707490f590ccb95932504008332c75e7e488fa6004bf313f5db27492456ff15",
+          "prompt": {
+            "ja": "くすみスレートブルーのニットにカフェオレ色のタイトスカートを合わせ小さなハンドバッグを持つボブヘアの女性、膝下あたりで画面下端に自然につながる立ち絵構図、頭上と左右に十分な白余白。現代日本の女性漫画誌の洗練された都会派カラー扉風。温かみのあるこげ茶の細ペン主線ですらりとした自然な頭身と上品な表情を省線気味に描き、衣服と小物だけにカフェオレベージュとくすみスレートブルーの2色をフラットに置き、肌と余白は完全な白のまま残し、グラデーション・厚塗り・過剰な装飾・紙目・文字・枠線・吹き出しを一切入れず、完全な純白（#FFFFFF）背景に軽やかな2D仕上げで描く。"
+          },
+          "native_job_id": "5c575280-5a00-4b13-b0ca-9330e9b23973",
+          "requested_settings": {
+            "model": "nano-banana-2",
+            "aspect_ratio": "portrait",
+            "negative_prompt": null,
+            "references_used": [],
+            "source_images_used": []
+          },
+          "reported_settings": {
+            "model": "nano-banana-2",
+            "provider": "antigravity",
+            "mode": "text2img",
+            "native_job_id": "5c575280-5a00-4b13-b0ca-9330e9b23973"
+          },
+          "visual_review": {
+            "status": "self-reviewed",
+            "sha256": "c2aaf3e9dfd35ba4a12fe18c9b2c86037b42cd1a05508bf7e87e36ba6a8a2732",
+            "observation": {
+              "ja": "ゆるいウェーブボブヘアの女性が、くすみスレートブルーの長袖ニットとカフェオレベージュの膝下丈タイトスカートを合わせ、片手を腰前に添えもう片手で小型ベージュハンドバッグを持って微笑むすね付近の単独見本。細いこげ茶ペン主線と省線のしわ描写、白抜きの髪・肌、カフェオレとくすみ青の都会派配色、純白背景、下端の自然な接続、文字・枠線なしを確認。",
+              "en": "Solo urban josei editorial color portrait (shin framing) of a smiling wavy-bob woman resting one hand near her waist and holding a small beige handbag in a muted slate-blue long-sleeve knit and cafe-au-lait midi pencil skirt; delicate dark-brown fine-pen lines, unfilled hair and skin on pure white, and no text or borders."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "gemini-kodomo-bold-millipen-halftone-mono",
+      "category": "kodomo",
+      "title": {
+        "ja": "児童・キレ太ミリペンと1段粗網点の元気モノクロ",
+        "en": "Kodomo Bold Millipen & Single Halftone Mono"
+      },
+      "summary": {
+        "ja": "均一で弾むような黒の太めミリペン主線で親しみやすい約3頭身前後の低頭身と大きな瞳をくっきり描き、黒ベタは髪や靴の要所に絞り、ベストや帽子・サロペットなど衣服の一部にだけ分かりやすい1段網点トーンを最小限に貼った現代児童漫画誌の元気なモノクロ本編風。",
+        "en": "Upbeat contemporary kodomo monochrome drawn with bold bouncy black millipen outlines, lively ~3-head chibi proportions, large cheerful eyes, selective black hair/shoe fills, and clean single-step halftone screentone limited to key garments on pure white."
+      },
+      "features": {
+        "expression": [
+          "mono"
+        ],
+        "line": [
+          "thick"
+        ],
+        "proportion": [
+          "chibi"
+        ],
+        "finish": [
+          "tone"
+        ]
+      },
+      "prompt": {
+        "ja": "現代日本の児童漫画誌の元気なモノクロ本編風。均一で弾むような黒の太めミリペン主線で親しみやすい低頭身と大きな瞳をくっきり描き、黒ベタは髪や靴の要所に絞り、ベストや帽子など衣服の一部にだけ分かりやすい1段粗網点トーンを最小限に貼り、肌と余白は完全な白のまま残し、グレー塗り・細かい陰影・紙目・文字・枠線・吹き出しを一切入れず、完全な純白（#FFFFFF）背景にクリアなモノクロ2D仕上げで描く。"
+      },
+      "model_version": "nano-banana-2",
+      "version": 1,
+      "updated_at": "2026-12-09T00:45:00Z",
+      "references": [
+        {
+          "title": "週刊コロコロコミック 公式",
+          "url": "https://www.corocoro.jp/"
+        }
+      ],
+      "limitations": {
+        "ja": "太めミリペン主線・約3頭身の明快なシルエット・髪と靴の黒ベタ・衣服一部の単一網点トーンによる元気な視認性が軸のため、多段グレー塗りや細かいリアル陰影を加えると児童漫画本編のすっきりした読みやすさが鈍ります。",
+        "en": "Built on thick bouncy millipen contours, ~3-head silhouettes, solid black anchors, and single-step garment halftone over white skin; multi-layer gray shading or fine realistic detail muddies its crisp kodomo readability."
+      },
+      "samples": [
+        {
+          "role": "mixed-gender",
+          "file": "9e0855cfb848e99074d7b312b79281523857ab327e8bd56e91eb10a37e65b21f.jpg",
+          "sha256": "9e0855cfb848e99074d7b312b79281523857ab327e8bd56e91eb10a37e65b21f",
+          "width": 768,
+          "height": 1376,
+          "thumb": "033b555f55f8dd7aa88bc802d75e9d907813b9eaf63ec4a202d2c21cd0344751.jpg",
+          "thumb_sha256": "033b555f55f8dd7aa88bc802d75e9d907813b9eaf63ec4a202d2c21cd0344751",
+          "prompt": {
+            "ja": "網点トーンのベストに半ズボンで元気にガッツポーズをする短髪少年と、お団子ヘアで網点トーンのサロペットを着て笑う少女が並ぶ、足元まで収まる全身立ち絵構図、上下左右に十分な白余白。現代日本の児童漫画誌の元気なモノクロ本編風。均一で弾むような黒の太めミリペン主線で親しみやすい低頭身と大きな瞳をくっきり描き、黒ベタは髪や靴の要所に絞り、ベストや帽子など衣服の一部にだけ分かりやすい1段粗網点トーンを最小限に貼り、肌と余白は完全な白のまま残し、グレー塗り・細かい陰影・紙目・文字・枠線・吹き出しを一切入れず、完全な純白（#FFFFFF）背景にクリアなモノクロ2D仕上げで描く。"
+          },
+          "native_job_id": "1597ce3f-e89e-453b-9eee-682692cc1123",
+          "requested_settings": {
+            "model": "nano-banana-2",
+            "aspect_ratio": "portrait",
+            "negative_prompt": null,
+            "references_used": [],
+            "source_images_used": []
+          },
+          "reported_settings": {
+            "model": "nano-banana-2",
+            "provider": "antigravity",
+            "mode": "text2img",
+            "native_job_id": "1597ce3f-e89e-453b-9eee-682692cc1123"
+          },
+          "visual_review": {
+            "status": "self-reviewed",
+            "sha256": "9e0855cfb848e99074d7b312b79281523857ab327e8bd56e91eb10a37e65b21f",
+            "observation": {
+              "ja": "短い黒ベタ髪で片拳を上げて笑う少年（半袖Tシャツ・網点トーンの前開きベストと短パン・靴下・スニーカー）と、高いお団子ヘアで笑顔の少女（半袖Tシャツ・網点トーンの胸ポケット付きショートサロペット・靴下・スニーカー）が並ぶ約3頭身の全身2人立ち絵見本。太めの黒ミリペン主線と黒ベタ、衣服のみの1段網点トーン、白肌・純白背景、足元見切れや文字・枠線なしを確認。",
+              "en": "Energetic kodomo monochrome pair (full-body framing) of a grinning short-black-haired boy raising a fist in a tee, single-toned open vest, shorts, and sneakers beside a cheerful bun-haired girl in a tee, single-toned short overalls, and sneakers; bold millipen outlines, solid black hair/shoes, single-step halftone on pure white, and no text or borders."
+            }
+          }
+        },
+        {
+          "role": "showcase",
+          "file": "d1380edee6dcfca64caa60920a3da22e2c4007d5fa3c0ab0857344f8be076ddb.jpg",
+          "sha256": "d1380edee6dcfca64caa60920a3da22e2c4007d5fa3c0ab0857344f8be076ddb",
+          "width": 768,
+          "height": 1376,
+          "thumb": "a31eab82002580c96998190489cbe899905bd03062c1e78623b3e28c06fbb684.jpg",
+          "thumb_sha256": "a31eab82002580c96998190489cbe899905bd03062c1e78623b3e28c06fbb684",
+          "prompt": {
+            "ja": "網点トーンのキャップとパーカーを着て元気よく片手を上げて走る直前の明るい少年、足元まで収まる全身立ち絵構図、上下左右に十分な白余白。現代日本の児童漫画誌の元気なモノクロ本編風。均一で弾むような黒の太めミリペン主線で親しみやすい低頭身と大きな瞳をくっきり描き、黒ベタは髪や靴の要所に絞り、ベストや帽子など衣服の一部にだけ分かりやすい1段粗網点トーンを最小限に貼り、肌と余白は完全な白のまま残し、グレー塗り・細かい陰影・紙目・文字・枠線・吹き出しを一切入れず、完全な純白（#FFFFFF）背景にクリアなモノクロ2D仕上げで描く。"
+          },
+          "native_job_id": "f16212e6-438b-4f93-83ab-729ccd996869",
+          "requested_settings": {
+            "model": "nano-banana-2",
+            "aspect_ratio": "portrait",
+            "negative_prompt": null,
+            "references_used": [],
+            "source_images_used": []
+          },
+          "reported_settings": {
+            "model": "nano-banana-2",
+            "provider": "antigravity",
+            "mode": "text2img",
+            "native_job_id": "f16212e6-438b-4f93-83ab-729ccd996869"
+          },
+          "visual_review": {
+            "status": "self-reviewed",
+            "sha256": "d1380edee6dcfca64caa60920a3da22e2c4007d5fa3c0ab0857344f8be076ddb",
+            "observation": {
+              "ja": "後ろ向きに網点トーンのキャップをかぶった短い黒髪の少年が、フード付きトップスに網点トーンの前開きベストと裾を絞ったパンツ・黒白スニーカー姿で片手を高く開いて上げ躍動感たっぷりに笑う全身単独見本。太い黒ミリペン主線と髪・靴の黒ベタ、帽子とベストの1段網点トーン、白肌・純白背景、足元見切れや文字・枠線なしを確認。",
+              "en": "Solo kodomo monochrome portrait (full-body framing) of an upbeat short-black-haired boy in a backwards halftoned cap, hoodie with single-toned vest, cuffed pants, and black-white sneakers raising one open hand high; thick crisp millipen contours, solid blacks, single-step garment halftone on pure white, and no text or borders."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "gemini-yonkoma-round-gpen-hatch-mono",
+      "category": "yonkoma",
+      "title": {
+        "ja": "4コマ・丸み細Gペンと控えめ斜線カゲの軽快モノクロ",
+        "en": "Yonkoma Rounded G-Pen & Light Hatching Mono"
+      },
+      "summary": {
+        "ja": "わずかに強弱と丸みのある黒の細Gペン主線で親しみやすいかわいいフォルムをテンポよく描き、トーンやグレー塗りを一切使わず、衣服の折れ目だけに控えめな短い斜線カゲを添えて広い白場と純白背景を生かした現代日常4コマ漫画誌の軽快な無トーンモノクロ本編風。",
+        "en": "Lighthearted tone-free contemporary slice-of-life yonkoma monochrome using gently rounded fine black G-pen contours, friendly cheerful forms, wide white garment areas, and sparse short crease hatching with zero screentones on pure white."
+      },
+      "features": {
+        "expression": [
+          "mono"
+        ],
+        "line": [
+          "thin"
+        ],
+        "proportion": [
+          "chibi"
+        ],
+        "finish": [
+          "solid"
+        ]
+      },
+      "prompt": {
+        "ja": "現代日本の日常4コマ漫画誌の軽快な無トーンモノクロ本編風。わずかに強弱と丸みのある黒の細Gペン主線で親しみやすい約4〜5頭身のかわいいフォルムをテンポよく描き、トーンやグレー塗りを一切使わず、黒ベタは髪や靴の最小限に留めて衣服の折れ目だけに控えめな短い斜線カゲを入れ、肌と余白は完全な白のまま残し、過剰な描き込み・紙目・文字・枠線・吹き出しを一切入れず、完全な純白（#FFFFFF）背景にすっきりしたモノクロ2D仕上げで描く。"
+      },
+      "model_version": "nano-banana-2",
+      "version": 1,
+      "updated_at": "2026-12-09T00:45:00Z",
+      "references": [
+        {
+          "title": "まんがタイムきららWeb 公式",
+          "url": "https://www.dokidokivisual.com/"
+        }
+      ],
+      "limitations": {
+        "ja": "丸みのある細Gペン線・無トーンの広い白場・衣服の折れ目のみの控えめな短い斜線カゲで軽快さを保つため、網点トーンや濃いグレー塗り・重い劇画調の黒ベタを加えると日常4コマ特有の朗らかなテンポが重くなります。",
+        "en": "Depends on softly rounded fine G-pen lines, airy unfilled white clothing, and brief crease hatching without tones; adding screentones, gray shading, or heavy dramatic blacks slows down its breezy yonkoma charm."
+      },
+      "samples": [
+        {
+          "role": "mixed-gender",
+          "file": "0c0044812391fd000b7a9f492f7b9b1b82fea8815bf44acc9d7ddd58530007c6.jpg",
+          "sha256": "0c0044812391fd000b7a9f492f7b9b1b82fea8815bf44acc9d7ddd58530007c6",
+          "width": 756,
+          "height": 1344,
+          "thumb": "ead7976330d9741a847bb0b2942128ddc326356f49b57b973ee5bbbc932e95ad.jpg",
+          "thumb_sha256": "ead7976330d9741a847bb0b2942128ddc326356f49b57b973ee5bbbc932e95ad",
+          "prompt": {
+            "ja": "丸みのある可愛い顔立ちの約4.5頭身デフォルメで描く、黒髪ショートボブにゆったりしたシンプルな長袖ニットと膝上プリーツスカート・靴下・スニーカー姿の少女と、短い黒髪に白シャツと丸首ベスト・長ズボン・スニーカー姿のにこやかな少年が並んで笑顔でピースサインをする、衣服のしわは最小限に省いた足元まで収まる全身立ち絵構図、上下左右に十分な白余白。現代日本の日常4コマ漫画誌の軽快な無トーンモノクロ本編風。わずかに強弱と丸みのある黒の細Gペン主線で親しみやすい約4〜5頭身のかわいいフォルムをテンポよく描き、トーンやグレー塗りを一切使わず、黒ベタは髪や靴の最小限に留めて衣服の折れ目だけに控えめな短い斜線カゲを入れ、肌と余白は完全な白のまま残し、過剰な描き込み・紙目・文字・枠線・吹き出しを一切入れず、完全な純白（#FFFFFF）背景にすっきりしたモノクロ2D仕上げで描く。"
+          },
+          "native_job_id": "1a1bd61a-a8b3-4d53-8871-b2461f9fb855",
+          "requested_settings": {
+            "model": "nano-banana-2",
+            "aspect_ratio": "portrait",
+            "negative_prompt": null,
+            "references_used": [],
+            "source_images_used": []
+          },
+          "reported_settings": {
+            "model": "nano-banana-2",
+            "provider": "antigravity",
+            "mode": "text2img",
+            "native_job_id": "1a1bd61a-a8b3-4d53-8871-b2461f9fb855"
+          },
+          "visual_review": {
+            "status": "self-reviewed",
+            "sha256": "0c0044812391fd000b7a9f492f7b9b1b82fea8815bf44acc9d7ddd58530007c6",
+            "observation": {
+              "ja": "白抜きハイライト入りの黒髪ショートボブでゆったりした白い丸首長袖ニット・プリーツスカート・靴下・白いひも付きスニーカー姿の少女と、毛先が軽く跳ねた黒短髪に襟付きシャツ・ニットベスト・長ズボン・白スニーカー姿の少年が約4.5頭身のかわいい造形で並んで笑顔でピースサインをする全身2人立ち絵見本。丸みのある黒細Gペン主線と無トーンの白場主体、衣服折れ目の控えめな短い斜線カゲ、白肌・純白背景、足元見切れや文字・枠線なしを確認。",
+              "en": "Breezy tone-free yonkoma monochrome pair (full-body framing, ~4.5-head cute proportions) of a smiling black-bobbed girl in a relaxed white crew-neck sweater, pleated skirt, socks, and white sneakers beside a short-black-haired boy in a collared shirt, knit vest, trousers, and white sneakers, both flashing peace signs; softly rounded fine G-pen outlines, open white garments, brief crease hatching on pure white, and no text or borders."
+            }
+          }
+        },
+        {
+          "role": "showcase",
+          "file": "4aa277bae0796a5ad67714f8bae7ada061eecfbfa0a9496116aaeb91c0417900.jpg",
+          "sha256": "4aa277bae0796a5ad67714f8bae7ada061eecfbfa0a9496116aaeb91c0417900",
+          "width": 756,
+          "height": 1344,
+          "thumb": "38e3427f12e28cd62c3e011dfd5a885f9252d5654d45f417e56e1d8efa3a1ac0.jpg",
+          "thumb_sha256": "38e3427f12e28cd62c3e011dfd5a885f9252d5654d45f417e56e1d8efa3a1ac0",
+          "prompt": {
+            "ja": "丸みのある可愛い顔立ちの約4.5頭身デフォルメで描く、黒髪おかっぱボブヘアに大きめな白カーディガンと膝上スカート・短い靴下・白いスニーカーを履いて両手を後ろで組みにっこり正面に立つ少女、人物は画面高さの6〜7割ほどに収め上下左右にたっぷりと広い白余白を取った足元まで収まる全身立ち絵構図。現代日本の日常4コマ漫画誌の軽快な無トーンモノクロ本編風。わずかに強弱と丸みのある黒の細Gペン主線で親しみやすい約4〜5頭身のかわいいフォルムをテンポよく描き、トーンやグレー塗りを一切使わず、黒ベタは髪や靴の最小限に留めて衣服の折れ目だけに控えめな短い斜線カゲを入れ、肌と余白は完全な白のまま残し、過剰な描き込み・紙目・文字・枠線・吹き出しを一切入れず、完全な純白（#FFFFFF）背景にすっきりしたモノクロ2D仕上げで描く。"
+          },
+          "native_job_id": "10575ee7-e200-41f2-9357-3e75e14d7f8e",
+          "requested_settings": {
+            "model": "nano-banana-2",
+            "aspect_ratio": "portrait",
+            "negative_prompt": null,
+            "references_used": [],
+            "source_images_used": []
+          },
+          "reported_settings": {
+            "model": "nano-banana-2",
+            "provider": "antigravity",
+            "mode": "text2img",
+            "native_job_id": "10575ee7-e200-41f2-9357-3e75e14d7f8e"
+          },
+          "visual_review": {
+            "status": "self-reviewed",
+            "sha256": "4aa277bae0796a5ad67714f8bae7ada061eecfbfa0a9496116aaeb91c0417900",
+            "observation": {
+              "ja": "白抜きハイライト入りの黒髪おかっぱボブの少女が、丸首インナーに前ボタン付きの白いVネックカーディガン・プリーツスカート・短い靴下・白いひも付きスニーカー姿で約4.5頭身のかわいい造形で両手を後ろに回し穏やかに微笑む全身単独見本。丸みのある滑らかな黒細Gペン主線、無トーン・無グレーで首元や袖・スカート下の控えめな短い斜線カゲ、白肌・純白背景、広い四方余白と足元見切れ・文字・枠線なしを確認。",
+              "en": "Solo tone-free yonkoma monochrome portrait (full-body framing, ~4.5-head cute proportions) of a warmly smiling black-bobbed girl clasping her hands behind her back in a white V-neck buttoned cardigan over a crew-neck top, pleated skirt, socks, and white lace-up sneakers; smooth rounded fine G-pen lines, zero screentones, subtle short crease hatching with generous margins on pure white, and no text or borders."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "gemini-gag-crisp-millipen-cutout-mono",
+      "category": "gag",
+      "title": {
+        "ja": "ギャグ・硬質ミリペンと大胆白抜き黒ベタのキレモノクロ",
+        "en": "Gag Crisp Millipen & High-Contrast Cutout Mono"
+      },
+      "summary": {
+        "ja": "均一でキレのある太め黒ミリペン主線で誇張した表情と大胆なシルエットを勢いよく描き、トーンやグレー塗りを一切使わず、衣装と髪の大胆な黒ベタと鋭い白抜きハイライトの二値コントラストだけで画面を締めた現代ギャグ漫画誌のメリハリある無トーンモノクロ本編風。",
+        "en": "High-contrast tone-free contemporary gag-manga monochrome pairing crisp bold black millipen outlines, exaggerated comedic expressions, and punchy solid-black hair and uniforms carved with sharp white cutouts on pure white."
+      },
+      "features": {
+        "expression": [
+          "mono"
+        ],
+        "line": [
+          "thick"
+        ],
+        "proportion": [
+          "standard"
+        ],
+        "finish": [
+          "solid"
+        ]
+      },
+      "prompt": {
+        "ja": "現代日本のギャグ漫画誌のメリハリある無トーンモノクロ本編風。均一でキレのある太め黒ミリペン主線で誇張した表情と大胆なシルエットを勢いよく描き、トーンやグレー塗りを一切使わず、衣装と髪の大胆な黒ベタと鋭い白抜きハイライトの白黒コントラストだけで画面を締め、肌と余白は完全な白のまま残し、過剰な描き込み・紙目・文字・枠線・吹き出しを一切入れず、完全な純白（#FFFFFF）背景にクリアなモノクロ2D仕上げで描く。"
+      },
+      "model_version": "nano-banana-2",
+      "version": 1,
+      "updated_at": "2026-12-09T00:45:00Z",
+      "references": [
+        {
+          "title": "少年ジャンプ+ ギャグ・コメディ連載",
+          "url": "https://shonenjumpplus.com/"
+        }
+      ],
+      "limitations": {
+        "ja": "太め硬質ミリペン線・大胆な黒ベタと鋭い白抜きの高コントラスト二値表現が核のため、網点トーンや柔らかい中間グレー・繊細すぎるリアル陰影を足すとギャグ漫画の瞬発力とキレが鈍ります。",
+        "en": "Relies on bold crisp millipen outlines and stark binary contrast between massive solid blacks and razor-sharp white cutouts; adding screentones, soft gray shading, or delicate realism blunts its comedic punch."
+      },
+      "samples": [
+        {
+          "role": "mixed-gender",
+          "file": "9dcdd5e1e0280855b76c46bd5fa34eacc691e28758251fcdf4633008f435e89c.jpg",
+          "sha256": "9dcdd5e1e0280855b76c46bd5fa34eacc691e28758251fcdf4633008f435e89c",
+          "width": 768,
+          "height": 1376,
+          "thumb": "f8471013f87f5157f8140327ce26986890d7cd4f279178487a2570b84e5bb734.jpg",
+          "thumb_sha256": "f8471013f87f5157f8140327ce26986890d7cd4f279178487a2570b84e5bb734",
+          "prompt": {
+            "ja": "黒ジャージを着て目を点にしてツッコミの手刀を切る短髪少年と、黒ブレザー姿でドヤ顔のまま腰に手を当てるツインテール少女が並ぶ、足元まで収まる全身立ち絵構図、上下左右に十分な白余白。現代日本のギャグ漫画誌のメリハリある無トーンモノクロ本編風。均一でキレのある太め黒ミリペン主線で誇張した表情と大胆なシルエットを勢いよく描き、トーンやグレー塗りを一切使わず、衣装と髪の大胆な黒ベタと鋭い白抜きハイライトの白黒コントラストだけで画面を締め、肌と余白は完全な白のまま残し、過剰な描き込み・紙目・文字・枠線・吹き出しを一切入れず、完全な純白（#FFFFFF）背景にクリアなモノクロ2D仕上げで描く。"
+          },
+          "native_job_id": "98e2a916-fd16-4efc-b23d-0714cdf675a6",
+          "requested_settings": {
+            "model": "nano-banana-2",
+            "aspect_ratio": "portrait",
+            "negative_prompt": null,
+            "references_used": [],
+            "source_images_used": []
+          },
+          "reported_settings": {
+            "model": "nano-banana-2",
+            "provider": "antigravity",
+            "mode": "text2img",
+            "native_job_id": "98e2a916-fd16-4efc-b23d-0714cdf675a6"
+          },
+          "visual_review": {
+            "status": "self-reviewed",
+            "sha256": "9dcdd5e1e0280855b76c46bd5fa34eacc691e28758251fcdf4633008f435e89c",
+            "observation": {
+              "ja": "短い黒髪に黒いジャージ風上下・白ひも靴姿で目を見開き汗を浮かべて手刀でツッコミを入れる少年と、黒ツインテールにリボン付き白シャツ・黒ブレザー・プリーツスカート・黒ハイソックス・ローファー姿で半目のドヤ顔で腰に手を当てる少女が並ぶ全身2人立ち絵見本。太め黒ミリペン主線と大胆な黒ベタ・鋭い白抜き、無トーン・無グレー・白肌・純白背景、足元見切れや文字・枠線なしを確認。",
+              "en": "High-contrast tone-free gag monochrome pair (full-body framing) of a wide-eyed sweating short-black-haired boy in a black tracksuit slicing a tsukkomi chop beside a smug half-lidded twin-tailed girl with hands on hips in a black blazer, ribboned white shirt, pleated skirt, and loafers; crisp bold millipen lines, massive black fills with sharp white cutouts on pure white, and no text or borders."
+            }
+          }
+        },
+        {
+          "role": "showcase",
+          "file": "95b21a3e61f77dfbf9ee8315df17dc242d701e95323109c7b8e0130c45e22570.jpg",
+          "sha256": "95b21a3e61f77dfbf9ee8315df17dc242d701e95323109c7b8e0130c45e22570",
+          "width": 768,
+          "height": 1376,
+          "thumb": "f29c71c88dc7459518b513a27a97643490907fe5ba82e5c02a44abfbad381b6a.jpg",
+          "thumb_sha256": "f29c71c88dc7459518b513a27a97643490907fe5ba82e5c02a44abfbad381b6a",
+          "prompt": {
+            "ja": "黒学ラン風の羽織りを着て片眉を上げ両手を広げて大袈裟に決めポーズをとるお調子者の少年、足元まで収まる全身立ち絵構図、上下左右に十分な白余白。現代日本のギャグ漫画誌のメリハリある無トーンモノクロ本編風。均一でキレのある太め黒ミリペン主線で誇張した表情と大胆なシルエットを勢いよく描き、トーンやグレー塗りを一切使わず、衣装と髪の大胆な黒ベタと鋭い白抜きハイライトの白黒コントラストだけで画面を締め、肌と余白は完全な白のまま残し、過剰な描き込み・紙目・文字・枠線・吹き出しを一切入れず、完全な純白（#FFFFFF）背景にクリアなモノクロ2D仕上げで描く。"
+          },
+          "native_job_id": "98c96062-14a4-4e49-8f4a-beb5f47a506a",
+          "requested_settings": {
+            "model": "nano-banana-2",
+            "aspect_ratio": "portrait",
+            "negative_prompt": null,
+            "references_used": [],
+            "source_images_used": []
+          },
+          "reported_settings": {
+            "model": "nano-banana-2",
+            "provider": "antigravity",
+            "mode": "text2img",
+            "native_job_id": "98c96062-14a4-4e49-8f4a-beb5f47a506a"
+          },
+          "visual_review": {
+            "status": "self-reviewed",
+            "sha256": "95b21a3e61f77dfbf9ee8315df17dc242d701e95323109c7b8e0130c45e22570",
+            "observation": {
+              "ja": "黒ベタの逆立ち短髪に片眉を吊り上げて大口で笑う少年が、前を開けた黒い学ラン風上着・白丸首シャツ・黒長ズボン・黒白スニーカー姿で両腕を大きく左右に広げて大袈裟に決めポーズをとる全身単独見本。太め黒ミリペン主線と大胆な黒ベタ・鋭い白抜き・簡潔な動作線、無トーン・白肌・純白背景、足元見切れや文字・枠線なしを確認。",
+              "en": "Solo high-contrast tone-free gag monochrome portrait (full-body framing) of a cocky spiky-black-haired boy raising one eyebrow and flinging both arms wide in an open black gakuran jacket, white tee, black trousers, and sneakers with minimal motion lines; bold millipen contours, stark black masses with crisp white cutouts, zero tones on pure white, and no text or borders."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "gemini-essay-finepen-sage-spot-color",
+      "category": "essay",
+      "title": {
+        "ja": "エッセイ・黒細ペンとセージグリーン一点差しのWebカラー",
+        "en": "Essay Fine-Pen & Sage-Green Spot Web Color"
+      },
+      "summary": {
+        "ja": "素朴で読みやすい均一な黒細ペン主線で親しみやすい丸みある輪郭とシンプルな点目・線眉を描き、衣服や小物のアクセントだけに落ち着いたセージグリーン1色をフラットに置き、肌と背景を完全な純白のまま残した現代日常Webコミックエッセイのやさしい1色差しカラー風。",
+        "en": "Gentle contemporary Japanese web comic-essay spot-color style combining clean uniform fine black pen outlines, rounded friendly forms with dot eyes and line brows, and a single calm flat sage-green accent against pure white."
+      },
+      "features": {
+        "expression": [
+          "color"
+        ],
+        "line": [
+          "thin"
+        ],
+        "proportion": [
+          "chibi"
+        ],
+        "finish": [
+          "solid"
+        ]
+      },
+      "prompt": {
+        "ja": "現代日本の日常Webコミックエッセイのやさしい1色差しカラー風。素朴で読みやすい均一な黒細ペン主線で親しみやすい約3.5頭身の丸みある輪郭とシンプルな点目・線眉を描き、衣服や小物のアクセントだけに落ち着いたセージグリーン1色をフラットに置き、肌と余白は完全な白のまま残し、グラデーション・厚塗り・立体的な陰影・紙目・文字・枠線・吹き出しを一切入れず、完全な純白（#FFFFFF）背景にすっきりした2D仕上げで描く。"
+      },
+      "model_version": "nano-banana-2",
+      "version": 1,
+      "updated_at": "2026-12-09T00:45:00Z",
+      "references": [
+        {
+          "title": "レタスクラブ コミックエッセイ一覧",
+          "url": "https://www.lettuceclub.net/news/serial/"
+        }
+      ],
+      "limitations": {
+        "ja": "均一な素朴黒細ペン線・点目と線眉の簡潔な表情・落ち着いたセージグリーン1色のみのフラット差し色が軸のため、リアル頭身や多色グラデーション・立体的な陰影を加えると日常Webエッセイの肩の力が抜けた読みやすさが失われます。",
+        "en": "Built on plain uniform fine black lines, simple dot-eyed faces, and one calm flat sage-green spot accent on pure white; realistic proportions, multi-color gradients, or dimensional shadows erode its effortless web-essay warmth."
+      },
+      "samples": [
+        {
+          "role": "mixed-gender",
+          "file": "d823a733d9421efe8143648eafd03d7511d8aabf0b30dba1f8f1dd8e1bb6df4b.jpg",
+          "sha256": "d823a733d9421efe8143648eafd03d7511d8aabf0b30dba1f8f1dd8e1bb6df4b",
+          "width": 768,
+          "height": 1376,
+          "thumb": "075d23abb700368b13f0d7d3b44a6de27509afbcb89d1a3da472a6b0f68a5dd4.jpg",
+          "thumb_sha256": "075d23abb700368b13f0d7d3b44a6de27509afbcb89d1a3da472a6b0f68a5dd4",
+          "prompt": {
+            "ja": "セージグリーンのエプロンを付けたボブヘア女性と、白シャツにセージグリーンのエコバッグを持ったのんびりしたメガネ男性が並んで立つ、足元まで収まる全身立ち絵構図、上下左右に十分な白余白。現代日本の日常Webコミックエッセイのやさしい1色差しカラー風。素朴で読みやすい均一な黒細ペン主線で親しみやすい約3.5頭身の丸みある輪郭とシンプルな点目・線眉を描き、衣服や小物のアクセントだけに落ち着いたセージグリーン1色をフラットに置き、肌と余白は完全な白のまま残し、グラデーション・厚塗り・立体的な陰影・紙目・文字・枠線・吹き出しを一切入れず、完全な純白（#FFFFFF）背景にすっきりした2D仕上げで描く。"
+          },
+          "native_job_id": "785f456b-e2df-4e16-bb35-7cd83adfe0d2",
+          "requested_settings": {
+            "model": "nano-banana-2",
+            "aspect_ratio": "portrait",
+            "negative_prompt": null,
+            "references_used": [],
+            "source_images_used": []
+          },
+          "reported_settings": {
+            "model": "nano-banana-2",
+            "provider": "antigravity",
+            "mode": "text2img",
+            "native_job_id": "785f456b-e2df-4e16-bb35-7cd83adfe0d2"
+          },
+          "visual_review": {
+            "status": "self-reviewed",
+            "sha256": "d823a733d9421efe8143648eafd03d7511d8aabf0b30dba1f8f1dd8e1bb6df4b",
+            "observation": {
+              "ja": "白抜きボブヘアで白い長袖トップスとパンツ・セージグリーンのロングエプロン姿の女性と、白抜き短髪と丸眼鏡で白襟付きシャツ・白ズボン姿の右手にセージグリーンのエコバッグを持つ男性が並んで穏やかに微笑む全身2人立ち絵見本。均一な黒細ペン主線と点目・線眉、セージグリーン1色差し、白肌・純白背景、足元見切れや文字・枠線なしを確認。",
+              "en": "Warm web comic-essay spot-color pair (full-body framing) of a smiling dot-eyed bob-haired woman in white attire and a calm sage-green long apron beside a round-glasses short-haired man in a white shirt and trousers holding a sage-green tote bag; clean uniform fine black lines, single sage-green accent on pure white, and no text or borders."
+            }
+          }
+        },
+        {
+          "role": "showcase",
+          "file": "90b4f0291f344ffefa762ccd4725e0e360e5fa90f8aa5af59666f381f2cf71a7.jpg",
+          "sha256": "90b4f0291f344ffefa762ccd4725e0e360e5fa90f8aa5af59666f381f2cf71a7",
+          "width": 768,
+          "height": 1376,
+          "thumb": "cbec8a50e8080072f6a09b91df7de14900b775148f253ba653ccf49d0b541ac8.jpg",
+          "thumb_sha256": "cbec8a50e8080072f6a09b91df7de14900b775148f253ba653ccf49d0b541ac8",
+          "prompt": {
+            "ja": "セージグリーンのゆったりカーディガンと白パンツを着て小さな湯呑みを両手で持つお団子ヘアの女性、足元まで収まる全身立ち絵構図、上下左右に十分な白余白。現代日本の日常Webコミックエッセイのやさしい1色差しカラー風。素朴で読みやすい均一な黒細ペン主線で親しみやすい約3.5頭身の丸みある輪郭とシンプルな点目・線眉を描き、衣服や小物のアクセントだけに落ち着いたセージグリーン1色をフラットに置き、肌と余白は完全な白のまま残し、グラデーション・厚塗り・立体的な陰影・紙目・文字・枠線・吹き出しを一切入れず、完全な純白（#FFFFFF）背景にすっきりした2D仕上げで描く。"
+          },
+          "native_job_id": "62053ef2-c0ab-4d9b-9498-6799008274c0",
+          "requested_settings": {
+            "model": "nano-banana-2",
+            "aspect_ratio": "portrait",
+            "negative_prompt": null,
+            "references_used": [],
+            "source_images_used": []
+          },
+          "reported_settings": {
+            "model": "nano-banana-2",
+            "provider": "antigravity",
+            "mode": "text2img",
+            "native_job_id": "62053ef2-c0ab-4d9b-9498-6799008274c0"
+          },
+          "visual_review": {
+            "status": "self-reviewed",
+            "sha256": "90b4f0291f344ffefa762ccd4725e0e360e5fa90f8aa5af59666f381f2cf71a7",
+            "observation": {
+              "ja": "お団子ヘアにセージグリーンの髪飾りを付けた穏やかな笑顔の女性が、セージグリーンのゆったり前開きカーディガンと白インナー・白パンツ姿で小さな湯呑みを両手で胸元に持つ全身単独見本。均一な黒細ペン主線と点目・線眉、落ち着いたセージグリーン1色差し、白肌・純白背景、足元見切れや文字・枠線なしを確認。",
+              "en": "Solo web comic-essay spot-color portrait (full-body framing) of a gently smiling dot-eyed bun-haired woman wearing a sage-green hair tie, loose open sage-green cardigan, white tee, and white pants while holding a small yunomi teacup in both hands; plain fine black pen outlines, calm single-color accent on pure white, and no text or borders."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "gemini-horror-fine-gpen-ironblue-spot-color",
+      "category": "horror",
+      "title": {
+        "ja": "ホラー・硬質細Gペンと冷たい鉄紺一点差しの怪談カラー",
+        "en": "Horror Sharp G-Pen & Cold Iron-Blue Spot Color"
+      },
+      "summary": {
+        "ja": "冷たく硬質な黒の細Gペン主線で写実寄り頭身と感情の読めない静かな目元を描き、長い黒髪や靴を深い黒ベタで締め、衣服の一部にだけ冷たい鉄紺1色をフラット塗りで置き、血やグロに頼らず白余白で不穏な静けさを際立たせた現代心理ホラー・怪談漫画誌の1色差しカラー扉風。",
+        "en": "Cold quiet contemporary Japanese psychological-horror spot-color opener pairing sharp fine black G-pen contours, realistic slender proportions, unreadable deadpan eyes, deep solid-black hair and shoes, and a single cold iron-blue garment accent on pure white with zero gore."
+      },
+      "features": {
+        "expression": [
+          "color"
+        ],
+        "line": [
+          "thin"
+        ],
+        "proportion": [
+          "realistic"
+        ],
+        "finish": [
+          "solid"
+        ]
+      },
+      "prompt": {
+        "ja": "現代日本の心理ホラー・現代怪談漫画誌の静かな1色差しカラー扉風。冷たく硬質な黒の細Gペン主線で写実寄り頭身と感情の読めない静かな目元を描き、長い黒髪や靴を深い黒ベタで締め、衣服の一部にだけ冷たい鉄紺1色をムラのないフラット塗りで置き、肌と余白は完全な白のまま残し、血・グロ・グラデーション・厚塗り・紙目・文字・枠線・吹き出しを一切入れず、完全な純白（#FFFFFF）背景に研ぎ澄ました2D仕上げで描く。"
+      },
+      "model_version": "nano-banana-2",
+      "version": 1,
+      "updated_at": "2026-12-09T00:45:00Z",
+      "references": [
+        {
+          "title": "Nemuki+（ネムキプラス）公式",
+          "url": "https://publications.asahi.com/ecs/24.shtml"
+        }
+      ],
+      "limitations": {
+        "ja": "冷たい細Gペン線・深い黒ベタの長い黒髪・低彩度の鉄紺1色差しと静止した無表情で心理的な不穏さを作るため、血糊やグロ表現・派手な多色陰影・過剰な効果線を加えると現代怪談扉特有の研ぎ澄まされた静けさが損なわれます。",
+        "en": "Generates quiet uncanny tension from sharp fine G-pen ink, heavy solid-black hair, a lone cold iron-blue garment fill, and motionless deadpan faces; gore, warm multi-color shading, or noisy effects disrupt its chilled stillness."
+      },
+      "samples": [
+        {
+          "role": "mixed-gender",
+          "file": "3c7af365ed6148ed21f22e3a86b7e1b62af353600ddf821183f7945708f2ef2a.jpg",
+          "sha256": "3c7af365ed6148ed21f22e3a86b7e1b62af353600ddf821183f7945708f2ef2a",
+          "width": 768,
+          "height": 1376,
+          "thumb": "e581e90c4a94b9991b458321670b577061b69b327d1146228e303d736839a99e.jpg",
+          "thumb_sha256": "e581e90c4a94b9991b458321670b577061b69b327d1146228e303d736839a99e",
+          "prompt": {
+            "ja": "長い黒髪に鉄紺のロングワンピース姿で無表情に正面を見つめる女性と、白シャツに鉄紺の細身パンツで静かに視線を外して立つ細身の男性が距離を置いて並ぶ、足元まで収まる全身立ち絵構図、上下左右に十分な白余白。現代日本の心理ホラー・現代怪談漫画誌の静かな1色差しカラー扉風。冷たく硬質な黒の細Gペン主線で写実寄り頭身と感情の読めない静かな目元を描き、長い黒髪や靴を深い黒ベタで締め、衣服の一部にだけ冷たい鉄紺1色をムラのないフラット塗りで置き、肌と余白は完全な白のまま残し、血・グロ・グラデーション・厚塗り・紙目・文字・枠線・吹き出しを一切入れず、完全な純白（#FFFFFF）背景に研ぎ澄ました2D仕上げで描く。"
+          },
+          "native_job_id": "10fa23a7-e278-4c59-a122-d5e7dc1b4dc2",
+          "requested_settings": {
+            "model": "nano-banana-2",
+            "aspect_ratio": "portrait",
+            "negative_prompt": null,
+            "references_used": [],
+            "source_images_used": []
+          },
+          "reported_settings": {
+            "model": "nano-banana-2",
+            "provider": "antigravity",
+            "mode": "text2img",
+            "native_job_id": "10fa23a7-e278-4c59-a122-d5e7dc1b4dc2"
+          },
+          "visual_review": {
+            "status": "self-reviewed",
+            "sha256": "3c7af365ed6148ed21f22e3a86b7e1b62af353600ddf821183f7945708f2ef2a",
+            "observation": {
+              "ja": "センター分けの長い黒髪で無表情に正面を見つめる鉄紺の長袖ロングワンピース・黒パンプス姿の女性と、短い黒髪に白襟付きシャツ・鉄紺の細身パンツ・黒革靴姿で静かに左へ視線を外す細身の男性が少し距離を置いて並ぶ全身2人立ち絵見本。硬質な黒細Gペン主線と深い黒ベタ、冷たい鉄紺1色差し、血グロなし・白肌・純白背景、足元見切れや文字・枠線なしを確認。",
+              "en": "Uncanny psychological-horror spot-color pair (full-body framing) of an expressionless long-black-haired woman in a cold iron-blue long-sleeve dress and black pumps standing slightly apart from a slender short-black-haired man looking silently aside in a white collared shirt, iron-blue slim trousers, and black shoes; sharp fine G-pen lines, deep solid blacks, single cold iron-blue accent, zero gore on pure white, and no text or borders."
+            }
+          }
+        },
+        {
+          "role": "showcase",
+          "file": "1a0b098fe0b69f2418c8ad666ec72eb73f9129a2fc84aada06416e5e939e7d87.jpg",
+          "sha256": "1a0b098fe0b69f2418c8ad666ec72eb73f9129a2fc84aada06416e5e939e7d87",
+          "width": 768,
+          "height": 1376,
+          "thumb": "1f077c5cc323fc7eb4394d870362855803e0666155bd65dc27234fb8913e0a9d.jpg",
+          "thumb_sha256": "1f077c5cc323fc7eb4394d870362855803e0666155bd65dc27234fb8913e0a9d",
+          "prompt": {
+            "ja": "長い黒髪が胸元に落ち、鉄紺のハイネックロングコートを着て無表情のまま静かに正面を見据える女性、足元まで収まる全身立ち絵構図、上下左右に十分な白余白。現代日本の心理ホラー・現代怪談漫画誌の静かな1色差しカラー扉風。冷たく硬質な黒の細Gペン主線で写実寄り頭身と感情の読めない静かな目元を描き、長い黒髪や靴を深い黒ベタで締め、衣服の一部にだけ冷たい鉄紺1色をムラのないフラット塗りで置き、肌と余白は完全な白のまま残し、血・グロ・グラデーション・厚塗り・紙目・文字・枠線・吹き出しを一切入れず、完全な純白（#FFFFFF）背景に研ぎ澄ました2D仕上げで描く。"
+          },
+          "native_job_id": "b66014de-a53a-4657-acc3-21db07cb4cef",
+          "requested_settings": {
+            "model": "nano-banana-2",
+            "aspect_ratio": "portrait",
+            "negative_prompt": null,
+            "references_used": [],
+            "source_images_used": []
+          },
+          "reported_settings": {
+            "model": "nano-banana-2",
+            "provider": "antigravity",
+            "mode": "text2img",
+            "native_job_id": "b66014de-a53a-4657-acc3-21db07cb4cef"
+          },
+          "visual_review": {
+            "status": "self-reviewed",
+            "sha256": "1a0b098fe0b69f2418c8ad666ec72eb73f9129a2fc84aada06416e5e939e7d87",
+            "observation": {
+              "ja": "胸元まで落ちるセンター分けの長い黒髪を深い黒ベタで描いた無表情の女性が、高い襟の鉄紺ロングコート・鉄紺の細身パンツ・黒パンプス姿で両腕を体側に下ろし正面を見据えて直立する全身単独見本。冷たく硬質な黒細Gペン主線と黒髪ベタ、鉄紺1色差し、血グロなし・白肌・純白背景、足元見切れや文字・枠線なしを確認。",
+              "en": "Solo psychological-horror spot-color portrait (full-body framing) of an unblinking center-parted long-black-haired woman standing rigidly straight in a cold iron-blue high-neck long coat, matching slim trousers, and black pumps; sharp fine black G-pen contours, deep solid-black hair, lone iron-blue accent, zero gore on pure white, and no text or borders."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "gemini-gekiga-bold-gpen-pine-umber-color",
+      "category": "gekiga",
+      "title": {
+        "ja": "劇画・太めGペンと深緑・墨茶のハードボイルドカラー",
+        "en": "Gekiga Bold G-Pen & Deep Pine-Umber Color"
+      },
+      "summary": {
+        "ja": "力強い抑揚のある太め黒Gペン主線で彫りの深い顔立ちと引き締まった写実頭身を描き、深い黒ベタで髪やパンツ・要所の影を締めつつ、衣服の配色だけにマットな深緑と暗い墨茶の2色をフラットに置き、肌と背景を純白で抜いた現代ネオ劇画・ハードボイルド漫画の渋い限定2色カラー扉風。",
+        "en": "Hardboiled contemporary neo-gekiga two-color opener combining expressive bold black G-pen outlines, chiseled realistic faces, and deep solid-black hair and trousers with flat matte deep pine-green and dark umber outerwear against pure-white skin and background."
+      },
+      "features": {
+        "expression": [
+          "color"
+        ],
+        "line": [
+          "thick"
+        ],
+        "proportion": [
+          "realistic"
+        ],
+        "finish": [
+          "solid"
+        ]
+      },
+      "prompt": {
+        "ja": "現代日本のネオ劇画・ハードボイルド漫画の渋い限定2色カラー扉風。力強い抑揚のある太め黒Gペン主線で彫りの深い顔立ちと引き締まった写実頭身を描き、深い黒ベタで要所を締めつつ、衣服の配色だけにマットな深緑と暗い墨茶の2色をフラットに置き、肌と余白は完全な白のまま残し、グラデーション・厚塗り・過剰な描き込み・紙目・文字・枠線・吹き出しを一切入れず、完全な純白（#FFFFFF）背景に硬質な2D仕上げで描く。"
+      },
+      "model_version": "nano-banana-2",
+      "version": 1,
+      "updated_at": "2026-12-09T00:45:00Z",
+      "references": [
+        {
+          "title": "ビッグコミック 公式",
+          "url": "https://bigcomicbros.net/bigcomic/"
+        }
+      ],
+      "limitations": {
+        "ja": "太め黒Gペン線の力強い抑揚・深い黒ベタ・マットな深緑と暗い墨茶の限定2色フラット塗り・白肌の硬質な構成が核のため、第3の有彩色や厚塗りグラデーション・アニメ調の軽いデフォルメを混ぜるとハードボイルド劇画扉の重厚な渋みが失われます。",
+        "en": "Built on forceful bold black G-pen ink, heavy solid blacks, white skin, and strictly flat matte deep pine-green and dark umber garments; extra hues, painterly gradients, or light anime stylization dilute its gritty hardboiled weight."
+      },
+      "samples": [
+        {
+          "role": "mixed-gender",
+          "file": "01c82c1b1fd52873c36d3919e4c36911b41c79a5af4cc5272014f867130ceb5c.jpg",
+          "sha256": "01c82c1b1fd52873c36d3919e4c36911b41c79a5af4cc5272014f867130ceb5c",
+          "width": 756,
+          "height": 1344,
+          "thumb": "7610f6814b0b7efd4b8836b1c2fd4b63fe8e25f21fc895d7450ca68fc563fa37.jpg",
+          "thumb_sha256": "7610f6814b0b7efd4b8836b1c2fd4b63fe8e25f21fc895d7450ca68fc563fa37",
+          "prompt": {
+            "ja": "深緑のミリタリー風コートに黒ベタのパンツを着た鋭い眼光の40代前後男性と、暗い墨茶のレザージャケットに白シャツと黒ベタのパンツ姿の凛々しいボブヘア女性が並んで立つ、膝下あたりで画面下端に自然につながる立ち絵構図、頭上と左右に十分な白余白。現代日本のネオ劇画・ハードボイルド漫画の渋い限定2色カラー扉風。力強い抑揚のある太め黒Gペン主線で彫りの深い顔立ちと引き締まった写実頭身を描き、深い黒ベタで要所を締めつつ、衣服の配色だけにマットな深緑と暗い墨茶の2色をフラットに置き、肌と余白は完全な白のまま残し、グラデーション・厚塗り・過剰な描き込み・紙目・文字・枠線・吹き出しを一切入れず、完全な純白（#FFFFFF）背景に硬質な2D仕上げで描く。"
+          },
+          "native_job_id": "9efe1984-c591-455c-a927-03e042ca9bf6",
+          "requested_settings": {
+            "model": "nano-banana-2",
+            "aspect_ratio": "portrait",
+            "negative_prompt": null,
+            "references_used": [],
+            "source_images_used": []
+          },
+          "reported_settings": {
+            "model": "nano-banana-2",
+            "provider": "antigravity",
+            "mode": "text2img",
+            "native_job_id": "9efe1984-c591-455c-a927-03e042ca9bf6"
+          },
+          "visual_review": {
+            "status": "self-reviewed",
+            "sha256": "01c82c1b1fd52873c36d3919e4c36911b41c79a5af4cc5272014f867130ceb5c",
+            "observation": {
+              "ja": "短い黒髪に彫りの深い厳しい顔立ちで深緑のミリタリー風ロングコート・黒インナー・純黒ベタのパンツ姿の40代前後男性と、黒いボブヘアに暗い墨茶のライダースジャケット・白襟付きシャツ・純黒ベタの細身パンツ姿の凛々しい女性が並んで立つ膝下2人立ち絵見本。抑揚のある太め黒Gペン主線と深い黒ベタ、深緑・墨茶の限定2色フラット塗り、白肌・純白背景、下端の自然な接続、文字・枠線なしを確認。",
+              "en": "Hardboiled neo-gekiga two-color pair (below-knee framing) of a stern chiseled short-black-haired man in his 40s wearing a matte deep pine-green military long coat, black inner top, and solid-black pants beside a poised black-bobbed woman in a dark umber leather jacket, white collared shirt, and solid-black slim pants; bold expressive G-pen ink, deep blacks, flat two-color garments on pure white, and no text or borders."
+            }
+          }
+        },
+        {
+          "role": "showcase",
+          "file": "d72edc80ca8dd52ce8aa390233ce48daba3e448d7703831a1b04afd6d1b97a2f.jpg",
+          "sha256": "d72edc80ca8dd52ce8aa390233ce48daba3e448d7703831a1b04afd6d1b97a2f",
+          "width": 756,
+          "height": 1344,
+          "thumb": "f3b5a396dbe05e741fee8488c8bfd099ab984bdcdb681970d670602fdee984b5.jpg",
+          "thumb_sha256": "f3b5a396dbe05e741fee8488c8bfd099ab984bdcdb681970d670602fdee984b5",
+          "prompt": {
+            "ja": "暗い墨茶の膝上丈トレンチコートの襟を立て、内側に深緑のシャツと純黒ベタのパンツを合わせて佇む鋭い眼光の40代前後男性、両手は自然に下ろすか片手をポケットに入れて立ち、頭上には画面上4分の1ほどの広い白余白と左右に十分な余白を取り、コートの裾から下の黒ベタの脚が膝下あたりで画面下端に自然につながる立ち絵構図。現代日本のネオ劇画・ハードボイルド漫画の渋い限定2色カラー扉風。力強い抑揚のある太め黒Gペン主線で彫りの深い顔立ちと引き締まった写実頭身を描き、深い黒ベタで要所を締めつつ、衣服の配色だけにマットな深緑と暗い墨茶の2色をフラットに置き、肌と余白は完全な白のまま残し、グラデーション・厚塗り・過剰な描き込み・紙目・文字・枠線・吹き出しを一切入れず、完全な純白（#FFFFFF）背景に硬質な2D仕上げで描く。"
+          },
+          "native_job_id": "91a2d8c0-3072-4689-8a3a-8370cf528b7d",
+          "requested_settings": {
+            "model": "nano-banana-2",
+            "aspect_ratio": "portrait",
+            "negative_prompt": null,
+            "references_used": [],
+            "source_images_used": []
+          },
+          "reported_settings": {
+            "model": "nano-banana-2",
+            "provider": "antigravity",
+            "mode": "text2img",
+            "native_job_id": "91a2d8c0-3072-4689-8a3a-8370cf528b7d"
+          },
+          "visual_review": {
+            "status": "self-reviewed",
+            "sha256": "d72edc80ca8dd52ce8aa390233ce48daba3e448d7703831a1b04afd6d1b97a2f",
+            "observation": {
+              "ja": "後ろへ流した短い黒髪に太い眉・鋭い眼光・無精ひげの40代前後男性が、大きな襟を立てた暗い墨茶のロングトレンチコートの内側に深緑の襟付きシャツと純黒ベタのパンツを合わせ、片手をポケットに入れて正面寄りに佇む膝下単独見本。力強い太め黒Gペン主線と深い黒ベタ、暗い墨茶と深緑の限定2色フラット塗り、白肌・広い頭上余白・純白背景、コート裾から下の黒ベタ脚の自然な接続、文字・枠線なしを確認。",
+              "en": "Solo hardboiled neo-gekiga two-color portrait (below-knee framing) of a rugged scruffy man in his 40s with swept-back black hair and one hand pocketed wearing a dark umber high-collar long trench coat over a deep pine-green collared shirt and solid-black trousers extending cleanly to the bottom edge; bold expressive G-pen contours, deep black fills, flat two-color outerwear on pure white, and no text or borders."
             }
           }
         }
