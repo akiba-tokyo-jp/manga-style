@@ -294,7 +294,7 @@ def cli():
     args = parser.parse_args()
     check_snapshot_write_paths(args.snapshot_dir, args.output, args.archive_dir)
     anima_path = ROOT / 'content/anima-turbo/catalog.json'
-    gemini_path = ROOT / 'content/gemini-nano-banana-2/catalog.json'
+    gemini_path = ROOT / 'content/gemini-nano-banana-3/catalog.json'
     specs = bundle_specs()
     if anima_path.exists():
         specs += read_manifest(anima_path)['bundles']

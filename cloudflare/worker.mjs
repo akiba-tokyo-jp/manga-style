@@ -1,7 +1,7 @@
 import { validateFilters } from './site/catalogue.mjs';
 
 const PLACEHOLDER = 'https://static.manga.invalid';
-const GPT = 'gpt-image', ANIMA = 'anima-turbo', GEMINI = 'gemini-nano-banana-2';
+const GPT = 'gpt-image', ANIMA = 'anima-turbo', GEMINI = 'gemini-nano-banana-3';
 const EXTRA_MODELS = new Set([ANIMA, GEMINI]);
 const ALL_MODELS = new Set([GPT, ...EXTRA_MODELS]);
 const CORS = { 'Access-Control-Allow-Origin': '*', 'Access-Control-Allow-Methods': 'GET',
@@ -105,7 +105,7 @@ export default {
         return response.status === 200 ? json((await response.json())[lang], request) : error(request, 404, 'not found');
       }
       if (path === '/v1/tree') return json(await (await asset(env, url, `/_data/tree/${lang}-${model}.json`, true)).json(), request);
-      const namespacedFile = path.match(/^\/files\/(anima-turbo|gemini-nano-banana-2)\/[a-z0-9]+(?:-[a-z0-9]+)*\/[a-zA-Z0-9_.-]+\.(?:png|jpg)$/);
+      const namespacedFile = path.match(/^\/files\/(anima-turbo|gemini-nano-banana-3)\/[a-z0-9]+(?:-[a-z0-9]+)*\/[a-zA-Z0-9_.-]+\.(?:png|jpg)$/);
       if (namespacedFile) {
         if (url.searchParams.has('model') && model !== namespacedFile[1]) return error(request, 404, 'not found');
         const response = await asset(env, url, path);

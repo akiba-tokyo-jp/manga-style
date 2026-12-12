@@ -51,17 +51,17 @@ test('model-scoped gallery isolates GPT, Anima and Gemini records cleanly', asyn
   const record = (id, level, chain, model) => ({ id, level, chain, model, features: { expression: ['mono'] }, labels: { ja: { hay: id }, en: { hay: id } } });
   const index = {
     casefold: {}, page_size: 48, facets: { expression: [['mono']] },
-    model_roots: { 'gpt-image': ['shonen'], 'anima-turbo': ['shonen', 'other'], 'gemini-nano-banana-2': ['shonen', 'other'] },
+    model_roots: { 'gpt-image': ['shonen'], 'anima-turbo': ['shonen', 'other'], 'gemini-nano-banana-3': ['shonen', 'other'] },
     records: [
       record('shonen', 1, ['shonen']), record('gpt-style', 3, ['shonen', 'gpt-style']),
       record('anima-example', 3, ['shonen', 'anima-example'], 'anima-turbo'),
-      record('gemini-example', 3, ['shonen', 'gemini-example'], 'gemini-nano-banana-2'),
-      record('gemini-other', 3, ['other', 'gemini-other'], 'gemini-nano-banana-2'),
+      record('gemini-example', 3, ['shonen', 'gemini-example'], 'gemini-nano-banana-3'),
+      record('gemini-other', 3, ['other', 'gemini-other'], 'gemini-nano-banana-3'),
     ],
   };
-  assert.deepEqual(selectPage(index, new URLSearchParams('model=gemini-nano-banana-2'), 'ja').ids, ['gemini-example', 'gemini-other']);
-  assert.deepEqual(selectPage(index, new URLSearchParams('model=gemini-nano-banana-2&root=shonen&expression=mono'), 'en').ids, ['gemini-example']);
-  assert.deepEqual(selectPage(index, new URLSearchParams('model=gemini-nano-banana-2&root=other'), 'ja').ids, ['gemini-other']);
+  assert.deepEqual(selectPage(index, new URLSearchParams('model=gemini-nano-banana-3'), 'ja').ids, ['gemini-example', 'gemini-other']);
+  assert.deepEqual(selectPage(index, new URLSearchParams('model=gemini-nano-banana-3&root=shonen&expression=mono'), 'en').ids, ['gemini-example']);
+  assert.deepEqual(selectPage(index, new URLSearchParams('model=gemini-nano-banana-3&root=other'), 'ja').ids, ['gemini-other']);
   assert.deepEqual(selectPage(index, new URLSearchParams('model=anima-turbo'), 'ja').ids, ['anima-example']);
   assert.deepEqual(selectPage(index, new URLSearchParams(), 'ja').ids, ['shonen', 'gpt-style']);
 });
