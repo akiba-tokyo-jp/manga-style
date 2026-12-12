@@ -1,4 +1,4 @@
-"""Verified, model-specific Gemini (Nano Banana 2) content. Private generation state is never exported."""
+"""Verified, model-specific Gemini (Nano Banana 3) content. Private generation state is never exported."""
 from __future__ import annotations
 import copy
 import hashlib
@@ -11,9 +11,9 @@ from PIL import Image
 
 from anima_catalog import CATEGORIES, EXTRA_CATEGORIES, FACETS, REPOSITORY, SHA, require
 
-MODEL = 'gemini-nano-banana-2'
-DISPLAY_NAME = 'Gemini (Nano Banana 2)'
-MODEL_VERSION = 'nano-banana-2'
+MODEL = 'gemini-nano-banana-3'
+DISPLAY_NAME = 'Gemini (Nano Banana 3)'
+MODEL_VERSION = 'nano-banana-3'
 PROVIDER = 'antigravity'
 ID = re.compile(r'gemini-[a-z0-9]+(?:-[a-z0-9]+)*\Z')
 JOB_ID = re.compile(r'[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}\Z')

@@ -1,4 +1,4 @@
-"""Gemini (Nano Banana 2) public assets keep exact prompts and stay isolated from GPT and Anima."""
+"""Gemini (Nano Banana 3) public assets keep exact prompts and stay isolated from GPT and Anima."""
 import copy
 import hashlib
 import importlib.util
@@ -56,14 +56,14 @@ class GeminiCatalogTests(unittest.TestCase):
                     'prompt': {'ja': scene + '描き込みを抑えた日本のモノクロ漫画線、広い純白の余白。'},
                     'native_job_id': job_id,
                     'requested_settings': {
-                        'model': 'nano-banana-2',
+                        'model': 'nano-banana-3',
                         'aspect_ratio': 'square',
                         'negative_prompt': None,
                         'references_used': [],
                         'source_images_used': [],
                     },
                     'reported_settings': {
-                        'model': 'nano-banana-2',
+                        'model': 'nano-banana-3',
                         'provider': 'antigravity',
                         'mode': 'text2img',
                         'native_job_id': job_id,
@@ -81,7 +81,7 @@ class GeminiCatalogTests(unittest.TestCase):
             'summary': {'ja': '描き込みを抑えた少年漫画調', 'en': 'Restrained contemporary shonen lineart with open white space'},
             'features': {'expression': ['mono'], 'line': ['thin'], 'proportion': ['standard'], 'finish': ['tone']},
             'prompt': {'ja': '描き込みを抑えた日本のモノクロ漫画線、広い純白の余白。'},
-            'model_version': 'nano-banana-2',
+            'model_version': 'nano-banana-3',
             'references': [{'title': 'Official manga preview', 'url': 'https://shonenjumpplus.com/series'}],
             'limitations': {'ja': '別人物での再現性は未検証', 'en': 'Repeatability across other casts is not established'},
             'samples': samples,
@@ -151,31 +151,31 @@ class GeminiCatalogTests(unittest.TestCase):
             self.assertEqual(receipt['gemini_styles'], 1)
             models = {m['id']: m for m in json.loads((output / '_data/models.json').read_text(encoding='utf-8'))['models']}
             self.assertEqual(models['anima-turbo']['style_count'], 1)
-            self.assertEqual(models['gemini-nano-banana-2']['style_count'], 1)
-            self.assertEqual(models['gemini-nano-banana-2']['status'], 'available')
+            self.assertEqual(models['gemini-nano-banana-3']['style_count'], 1)
+            self.assertEqual(models['gemini-nano-banana-3']['status'], 'available')
             routes = json.loads((output / '_data/routes.json').read_text(encoding='utf-8'))
             self.assertEqual(routes['model_visible']['anima-turbo'], ['anima-example'])
-            self.assertEqual(routes['model_visible']['gemini-nano-banana-2'], ['gemini-clean-shonen-line'])
-            api = json.loads((output / '_data/styles/gemini-nano-banana-2/gemini-clean-shonen-line.json').read_text(encoding='utf-8'))
-            self.assertEqual(api['ja']['model'], {'id': 'gemini-nano-banana-2', 'version': 'nano-banana-2'})
+            self.assertEqual(routes['model_visible']['gemini-nano-banana-3'], ['gemini-clean-shonen-line'])
+            api = json.loads((output / '_data/styles/gemini-nano-banana-3/gemini-clean-shonen-line.json').read_text(encoding='utf-8'))
+            self.assertEqual(api['ja']['model'], {'id': 'gemini-nano-banana-3', 'version': 'nano-banana-3'})
             self.assertEqual(set(api['ja']['prompt']), {'ja'})
             self.assertEqual(len(api['ja']['samples']), 2)
             self.assertEqual(set(api['ja']['samples'][0]['prompt']), {'ja'})
             self.assertNotIn('negative_prompt', api['ja']['samples'][0])
             pages = json.loads((output / '_data/pages/gemini-clean-shonen-line.json').read_text(encoding='utf-8'))
-            detail_ja = pages['ja']['gemini-nano-banana-2']['ja']
-            detail_en = pages['en']['gemini-nano-banana-2']['ja']
-            self.assertIn('Gemini (Nano Banana 2)', detail_ja)
+            detail_ja = pages['ja']['gemini-nano-banana-3']['ja']
+            detail_en = pages['en']['gemini-nano-banana-3']['ja']
+            self.assertIn('Gemini (Nano Banana 3)', detail_ja)
             self.assertIn('lang="ja"', detail_ja)
             self.assertIn('描き込みを抑えた日本のモノクロ漫画線、広い純白の余白。', detail_en)
             for html_body in (detail_ja, detail_en):
                 self.assertNotIn('negative-prompt', html_body)
                 self.assertNotIn('negative-heading', html_body)
                 self.assertNotIn('negative-not-specified', html_body)
-            guide_ja = (output / '_data/guide/ja-gemini-nano-banana-2.html').read_text(encoding='utf-8')
+            guide_ja = (output / '_data/guide/ja-gemini-nano-banana-3.html').read_text(encoding='utf-8')
             self.assertIn('prompt.ja', guide_ja)
             self.assertNotIn('ネガティブ欄', guide_ja)
-            self.assertEqual(main.MODELS['gemini-nano-banana-2']['status'], 'preparing')
+            self.assertEqual(main.MODELS['gemini-nano-banana-3']['status'], 'preparing')
 
 
 if __name__ == '__main__':

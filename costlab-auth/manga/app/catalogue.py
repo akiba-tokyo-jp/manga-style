@@ -6,12 +6,12 @@ from urllib.parse import urlencode
 
 GPT = 'gpt-image'
 ANIMA = 'anima-turbo'
-GEMINI = 'gemini-nano-banana-2'
+GEMINI = 'gemini-nano-banana-3'
 MODEL_COOKIE = 'manga_model'
 MODELS = {
     GPT: {'id': GPT, 'name': 'GPT Image', 'status': 'available'},
     ANIMA: {'id': ANIMA, 'name': 'Anima Turbo', 'status': 'preparing'},
-    GEMINI: {'id': GEMINI, 'name': 'Gemini (Nano Banana 2)', 'status': 'preparing'},
+    GEMINI: {'id': GEMINI, 'name': 'Gemini (Nano Banana 3)', 'status': 'preparing'},
 }
 PAGE_SIZE = 48
 
