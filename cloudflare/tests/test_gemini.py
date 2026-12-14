@@ -162,7 +162,7 @@ class GeminiCatalogTests(unittest.TestCase):
             self.assertEqual(len(api['ja']['samples']), 2)
             self.assertEqual(set(api['ja']['samples'][0]['prompt']), {'ja'})
             self.assertNotIn('negative_prompt', api['ja']['samples'][0])
-            pages = json.loads((output / '_data/pages/gemini-clean-shonen-line.json').read_text(encoding='utf-8'))
+            pages = exporter.read_exported_page(output, 'gemini-clean-shonen-line')
             detail_ja = pages['ja']['gemini-nano-banana-3']['ja']
             detail_en = pages['en']['gemini-nano-banana-3']['ja']
             self.assertIn('Gemini (Nano Banana 3)', detail_ja)

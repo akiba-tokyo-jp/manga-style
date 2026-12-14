@@ -163,7 +163,7 @@ class AnimaNegativeTests(unittest.TestCase):
                 self.assertIsNone(samples[0]['negative_prompt'])
                 self.assertEqual(samples[1]['negative_prompt'], {'en': negative})
                 self.assertEqual(set(samples[1]), {'subject', 'url', 'prompt', 'negative_prompt'})
-                pages = json.loads((output / '_data/pages/anima-example.json').read_text(encoding='utf-8'))
+                pages = exporter.read_exported_page(output, 'anima-example')
                 rendered = pages[lang]['anima-turbo']['en']
                 self.assertEqual(rendered.count('id="negative-heading"'), 1)
                 self.assertIn('id="negative-not-shared"', rendered)

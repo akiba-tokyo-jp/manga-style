@@ -112,7 +112,7 @@ class AnimaCatalogTests(unittest.TestCase):
             store=Store(root/'store',seed_dir=root/'none',compare_dir=root/'none');keep=store.chain('shonen-battle-chibi-comic')
             for nid in store.order:store.state['nodes'][nid]['published']=nid in keep
             output=root/'assets';exporter.export_store(store,output,anima_catalog=path,archive_dir=root)
-            pages=json.loads((output/'_data/pages/anima-example.json').read_text())
+            pages=exporter.read_exported_page(output,'anima-example')
             for lang in ('ja','en'):
                 api=json.loads((output/'_data/styles/anima-turbo/anima-example.json').read_text())[lang]
                 self.assertEqual(len(api['samples']),2,'Both independently generated originals must reach the API')
@@ -147,7 +147,7 @@ class AnimaCatalogTests(unittest.TestCase):
             keep=store.chain('shonen-battle-chibi-comic')
             for nid in store.order:store.state['nodes'][nid]['published']=nid in keep
             output=root/'assets';exporter.export_store(store,output,anima_catalog=path,archive_dir=root)
-            pages=json.loads((output/'_data/pages/anima-example.json').read_text())
+            pages=exporter.read_exported_page(output,'anima-example')
             for lang,models in pages.items():
                 for plang,rendered in models['anima-turbo'].items():
                     with self.subTest(lang=lang,plang=plang):
@@ -190,7 +190,7 @@ class AnimaCatalogTests(unittest.TestCase):
             anima_record=next(row for row in index['records'] if row.get('model')=='anima-turbo')
             self.assertTrue(anima_record['labels']['ja']['thumb_url'].startswith('/files/anima-turbo/'))
             self.assertNotIn('static.manga.invalid',anima_record['labels']['ja']['thumb_url'])
-            pages=json.loads((output/'_data/pages/anima-example.json').read_text())
+            pages=exporter.read_exported_page(output,'anima-example')
             self.assertIn('lang="en"',pages['ja']['anima-turbo']['en'])
             self.assertIn('One adult with bold ink contours.',pages['ja']['anima-turbo']['en'])
             old=json.loads((output/'_data/styles/shonen-battle-chibi-comic.json').read_text())
@@ -235,7 +235,7 @@ class AnimaCatalogTests(unittest.TestCase):
             payload=json.loads((output/'_data/styles/anima-turbo/anima-example.json').read_text())['ja']
             self.assertEqual(payload['reference_context'],'adult-manga')
             self.assertEqual(payload['sample_content'],'non-explicit-fully-clothed-adult')
-            pages=json.loads((output/'_data/pages/anima-example.json').read_text())
+            pages=exporter.read_exported_page(output,'anima-example')
             self.assertIn('着衣・非露骨',pages['ja']['anima-turbo']['en'])
 
     def test_http_verifier_keeps_the_legacy_filter_oracle_model_scoped(self):

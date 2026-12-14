@@ -9,6 +9,11 @@ const CORS = { 'Access-Control-Allow-Origin': '*', 'Access-Control-Allow-Methods
 const CSP = "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'";
 const routeCache = new WeakMap();
 const escapeHtml = text => text.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;');
+function pageShard(id) {
+  let h = 2166136261;
+  for (let i = 0; i < id.length; i++) h = Math.imul(h ^ id.charCodeAt(i), 16777619) >>> 0;
+  return (h & 255).toString(16).padStart(2, '0');
+}
 
 async function asset(env, url, path, required = false) {
   const response = await env.ASSETS.fetch(new Request(new URL(path, url)));
@@ -140,8 +145,14 @@ export default {
           return page(await (await asset(env, url, `/_data/gallery/${lang}-${model}.html`, true)).text(), request, lang, model, meta);
         }
         if (path === '/api') return page(await (await asset(env, url, `/_data/guide/${lang}-${model}.html`, true)).text(), request, lang, model, meta);
-        const bundle = await (await asset(env, url, `/_data/pages/${node[2]}.json`, true)).json();
-        if (!bundle[lang]?.[model]) {
+        let bundle;
+        if (meta.page_shards) {
+          const shard = await (await asset(env, url, `/_data/page-shards/${pageShard(node[2])}.json`, true)).json();
+          bundle = shard[node[2]];
+        } else {
+          bundle = await (await asset(env, url, `/_data/pages/${node[2]}.json`, true)).json();
+        }
+        if (!bundle?.[lang]?.[model]) {
           const body = await (await asset(env, url, `/_data/error/${lang}-${model}.html`, true)).text();
           return result(body.replaceAll(PLACEHOLDER, url.origin), request, { status: 404, type: 'text/html; charset=utf-8', model });
         }

@@ -56,3 +56,30 @@ test('Gemini routes and cross-model style isolation never leak between Anima and
   assert.equal(cookieRes.status, 200);
   assert.equal(await cookieRes.text(), 'GEMINI GALLERY');
 });
+
+test('Sharded detail pages resolve via FNV-1a bucket when routes.page_shards is set', async () => {
+  const seen = [];
+  const meta = {
+    roots: ['shonen'], topics: {}, facets: {}, page_shards: 256,
+    visible: ['gemini-example'],
+    model_visible: { 'gpt-image': [], 'gemini-nano-banana-3': ['gemini-example'] },
+    model_roots: { 'gpt-image': ['shonen'], 'gemini-nano-banana-3': ['shonen'] },
+  };
+  let h = 2166136261;
+  for (let i = 0; i < 'gemini-example'.length; i++) h = Math.imul(h ^ 'gemini-example'.charCodeAt(i), 16777619) >>> 0;
+  const bucket = (h & 255).toString(16).padStart(2, '0');
+  const env = { ASSETS: { async fetch(request) {
+    const path = new URL(request.url).pathname; seen.push(path);
+    if (path === '/_data/routes.json') return Response.json(meta);
+    if (path === `/_data/page-shards/${bucket}.json`) {
+      return Response.json({ 'gemini-example': { ja: { 'gemini-nano-banana-3': { ja: 'SHARDED GEMINI JA' } } } });
+    }
+    if (path === '/_data/error/ja-gemini-nano-banana-3.html') return new Response('NOT FOUND');
+    return new Response('missing', { status: 404 });
+  } } };
+  const res = await worker.fetch(new Request('https://preview.example/styles/gemini-example?model=gemini-nano-banana-3'), env);
+  assert.equal(res.status, 200);
+  assert.equal(await res.text(), 'SHARDED GEMINI JA');
+  assert.ok(seen.includes(`/_data/page-shards/${bucket}.json`));
+  assert.ok(!seen.includes('/_data/pages/gemini-example.json'));
+});
