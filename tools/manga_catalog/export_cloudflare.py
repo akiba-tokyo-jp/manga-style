@@ -22,6 +22,23 @@ from app import main
 
 # Replaced with the receiving origin by the compatibility Worker, never a secret.
 ASSET_ORIGIN = 'https://static.manga.invalid'
+PAGE_SHARDS = 256
+
+
+def page_shard(nid: str) -> str:
+    """Deterministic 2-hex-char shard bucket (FNV-1a 32-bit mod 256), identical to cloudflare/worker.mjs."""
+    h = 2166136261
+    for ch in nid:
+        h = ((h ^ ord(ch)) * 16777619) & 0xFFFFFFFF
+    return f'{h & (PAGE_SHARDS - 1):02x}'
+
+
+def read_exported_page(output: Path, nid: str):
+    """Read an exported detail-page bundle from sharded (or legacy unsharded) static output."""
+    shard = Path(output) / '_data/page-shards' / f'{page_shard(nid)}.json'
+    if shard.is_file():
+        return json.loads(shard.read_text(encoding='utf-8'))[nid]
+    return json.loads((Path(output) / '_data/pages' / f'{nid}.json').read_text(encoding='utf-8'))
 
 
 def request(path, **query):
@@ -133,7 +150,12 @@ def export_store(store, output, *, max_files=20000, max_asset_bytes=25 * 1024 * 
         with tempfile.TemporaryDirectory(prefix='manga-static-', dir=output.parent) as temp:
             stage = Path(temp) / 'assets'
             stage.mkdir()
+            page_shards = defaultdict(dict)
             def write(name, body):
+                if name.startswith('_data/pages/') and name.endswith('.json'):
+                    sid = name[len('_data/pages/'):-len('.json')]
+                    page_shards[page_shard(sid)][sid] = body
+                    return
                 path = stage / name
                 path.parent.mkdir(parents=True, exist_ok=True)
                 path.write_text(body if isinstance(body, str) else json.dumps(body, ensure_ascii=False, separators=(',', ':')),
@@ -225,6 +247,12 @@ def export_store(store, output, *, max_files=20000, max_asset_bytes=25 * 1024 * 
             write('.manga-static-output', '1\n')
             add_to_export(stage, anima_rows, store, main, write, image_records)
             add_gemini_to_export(stage, gemini_rows, store, main, write, image_records)
+            for bucket, entries in sorted(page_shards.items()):
+                write(f'_data/page-shards/{bucket}.json', entries)
+            routes_path = stage / '_data/routes.json'
+            routes_data = json.loads(routes_path.read_text(encoding='utf-8'))
+            routes_data['page_shards'] = PAGE_SHARDS
+            write('_data/routes.json', routes_data)
             assets = [p for p in stage.rglob('*') if p.is_file()]
             if len(assets) > max_files:
                 raise ValueError(f'Static asset count {len(assets)} exceeds limit {max_files}')

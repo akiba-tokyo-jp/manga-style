@@ -87,7 +87,9 @@ class ExportTests(unittest.TestCase):
             text = ''.join(p.read_text() for p in output.rglob('*') if p.suffix in ('.json', '.html', '.js', '.mjs'))
             for canary in ('PRIVATE_PENDING_CANARY', 'PRIVATE_TOKEN_CANARY', 'PRIVATE_BACKUP_CANARY'):
                 self.assertNotIn(canary, text)
-            html = json.loads((output / '_data/pages' / (NID + '.json')).read_text())
+            html = module.read_exported_page(output, NID)
+            self.assertFalse((output / '_data/pages').exists())
+            self.assertEqual(json.loads((output / '_data/routes.json').read_text())['page_shards'], 256)
             self.assertIn('prompt-text', html['ja']['gpt-image']['en'])
             self.assertNotIn('prompt-text', html['ja']['anima-turbo']['ja'])
             self.assertIn('src="/static/gallery.mjs"', (output / '_data/gallery/ja-anima-turbo.html').read_text())
