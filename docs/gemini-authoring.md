@@ -39,8 +39,8 @@ Nano Banana 3 はネガティブプロンプトを持たず、単なる画材名
 ## マニフェストとアーカイブ・棚卸し管理
 
 - 登録ファイル: `content/gemini-nano-banana-3/catalog.json`（`schema: 2`）
-  - `entries`: 公開ギャラリーおよび `/v1/tree`・`/v1/styles` に配信される有効な絵柄一覧。
-  - `archived_entries`: 過去生成分のうち、色替え重複・背景シチュエーション違い重複・AI厚塗りイラスト化により公開一覧から除外したアーカイブ枠。不変Release ZIP全体のSHA・全memberのSHA整合性検査（未参照ファイル混入防止）は `entries` と `archived_entries` の双方に対して維持しつつ、公開出力からは除外する。
+  - `entries`: 公開ギャラリーおよび `/v1/tree`・`/v1/styles` に配信される有効な絵柄一覧。現在は全件が8軸ブループリント準拠（場所・属性混入ゼロ、ポータルURLのみゼロ、立ち絵ゼロ、脱AI造形アンカー2個以上、全10ジャンル網羅）であることを `cloudflare/tests/test_gemini_qa.py` で強制している。
+  - `archived_entries`: 旧方式（プレ・ブループリント世代）の全300件を含むアーカイブ枠（色替え重複・背景シチュエーション違い重複・AI厚塗りイラスト化・立ち絵/場面混入・ポータル参照のみを含む）。不変Release ZIP全体のSHA・全memberのSHA整合性検査（未参照ファイル混入防止）は `entries` と `archived_entries` の双方に対して維持しつつ、公開出力からは除外する。
 - 画像アーカイブ: `akiba-tokyo-jp/manga-style` の公開 GitHub Release（`gemini-nb3-bg-ja-001.zip` 等）に置き、アーカイブ全体の `sha256` を `bundles` に固定する。
 - 検証・出力実装: `tools/manga_catalog/gemini_catalog.py`（`tools/manga_catalog/export_cloudflare.py` から自動読込）。
 
