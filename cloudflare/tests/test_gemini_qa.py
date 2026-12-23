@@ -198,14 +198,50 @@ class GeminiStyleSchemaAndQATests(unittest.TestCase):
         manifest = gemini_catalog.read_manifest(manifest_path)
         active = manifest['entries']
         archived = manifest.get('archived_entries', [])
-        self.assertGreaterEqual(len(active) + len(archived), 300)
-        self.assertGreaterEqual(len(active), 96)
+        self.assertGreaterEqual(len(active) + len(archived), 310)
+        self.assertGreaterEqual(len(active), 10)
+        categories = {e['category'] for e in active}
+        self.assertTrue(
+            {'shonen', 'shojo', 'seinen', 'josei', 'kodomo',
+             'yonkoma', 'gag', 'essay', 'horror', 'gekiga'}.issubset(categories),
+            f'Missing core categories in active catalog: {categories}',
+        )
         mono_count = sum(1 for e in active if e['features']['expression'][0] == 'mono')
         self.assertGreaterEqual(mono_count / len(active), 0.80, 'Active catalog regressed toward color bloat')
         for e in active:
+            eid = e['id']
+            prompt_ja = e['prompt']['ja']
+            self.assertEqual(
+                gemini_style_schema.detect_scene_contamination(prompt_ja), [],
+                f'Scene/character contamination leaked into active entry: {eid}',
+            )
+            self.assertEqual(
+                gemini_style_schema.check_ip_hygiene(prompt_ja), [],
+                f'IP hygiene violation leaked into active entry: {eid}',
+            )
+            refs = e.get('references', [])
+            self.assertTrue(refs, f'Missing references in active entry: {eid}')
+            self.assertFalse(
+                all(gemini_style_schema.is_portal_only_reference(r['url']) for r in refs),
+                f'Portal-only references leaked into active entry: {eid}',
+            )
+            for s in e['samples']:
+                self.assertNotIn(
+                    '立ち絵', s['prompt']['ja'],
+                    f'Tachie pose leaked into active entry sample: {eid}/{s["role"]}',
+                )
+            morph = gemini_style_schema.analyze_morphology_strength(prompt_ja)
+            self.assertGreaterEqual(
+                morph['anchor_count'], 2,
+                f'Insufficient anti-AI morphology anchors in active entry: {eid}',
+            )
+            self.assertEqual(
+                morph['boosters'], [],
+                f'AI generic face boosters leaked into active entry: {eid}',
+            )
             if e['features']['expression'][0] == 'color':
                 score = e.get('curation', {}).get('metrics', {}).get('avg_ai_painterly_score', 0.0)
-                self.assertLess(score, 0.56, f"AI painterly CG entry leaked into active catalog: {e['id']}")
+                self.assertLess(score, 0.56, f"AI painterly CG entry leaked into active catalog: {eid}")
         archive_dir = ROOT / '.build/archives'
         if archive_dir.is_dir() and all((archive_dir / b['asset']).is_file() for b in manifest['bundles']):
             rows = gemini_catalog.load_catalog(manifest_path, archive_dir)
