@@ -1,0 +1,436 @@
+{
+  "schema": 1,
+  "description": "既存マンガ本文の観察に基づく Nano Banana 3 用・脱AI造形8軸ブループリント定義（場所・衣装非依存）",
+  "blueprints": [
+    {
+      "id": "gemini-shonen-angular-sanpaku-notone-mono",
+      "category": "shonen",
+      "title": {
+        "ja": "角張り骨格と三白眼の無トーン怪奇少年線",
+        "en": "Angular jaw and sanpaku-eye toneless dark shonen ink"
+      },
+      "summary": {
+        "ja": "網点トーンを一切使わず、角ばった顎・広い白目の三白眼・極端な入り抜きGペン重ね線と黒ベタ塊だけで異様な熱量を描く少年漫画描法。",
+        "en": "Toneless shonen penwork using angular jaws, wide-sclera sanpaku eyes, jagged overlapping dip-pen contours, and heavy black ink masses."
+      },
+      "features": {
+        "expression": ["mono"],
+        "line": ["thick"],
+        "proportion": ["standard"],
+        "finish": ["solid"]
+      },
+      "source_observation": {
+        "reference_scope": "official-preview-pages",
+        "era_lineage": "2000s-dark-occult-shonen",
+        "anti_ai_focus": "AI標準の丸く整った少年顔と多層ハイライト瞳を、角張った顎骨格・三白眼の極小黒目・目の下のカケアミ影で破壊する。",
+        "references": [
+          {
+            "title": "ムヒョとロージーの魔法律相談事務所・正規可視範囲",
+            "url": "https://mechacomic.jp/books/112556"
+          }
+        ]
+      },
+      "morphology": {
+        "medium_canvas": "網点スクリーントーンや灰色塗りを1ピクセルも使わない純白紙と純黒インクのみの完全2値白黒漫画原稿",
+        "line_physics": "入り抜きが極端に鋭いフリーハンドのGペン主線で、関節や輪郭の角に勢いのある二重の重ね線と乾いたペン先の引っかかりを残す",
+        "face_skeleton": "美形にしない少し角ばった顎と張りのある頬骨、感情に応じて左右非対称に歪む力強い顔面骨格",
+        "eye_geometry": "白目を広く見せて瞳孔をごく小さな黒点に絞った三白眼で、瞳の中にハイライトを入れない。下まぶたに細かい縦カケアミのクマ影を刻み、太い眉を目に密着させる",
+        "nose_mouth_idiom": "鼻は短い鋭角の鈎線と小鼻の黒影1点で記号化し、口は横に大きく引き結ぶか歯列をくっきり区切って描く",
+        "hair_mass_rule": "毛束を細かく描かず、鋭利に跳ねる3〜4個の大きな純黒ベタの塊として塗り潰し、ツヤ帯を入れない",
+        "body_proportion_deform": "6頭身前後のやや頭が大きめで手首と指の節が骨ばって大きく強調された前傾気味の身体バランス",
+        "tonal_and_bg_rule": "場所を問わず画面の約4割を大胆な純黒ベタ影で沈め、中間調はすべて手描きの荒い斜線ハッチングとカケアミのみで表現し広い白余白と衝突させる"
+      },
+      "limitations": {
+        "ja": "穏やかな日常恋愛場面では目元のカケアミと三白眼が不穏に見えやすい。",
+        "en": "Under-eye hatching and sanpaku pupils can read overly intense in gentle slice-of-life scenes."
+      }
+    },
+    {
+      "id": "gemini-shojo-roundcheek-solidiris-lightpen-mono",
+      "category": "shojo",
+      "title": {
+        "ja": "ふっくら下頬と単一黒瞳の軽線少女モノクロ",
+        "en": "Plump lower-cheek and simple dark-iris light-pen shojo"
+      },
+      "summary": {
+        "ja": "キラキラ多層ハイライト瞳を排し、下ぶくれ気味の柔らかい頬輪郭と単純な黒ベタ瞳・最小限の細丸ペン線で体温を描く青春少女漫画描法。",
+        "en": "Restrained light-pen shojo style replacing sparkling multi-highlight eyes with simple dark irises, plump lower cheeks, and airy white space."
+      },
+      "features": {
+        "expression": ["mono"],
+        "line": ["thin"],
+        "proportion": ["standard"],
+        "finish": ["lineonly"]
+      },
+      "source_observation": {
+        "reference_scope": "official-preview-pages",
+        "era_lineage": "2000s-naturalist-youth-shojo",
+        "anti_ai_focus": "AI少女漫画特有の巨大キラキラ星瞳と尖ったV字顎を、下ぶくれの丸い頬・黒目のみの素朴な瞳・途切れのある極細フリーハンド線で打ち消す。",
+        "references": [
+          {
+            "title": "しゃにむにGO・正規可視範囲のみ",
+            "url": "https://mechacomic.jp/books/67424"
+          }
+        ]
+      },
+      "morphology": {
+        "medium_canvas": "トーンを使わず純白の紙面を8割以上広く残す、極細丸ペンの黒線と最小限の小面積ベタだけの白黒漫画原稿",
+        "line_physics": "筆圧を抜いた細いフリーハンド丸ペン線で、頬や肩の輪郭がわずかに揺らぎところどころ線が抜ける軽やかな手描きタッチ",
+        "face_skeleton": "尖ったV字顎ではなく、耳下から下頬にかけてふっくら丸みのある下ぶくれ気味の素朴な輪郭",
+        "eye_geometry": "グラデーションや星を入れない単純な黒ベタ楕円の黒目のみに極小の白点1個だけを残し、上まつげは短い2本のみ、下まつげは描かない",
+        "nose_mouth_idiom": "鼻筋を描かず小さな点1つだけで示し、口は短い1本の柔らかい曲線と頬の短い手描き斜線3本だけで表情を作る",
+        "hair_mass_rule": "髪はツヤ帯を入れない均一な純黒ベタか輪郭線のみの白い束で軽くまとめ、毛束を細かく描かず単純なシルエットにする",
+        "body_proportion_deform": "6.5頭身の華奢すぎない自然体で、服のシワは関節周りの2〜3本の緩いフリーハンド線だけに省略する",
+        "tonal_and_bg_rule": "場所を問わず背景は定規の硬いパース線を避け、フリーハンドの細い輪郭線だけで最小限の奥行きを示して人物背後の白地を大きく抜く"
+      },
+      "limitations": {
+        "ja": "豪華な宮廷衣装や重厚なサスペンスの強い陰影表現には線の密度が軽すぎる。",
+        "en": "Line density is intentionally too sparse for ornate historical costumes or heavy noir shading."
+      }
+    },
+    {
+      "id": "gemini-seinen-graphite-flatface-hatch-mono",
+      "category": "seinen",
+      "title": {
+        "ja": "粗鉛筆の粒影と無表情細目の文芸青年モノクロ",
+        "en": "Grainy rubbed-graphite and deadpan narrow-eye literary seinen"
+      },
+      "summary": {
+        "ja": "少女調の白い余白や丸目を完全に排し、粗い2B鉛筆の擦れ粒と乾いたつけペン斜線・表情の乏しい平たい大人顔で曇天の静寂を描くオルタナ文芸青年漫画描法。",
+        "en": "Alternative literary seinen monochrome using grainy rubbed 2B pencil shading, dry diagonal pen hatching, and deadpan flat-featured adult faces."
+      },
+      "features": {
+        "expression": ["mono"],
+        "line": ["rough"],
+        "proportion": ["standard"],
+        "finish": ["lineonly"]
+      },
+      "source_observation": {
+        "reference_scope": "official-preview-pages",
+        "era_lineage": "1990s-literary-alternative-seinen",
+        "anti_ai_focus": "AI青年顔や少女的な丸目・ツルッとした白画面を、粗い鉛筆の擦れ粒・伏せ気味の細い目・長い直線鼻の無表情平顔で完全に分離する。",
+        "references": [
+          {
+            "title": "ヨコハマ買い出し紀行・正規可視範囲のみ",
+            "url": "https://afternoon.kodansha.co.jp/c/yokohamakaidashikikou.html"
+          }
+        ]
+      },
+      "morphology": {
+        "medium_canvas": "網点スクリーントーンを使わず、粗い2B鉛筆の紙目が出た擦れ粒と乾いたつけペンの細い平行斜線のみで落ち着いた曇天の灰色階調を作る文芸青年漫画原稿",
+        "line_physics": "定規を一切使わず、乾いたつけペンと鉛筆が紙目を引っ掻くようなかすれと揺らぎを伴う不均一なフリーハンド細線、角で線がわずかに途切れる素朴な線質",
+        "face_skeleton": "美形にしない少し面長でのっぺりした平たい大人の頬と短い平らな顎、感情の起伏を極端に抑えた静かな無表情骨格",
+        "eye_geometry": "丸く大きな目を完全にやめ、上まぶたが重く真っ直ぐ伏せ気味の細い切れ長線目にごく小さなハイライトなしの黒目のみを置き、離れた薄い直線眉を添える",
+        "nose_mouth_idiom": "鼻は細く長いまっすぐな縦線1本と小鼻の小さな影点のみで古典的に描き、口は感情の読めない小さな横一直線または控えめな半開きにする",
+        "hair_mass_rule": "ツヤ帯を入れないだけでなく純黒ベタ塗り潰しも避け、乾いた鉛筆の擦れ粒と不揃いな細い黒ペン線の重ね塗りで曇った墨灰色の髪面を作る",
+        "body_proportion_deform": "6.5頭身の少し猫背で骨張った華奢な大人体型、だぶついた普段着の硬い折り目を粗い鉛筆の粒影で静かに沈める",
+        "tonal_and_bg_rule": "場所を問わず白い紙面を空虚に残しすぎず、壁・床・家具の全面に乾いた細い平行斜線ハッチングと粗い鉛筆の擦れ粒を薄く重ねて曇天の静寂を作る"
+      },
+      "limitations": {
+        "ja": "派手なアクション演出や高コントラストな黒ベタ劇画には明暗の押し出しが控えめすぎる。",
+        "en": "Intentionally muted graphite-grey atmosphere lacks the stark black contrast needed for action."
+      }
+    },
+    {
+      "id": "gemini-josei-almond-slit-stark-plane-mono",
+      "category": "josei",
+      "title": {
+        "ja": "切れ長小瞳孔と硬質白黒面の心理女性モノクロ",
+        "en": "Narrow almond-eye and stark black-white plane psychological josei"
+      },
+      "summary": {
+        "ja": "甘い少女漫画的な丸目を排し、ハイライトのない切れ長三白眼寄りの視線・面長の骨格・鋭い均一細線と黒ベタ平面の対比で大人の心理を描く女性漫画描法。",
+        "en": "Crisp psychological josei monochrome with unhighlighted narrow almond eyes, elongated facial planes, and stark flat black-and-white contrast."
+      },
+      "features": {
+        "expression": ["mono"],
+        "line": ["thin"],
+        "proportion": ["realistic"],
+        "finish": ["tone"]
+      },
+      "source_observation": {
+        "reference_scope": "official-preview-pages",
+        "era_lineage": "2010s-psychological-drama-josei",
+        "anti_ai_focus": "AI女性漫画の愛想の良い微笑み・ふんわりボブ・柔らかい陰影を、ハイライトを入れない冷ややかな切れ長目と頬の影なし白面で断ち切る。",
+        "references": [
+          {
+            "title": "脳内ポイズンベリー・正規可視範囲",
+            "url": "https://cocohana.shueisha.co.jp/story/mizushiro/poisonberry/"
+          }
+        ]
+      },
+      "morphology": {
+        "medium_canvas": "純白の紙面に硬質な黒細ペン線と純黒ベタ、および濃度1種類だけの平らな粗め網点スクリーントーンのみで切る2D白黒漫画原稿",
+        "line_physics": "入り抜きを抑えた冷たく均一で迷いのない硬質細ペン輪郭線、重ね線やぼかしを一切許さない潔い線質",
+        "face_skeleton": "幼さを排したやや面長で頬の肉付きが薄い大人の骨格、顎先とエラにわずかな角を残す硬質な輪郭",
+        "eye_geometry": "横長で薄いアーモンド形の切れ長目に白目を広く取り、瞳孔はハイライトを入れない小さな黒丸または縦線網点のみで冷徹に描く",
+        "nose_mouth_idiom": "鼻は細く短い縦の鈎線1本で鼻梁の立体影を付けず、口は薄い上唇の折れ線を含む締まった無表情寄りの線にする",
+        "hair_mass_rule": "ツヤ帯を入れない完全フラットな純黒ベタ面か無地白抜きの面として髪を切り分け、毛束を細かく描かず図案的に処理する",
+        "body_proportion_deform": "7.5頭身の首が細長く肩のラインが直線的なスレンダー体型、指先まで直線的に伸びた硬質な手元",
+        "tonal_and_bg_rule": "場所を問わず人物の肌は一切影を置かず純白に抜き、背景は最小限の直線構成と1枚の平らな網点トーン面だけで緊張感のある余白を作る"
+      },
+      "limitations": {
+        "ja": "ほのぼの育児や低年齢向けの賑やかなコメディには表情が硬質すぎる。",
+        "en": "Too austere and cool-toned for warm parenting essays or slapstick children's comedy."
+      }
+    },
+    {
+      "id": "gemini-kodomo-thickbrow-piecut-chunky-mono",
+      "category": "kodomo",
+      "title": {
+        "ja": "極太眉と大白目・太主線のホビー児童モノクロ",
+        "en": "Thick-brow bold-outline hobby kodomo monochrome"
+      },
+      "summary": {
+        "ja": "4.5頭身の大きな頭と大きな拳・輪郭から飛び出す極太眉・白目領域が広い縦長黒目・極太カブラペン主線と黒ベタで押し出す児童漫画描法。",
+        "en": "Punchy 4.5-head children's hobby manga with oversized fists, thick brows overlapping hair, wide white sclera fields, and bold outlines."
+      },
+      "features": {
+        "expression": ["mono"],
+        "line": ["thick"],
+        "proportion": ["chibi"],
+        "finish": ["solid"]
+      },
+      "source_observation": {
+        "reference_scope": "official-preview-pages",
+        "era_lineage": "1990s-hobby-battle-kodomo",
+        "anti_ai_focus": "AI児童絵の小さく上品な手足と現代萌えアニメ顔を、4.5頭身の大頭・巨大な拳と靴・前髪を貫通する極太黒眉・極太外周主線で打破する。",
+        "references": [
+          {
+            "title": "爆球連発！！スーパービーダマン・正規可視範囲",
+            "url": "https://booklive.jp/product/index/title_id/20005927/vol_no/001"
+          }
+        ]
+      },
+      "morphology": {
+        "medium_canvas": "粗い網点トーン1段階と純黒ベタ・純白紙だけで強いコントラストを作る90年代児童漫画雑誌の本編白黒原稿",
+        "line_physics": "人物の外周輪郭を内部線の3倍近く太い極太カブラペンで力強く囲み、角ばった折れと強い筆圧の入り抜きを効かせる",
+        "face_skeleton": "横幅が広く丸みと角張りが同居した元気な下ぶくれ短顎骨格で、美形にしない力強い子ども顔",
+        "eye_geometry": "顔の上半分を占める大きな縦長白目領域の中に、くっきりした純黒ベタ縦楕円の黒目と四角い白抜き1個だけを置き、極太の黒ベタ眉毛を前髪の上に重ねる",
+        "nose_mouth_idiom": "鼻は小さな三角の鈎線と絆創膏や短い斜線1本で元気よく記号化し、口は白い歯の帯がはっきり見える大きな台形開口で描く",
+        "hair_mass_rule": "毛束を細かく描かず、巨大な三角形のトゲ状シルエット数個に単純化した純黒ベタの塊に稲妻形の白抜きツヤを1本だけ入れる",
+        "body_proportion_deform": "4.5頭身の頭が大きく胴が短いデフォルメ体型で、手首から先の拳と足元の靴を頭並みに大きく誇張して描く",
+        "tonal_and_bg_rule": "場所を問わず細密な背景描き込みを省き、太いフリーハンド集中線または大胆な純黒ベタ影と白抜きの閃光で画面の勢いを作る"
+      },
+      "limitations": {
+        "ja": "繊細な大人の心理劇や写実的な建築背景との相性は低い。",
+        "en": "Exaggerated hands and 4.5-head hobby proportions do not suit realistic adult drama."
+      }
+    },
+    {
+      "id": "gemini-yonkoma-roundblob-dotnose-notone-mono",
+      "category": "yonkoma",
+      "title": {
+        "ja": "餅ほっぺと線省略の無トーン4コマモノクロ",
+        "en": "Mochi-cheek minimal-stroke toneless yonkoma monochrome"
+      },
+      "summary": {
+        "ja": "鼻をほぼ描かず横にぷっくり張り出した餅状の頬輪郭と均一な丸ペン線・無トーンの純白画面で軽妙な間を作る日常4コマ漫画描法。",
+        "en": "Toneless 4-koma manga idiom featuring wide mochi-like lower cheeks, omitted noses, simplified clothing folds, and crisp open white space."
+      },
+      "features": {
+        "expression": ["mono"],
+        "line": ["thin"],
+        "proportion": ["chibi"],
+        "finish": ["lineonly"]
+      },
+      "source_observation": {
+        "reference_scope": "official-preview-pages",
+        "era_lineage": "2000s-magazine-slice-yonkoma",
+        "anti_ai_focus": "ソシャゲ立ち絵風の塗り込みと頭身の高いAIアニメ体躯を、4頭身の餅状下ぶくれ輪郭・鼻を描かず省略した顔面・無トーン白画面で解消する。",
+        "references": [
+          {
+            "title": "かなめも 第１巻・正規可視範囲のみ",
+            "url": "https://www.dokidokivisual.com/comics/2386/"
+          }
+        ]
+      },
+      "morphology": {
+        "medium_canvas": "網点トーンやグレー塗りを一切使わず、純白の紙面と黒の丸ペン均一線・髪の小面積ベタだけで構成する白黒4コマ本編原稿",
+        "line_physics": "強弱をほとんど付けない素朴で丸みのある均一な細丸ペン手描き線で、角を丸めて引っかかりなく簡潔に引く",
+        "face_skeleton": "顎の尖りを完全に無くし、片頬が餅のように横へぷっくり膨らんだ短い丸顔のデフォルメ輪郭",
+        "eye_geometry": "グラデーションのない単純な縦楕円の黒目と上部の白丸1個、上まぶたは太めの短い曲線1本だけでまつげを細かく描かない",
+        "nose_mouth_idiom": "正面・斜め顔では鼻を描かず完全に省略し、小さなω字形または小さな丸・短い横線1本の口だけでとぼけた表情を作る",
+        "hair_mass_rule": "毛束を細かく描かず、丸みのある3〜4個の大きな房に単純化して白抜きまたは黒ベタ単色で塗り分けツヤ帯を入れない",
+        "body_proportion_deform": "4〜4.5頭身の小さな肩幅と短い手足で、指先や服のシワも2本程度まで大胆に省略した小さな全身バランス",
+        "tonal_and_bg_rule": "場所を問わず背景は最低限の水平・垂直の素朴なフリーハンド線1〜2要素にとどめ、画面の8割以上を完全な純白余白として抜く"
+      },
+      "limitations": {
+        "ja": "シリアスな流血アクションや緻密なSF背景には適さない。",
+        "en": "Intentional omission of noses and shadows makes it unsuitable for gritty action."
+      }
+    },
+    {
+      "id": "gemini-gag-ukiyo-brush-deadpan-hetauma-mono",
+      "category": "gag",
+      "title": {
+        "ja": "浮世戯画風の垂れ筆線と点目脱力ギャグモノクロ",
+        "en": "Edo-giga brush-wobble and dot-eye deadpan gag monochrome"
+      },
+      "summary": {
+        "ja": "大口で叫ぶAI標準ギャグ顔を排し、腰の抜けた細い毛筆のヨレ線・小さな点目と長い鼻筋・撫で肩の猫背体型で脱力した笑いを生む戯画調ギャグ描法。",
+        "en": "Deadpan Edo-caricature gag ink using wobbly dry brush lines, tiny dot eyes, long noses, and slouching unglamorized bodies."
+      },
+      "features": {
+        "expression": ["mono"],
+        "line": ["rough"],
+        "proportion": ["chibi"],
+        "finish": ["lineonly"]
+      },
+      "source_observation": {
+        "reference_scope": "official-preview-pages",
+        "era_lineage": "2010s-giga-deadpan-gag",
+        "anti_ai_focus": "Nano Banana 3のギャグで必ず出る『ツンツン頭で大口を開けて叫ぶ集中線アニメ少年』を、点目・面長下ぶくれ・毛筆のヨレ線・猫背脱力姿勢で完全に封じる。",
+        "references": [
+          {
+            "title": "磯部磯兵衛物語・正規可視範囲",
+            "url": "https://mechacomic.jp/books/133724"
+          }
+        ]
+      },
+      "morphology": {
+        "medium_canvas": "網点スクリーントーンを一切使わない純白紙面に、墨の濃淡とカスレのない純黒の細筆線とわずかな墨ベタだけで描く白黒戯画ギャグ原稿",
+        "line_physics": "絵巻の戯画のように筆圧がふにゃりと揺らぎ、太さが不規則にヨレて端が掠れるフリーハンドの毛筆・筆ペン線",
+        "face_skeleton": "美形にしない左右非対称でたるみのある下ぶくれ面長輪郭、顎が丸く緩んだ間の抜けた顔型",
+        "eye_geometry": "きらめきや白黒の描き込みを一切やめ、小さな黒い点の目（点目）または眠そうな細い半目線と離れて垂れた短い眉だけで真顔を描く",
+        "nose_mouth_idiom": "鼻は素朴に伸びた一筆の丸鼻または短い鈎線で、口は感情を抑えたへの字または小さな半開きの線でとぼけた間を出す",
+        "hair_mass_rule": "毛束を細かく描かず、ぺたんと潰れた単純な墨黒ベタの塊と数本の跳ねたヨレ線だけで髪型を記号化する",
+        "body_proportion_deform": "5頭身前後の極端な撫で肩・猫背・少し出た腹と細い手足で、格好をつけない力の抜けた立ち居振る舞いにする",
+        "tonal_and_bg_rule": "場所を問わず集中線や派手な爆発エフェクトを使わず、余白だらけの白い空間に歪んだフリーハンド筆線で小道具をぽつんと1〜2個だけ置く"
+      },
+      "limitations": {
+        "ja": "スタイリッシュな美男美女アクションには全く向かない脱力戯画専用レシピ。",
+        "en": "Strictly a deadpan caricature recipe; intentionally incapable of heroic glamour."
+      }
+    },
+    {
+      "id": "gemini-essay-plainface-jitterpen-hatch-mono",
+      "category": "essay",
+      "title": {
+        "ja": "非美形の平顔とヨレ細ペン斜線の私小説エッセイモノクロ",
+        "en": "Unglamorized plain-face and jittery fine-pen autobiographical essay"
+      },
+      "summary": {
+        "ja": "企業ブログ風の丸目かわいいAIイラスト化を徹底排除し、美形にしない生活感のある平たい顔・わずかに震えるミリペン線と手描き斜線影で描く私小説系エッセイ漫画描法。",
+        "en": "Raw autobiographical essay manga rejecting cute stock-illustration faces in favor of plain everyday features, slightly jittery millipen lines, and hand hatching."
+      },
+      "features": {
+        "expression": ["mono"],
+        "line": ["rough"],
+        "proportion": ["standard"],
+        "finish": ["lineonly"]
+      },
+      "source_observation": {
+        "reference_scope": "official-preview-pages",
+        "era_lineage": "2000s-autobiographical-seinen-essay",
+        "anti_ai_focus": "エッセイ分類で多発する『いらすとや／汎用企業ブログ風の丸顔かわいい笑顔』を、美形にしない低い鼻・小さな黒目・生活感のある細かな服ジワと手描き斜線で打破する。",
+        "references": [
+          {
+            "title": "僕の小規模な生活・正規可視範囲",
+            "url": "https://www.kodansha.co.jp/titles/1000003320"
+          }
+        ]
+      },
+      "morphology": {
+        "medium_canvas": "トーンを使わず、純白の紙面に0.3mmミリペン相当の素っ気ない黒インク細線と手描きの斜線ハッチングだけで描く白黒エッセイ原稿",
+        "line_physics": "綺麗に整えず、手のわずかな震え（ヨレ）と線の継ぎ目・角のわずかなはみ出しがそのまま残る生々しいフリーハンド細ペン線",
+        "face_skeleton": "美形にしない少し頬が平たく顎の短い現実の中年・若者の生活顔で、愛想笑いでない少し疲れた自然体の輪郭",
+        "eye_geometry": "小さな白目の中にハイライトを入れない小さな黒い点または小丸の瞳孔を置き、目の下にうっすら短い生活線の小ジワを1本添える",
+        "nose_mouth_idiom": "鼻は丸みのある低い小鼻を短い曲線で描き、口は少しへの字に結ぶかぼそっと話す小さな半開きにする",
+        "hair_mass_rule": "ツヤ帯を入れないベタまたは粗い黒線の塗り潰しで、寝癖や生え際の不揃いな乱れをそのまま素朴に描く",
+        "body_proportion_deform": "5.5〜6頭身の少し猫背で肩の丸い現実的な庶民体型、ヨレた普段着の肘や膝のたるみジワをフリーハンド線で正直に拾う",
+        "tonal_and_bg_rule": "場所を問わず生活空間の雑多な輪郭を定規なしのフリーハンド細ペン線で淡々と描き、暗部だけを不揃いな斜線カケアミで薄く沈める"
+      },
+      "limitations": {
+        "ja": "華やかな広告イラスト用途やキラキラしたファンタジー演出には適さない。",
+        "en": "Designed for raw autobiographical realism rather than polished promotional art."
+      }
+    },
+    {
+      "id": "gemini-horror-ringiris-kakeami-folklore-mono",
+      "category": "horror",
+      "title": {
+        "ja": "中抜き輪虹彩と高密度カケアミの怪奇民俗モノクロ",
+        "en": "Hollow ring-iris and dense cross-hatched folklore horror monochrome"
+      },
+      "summary": {
+        "ja": "通路中央に立つ汎用AI幽霊構図を離れ、白く抜けた輪状の虹彩と極小瞳孔・古風な丸顔骨格・紙面を埋め尽くす手描きカケアミと漆黒ベタで描く民俗怪奇漫画描法。",
+        "en": "Folklore weird-tale manga style combining eerie hollow ring-irises, retro rounded faces, heavy ink blacks, and dense hand-drawn kakeami cross-hatching."
+      },
+      "features": {
+        "expression": ["mono"],
+        "line": ["thick"],
+        "proportion": ["standard"],
+        "finish": ["solid"]
+      },
+      "source_observation": {
+        "reference_scope": "official-preview-pages",
+        "era_lineage": "1990s-folklore-weird-horror",
+        "anti_ai_focus": "AIホラーの現代美少女幽霊顔を、中抜きの輪で描く虹彩＋極小黒点の不気味な視線と、トーンを使わない手描きカケアミの執拗な集積で異化する。",
+        "references": [
+          {
+            "title": "栞と紙魚子・正規可視範囲",
+            "url": "https://publications.asahi.com/product/8493.html"
+          }
+        ]
+      },
+      "morphology": {
+        "medium_canvas": "網点スクリーントーンを一切使わず、純白紙と濃厚な純黒インクベタ・何層も交差する手描きカケアミ線だけで陰影を彫る白黒怪奇漫画原稿",
+        "line_physics": "昭和〜90年代怪奇漫画らしい粘度のある強弱の強いGペン黒主線で、輪郭や木目・布の影に執拗な細ペンの平行線とカケアミを重ねる",
+        "face_skeleton": "現代風の細い小顔ではなく、どこか昭和の風情を残す少し頬の丸い端正さと硬直した左右非対称の影が落ちる顔立ち",
+        "eye_geometry": "目の外枠の内側に、中を白く抜いた大きな輪（中抜き楕円）で虹彩の縁だけを描き、中央にハイライトなしの極小の黒い瞳孔点を1つだけ打つ独特の怪奇眼",
+        "nose_mouth_idiom": "鼻は鼻梁の片側に短い縦ハッチング影を落とした古典的な鈎線で描き、口は小さく引き結んで口角に小さな黒影を置く",
+        "hair_mass_rule": "ツヤ帯を入れない重く沈んだ純黒ベタの塊として髪を塗り潰し、端の毛先だけを鋭い細ペン線で幾筋も散らす",
+        "body_proportion_deform": "6頭身前後の少し頭が存在感を持つ古典的バランスで、指先の関節と爪の輪郭を妙に克明にペン線で描き込む",
+        "tonal_and_bg_rule": "場所を問わず画面の暗部を底知れない純黒ベタと3方向以上に重ねた手描きカケアミのグラデーションで埋め、人物の白い顔面だけを浮き上がらせる"
+      },
+      "limitations": {
+        "ja": "明るく軽快な学園ラブコメには目の輪状虹彩とカケアミ密度が異様に映る。",
+        "en": "Hollow ring-irises and dense kakeami cross-hatching look uncanny in cheerful romcoms."
+      }
+    },
+    {
+      "id": "gemini-gekiga-chiseled-lip-heavyblack-mono",
+      "category": "gekiga",
+      "title": {
+        "ja": "厚唇骨格と剛筆ベタ彫りの裏社会劇画モノクロ",
+        "en": "Thick-lip chiseled bone and heavy brush-black underworld gekiga"
+      },
+      "summary": {
+        "ja": "西洋アメコミ風のAI刑事イラストを排し、日本劇画固有の張り出したエラ・厚みのある上下唇・法令線と眉間の深い刻み・剛筆の黒ベタ塊で彫り出す社会派劇画描法。",
+        "en": "Authentic Japanese social-underworld gekiga featuring flared jaws, outlined full lips, deep nasolabial ink furrows, and bold sumi-black masses."
+      },
+      "features": {
+        "expression": ["mono"],
+        "line": ["thick"],
+        "proportion": ["realistic"],
+        "finish": ["solid"]
+      },
+      "source_observation": {
+        "reference_scope": "official-preview-pages",
+        "era_lineage": "2000s-underworld-social-gekiga",
+        "anti_ai_focus": "AI劇画で多発する『欧米コンセプトアート風の整った40代白人系刑事顔と3D陰影』を、日本人の骨太なエラ・輪郭を描いた厚い唇・小鼻と法令線の太い黒線・完全平面ベタで打破する。",
+        "references": [
+          {
+            "title": "極悪がんぼ・正規可視範囲のみ",
+            "url": "https://mechacomic.jp/books/65935"
+          }
+        ]
+      },
+      "morphology": {
+        "medium_canvas": "エアブラシや水彩調の中間灰色を一切排除し、純白紙・荒々しい純黒筆ベタ・粗い1段網点トーンのみで切る硬派な日本劇画白黒原稿",
+        "line_physics": "筆ペンと太Gペンを併用した粘りとカスレのある極太主線で、頬骨・首筋・スーツの折れ目に刃物で刻んだような鋭い黒ストロークを打ち込む",
+        "face_skeleton": "美形にしないエラと頬骨が横に張った骨太な日本の中年骨格で、眉間の縦ジワ・目尻・深い法令線を迷いのない黒主線で刻む",
+        "eye_geometry": "上まぶたが重く被さる細い切れ長の三白眼で、瞳孔はハイライトを入れない小さな黒点、太く毛並みの荒い黒眉が目のすぐ上に迫る",
+        "nose_mouth_idiom": "鼻筋の影面を黒ベタ台形で落とし小鼻の膨らみを太線で明確に描き、男性でも上下の唇の輪郭線と厚みをはっきり描いて泥臭い存在感を出す",
+        "hair_mass_rule": "ツヤ帯を入れない剛毛の純黒ベタ塊と、生え際・もみあげを一本ずつ荒く掻き上げた太い筆ストロークで構成する",
+        "body_proportion_deform": "6.5〜7頭身の首が太く肩幅と胸板が分厚いガッシリした日本人体型で、大きく節くれ立った手と太い指を強調する",
+        "tonal_and_bg_rule": "場所を問わず顔の片側や衣服の折り目を大胆な純黒ベタ塊で潰し、背景も硬質な黒ベタ影と粗いハッチングで画面全体の黒比率を高く保つ"
+      },
+      "limitations": {
+        "ja": "可憐な少女キャラクターやファンタジーの透明感表現には骨格と唇の描写が重厚すぎる。",
+        "en": "Heavy nasolabial lines and outlined lips are intentionally unsuited for cute shojo casts."
+      }
+    }
+  ]
+}

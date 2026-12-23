@@ -65,3 +65,21 @@ test('model-scoped gallery isolates GPT, Anima and Gemini records cleanly', asyn
   assert.deepEqual(selectPage(index, new URLSearchParams('model=anima-turbo'), 'ja').ids, ['anima-example']);
   assert.deepEqual(selectPage(index, new URLSearchParams(), 'ja').ids, ['shonen', 'gpt-style']);
 });
+
+test('GPT level-2 topics do not leak into flat Gemini or Anima galleries', async () => {
+  const { selectPage } = await import(entry);
+  const record = (id, level, chain, model) => ({ id, level, chain, model, features: {}, labels: { ja: { hay: id }, en: { hay: id } } });
+  const index = {
+    casefold: {}, page_size: 48, facets: {},
+    model_roots: { 'gpt-image': ['shonen'], 'gemini-nano-banana-3': ['shonen'] },
+    records: [
+      record('shonen', 1, ['shonen']),
+      record('shonen-battle', 2, ['shonen', 'shonen-battle']),
+      record('shonen-battle-style', 3, ['shonen', 'shonen-battle', 'shonen-battle-style']),
+      record('gemini-shonen-style', 3, ['shonen', 'gemini-shonen-style'], 'gemini-nano-banana-3'),
+    ],
+  };
+  assert.deepEqual(selectPage(index, new URLSearchParams('topic=shonen-battle'), 'ja').ids, ['shonen-battle', 'shonen-battle-style']);
+  assert.deepEqual(selectPage(index, new URLSearchParams('model=gemini-nano-banana-3'), 'ja').topics, {});
+  assert.throws(() => selectPage(index, new URLSearchParams('model=gemini-nano-banana-3&topic=shonen-battle'), 'ja'), /unknown topic/);
+});

@@ -23,6 +23,8 @@ def read_manifest(path):
     value = json.loads(Path(path).read_text(encoding='utf-8'))
     require(isinstance(value, dict) and value.get('schema') == 2 and value.get('repository') == REPOSITORY, 'Invalid Gemini manifest')
     require(isinstance(value.get('bundles'), list) and isinstance(value.get('entries'), list), 'Invalid Gemini lists')
+    archived = value.get('archived_entries', [])
+    require(isinstance(archived, list), 'Invalid Gemini archived_entries')
     return value
 
 
@@ -119,7 +121,30 @@ def load_catalog(path, archive_dir):
         entry['image_bytes'] = samples[0]['image_bytes']
         entry['thumb_bytes'] = samples[0]['thumb_bytes']
         rows.append(entry)
-    require(set(members) == used, 'Unreferenced Gemini assets are not publishable')
+    archived_used = set()
+    for archived in manifest.get('archived_entries', []):
+        require(isinstance(archived, dict), 'Invalid archived Gemini entry')
+        sid = archived.get('id', '')
+        require(isinstance(sid, str) and ID.fullmatch(sid) and sid not in seen, 'Invalid or duplicate archived Gemini id')
+        seen.add(sid)
+        curation = archived.get('curation')
+        require(isinstance(curation, dict) and curation.get('status') == 'archived'
+                and isinstance(curation.get('reasons'), list) and len(curation['reasons']) > 0,
+                'Archived Gemini entry requires non-empty curation reasons')
+        samples = archived.get('samples')
+        require(isinstance(samples, list) and len(samples) == 2, 'Archived Gemini entry requires two original samples')
+        for sample in samples:
+            orig_name = sample.get('file', '')
+            orig_ext = '.png' if orig_name.endswith('.png') else '.jpg'
+            for file_key, sha_key, ext in (('file', 'sha256', orig_ext), ('thumb', 'thumb_sha256', '.jpg')):
+                digest = sample.get(sha_key, '')
+                name = sample.get(file_key, '')
+                require(isinstance(digest, str) and SHA.fullmatch(digest) and name == digest + ext, 'Unsafe archived Gemini image')
+                member = sid + '/' + name
+                require(member in members and member not in used and member not in archived_used, 'Missing or duplicate archived Gemini image')
+                require(hashlib.sha256(members[member]).hexdigest() == digest, 'Archived Gemini image SHA mismatch')
+                archived_used.add(member)
+    require(set(members) == (used | archived_used), 'Unreferenced Gemini assets are not publishable')
     return rows
 
 
@@ -225,6 +250,7 @@ def add_to_export(stage, rows, store, main, write, image_records):
                 style_text=row['prompt']['ja'],
                 full_prompt=sample['prompt']['ja'],
                 api_url=main.SITE_ORIGIN + '/v1/styles/' + sid + '?model=' + MODEL,
+                genko_url='genko://use-style?id=' + sid + '&model=' + MODEL,
                 copy_prefix=DISPLAY_NAME + ' / ' + category_title(root, lang) + ' / ' + sid,
                 category_notice=(((( '成人向け漫画の描法を参考にした別枠です。見本は成人の着衣・非露骨な表現です。' if lang == 'ja' else 'A separate adult-manga drawing-reference category. Samples show fully clothed adults in non-explicit scenes.')) if root == 'other' else None)),
             )
