@@ -50,7 +50,8 @@
 {% else %}<p class="quiet-note" id="negative-not-shared">{{ '見本の生成条件が異なるため、共通のネガティブはありません。' if lang == 'ja' else 'The samples used different negative conditions; there is no shared negative prompt.' }}</p>{% endif %}
 </section>
 {% endif %}
+{% if limitation is defined and limitation %}<section class="style-limitations"><h2>{{ '再現範囲・注意点' if lang == 'ja' else 'Scope & limitations' }}</h2><p class="quiet-note">{{ limitation }}</p></section>{% endif %}
 </section>
-<div class="actions"><div class="url-field"><label class="field-label" for="api-url">{{ ui.api_url_label }}</label><input class="url-input" id="api-url" value="{{ api_url }}" readonly><button class="button" type="button" data-copy-target="api-url" data-copied="{{ ui.copied }}" data-failed="{{ ui.copy_failed }}">{{ ui.copy_url }}</button><span class="copy-status" aria-live="polite"></span></div></div>
+<div class="actions">{% if genko_url is defined and genko_url %}<div class="use-style"><a class="button button-primary button-large" href="{{ genko_url }}">{{ ui.use_style }}</a><p class="use-style-note">{{ ui.use_style_note }}</p></div>{% endif %}<div class="url-field"><label class="field-label" for="api-url">{{ ui.api_url_label }}</label><input class="url-input" id="api-url" value="{{ api_url }}" readonly><button class="button" type="button" data-copy-target="api-url" data-copied="{{ ui.copied }}" data-failed="{{ ui.copy_failed }}">{{ ui.copy_url }}</button><span class="copy-status" aria-live="polite"></span></div></div>
 </div>
 {% endblock %}

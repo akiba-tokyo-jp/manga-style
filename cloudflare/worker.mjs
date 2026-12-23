@@ -131,7 +131,8 @@ export default {
       if (node || ['/', '/search', '/api'].includes(path)) {
         const meta = await routes(env, url);
         const modelRoots = meta.model_roots?.[model] ?? meta.roots;
-        const modelMeta = { ...meta, roots: modelRoots };
+        const modelTopics = meta.model_topics?.[model] ?? (model === GPT ? meta.topics : {});
+        const modelMeta = { ...meta, roots: modelRoots, topics: modelTopics };
         const rootCategory = node?.[1] === 'n' && modelRoots.includes(node[2]);
         const gptVisible = meta.model_visible?.[GPT] || meta.visible;
         const visible = model === GPT ? gptVisible : (meta.model_visible?.[model] ? [...gptVisible, ...meta.model_visible[model]] : meta.visible);

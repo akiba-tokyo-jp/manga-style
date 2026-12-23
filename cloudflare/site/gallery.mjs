@@ -46,10 +46,13 @@ async function render() {
   if (topics) {
     topics.replaceChildren(new Option(text.all, ''));
     for (const record of index.records) {
+      if ((record.model || 'gpt-image') !== model) continue;
       if (record.level !== 2 || record.look_group || (selected.root && record.chain[0] !== selected.root)) continue;
       topics.add(new Option(record.chain.map(id => byId.get(id).labels[lang].title).join(ui.path_sep), record.id));
     }
     topics.value = selected.topic;
+    const topicLabel = topics.closest('label');
+    if (topicLabel) topicLabel.hidden = topics.options.length <= 1 && !selected.topic;
   }
   for (const anchor of document.querySelectorAll('.category-strip a')) {
     const target = new URL(anchor.href);
@@ -61,9 +64,12 @@ async function render() {
     const target = new URL(anchor.href);
     target.pathname = '/search';
     for (const [key, value] of Object.entries(conditions)) value ? target.searchParams.set(key, value) : target.searchParams.delete(key);
-    const targetRoots = index.model_roots?.[target.searchParams.get('model')] ?? selected.roots;
+    const targetModel = target.searchParams.get('model') || 'gpt-image';
+    const targetRoots = index.model_roots?.[targetModel] ?? selected.roots;
     if (selected.root && !targetRoots.includes(selected.root)) {
       target.searchParams.delete('root');
+      target.searchParams.delete('topic');
+    } else if (selected.topic && !index.records.some(record => (record.model || 'gpt-image') === targetModel && record.level === 2 && record.id === selected.topic)) {
       target.searchParams.delete('topic');
     }
     for (const key of ['page', 'plang', 'view']) {
