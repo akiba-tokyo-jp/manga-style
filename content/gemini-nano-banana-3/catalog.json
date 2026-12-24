@@ -176,6 +176,11 @@
       "tag": "gemini-nb3-blueprint-005",
       "asset": "gemini-nb3-blueprint-005.zip",
       "sha256": "db1c4c6f2401f487d2843b22f4de437f0458f2fd14bf5e991bb4f8c4158f3bf0"
+    },
+    {
+      "tag": "gemini-nb3-blueprint-006",
+      "asset": "gemini-nb3-blueprint-006.zip",
+      "sha256": "9dedb1210650c2bb33cb6e534705df77d0ed6a51e6d99165a9e969961657f45a"
     }
   ],
   "entries": [
@@ -10996,6 +11001,2406 @@
         "batch_tag": "gemini-nb3-blueprint-005",
         "metrics": {
           "avg_ai_painterly_score": 0.6836
+        }
+      }
+    },
+    {
+      "id": "gemini-shonen-nineties-fantasy-finehatch-mono",
+      "category": "shonen",
+      "title": {
+        "ja": "90年代 緻密丸ペン斜線活劇",
+        "en": "1990s Fine-Hatch Fantasy Action Ink"
+      },
+      "summary": {
+        "ja": "スクリーントーンを使わず、緻密な丸ペンの斜線ハッチングと勢いのある黒ベタ・鋭い目力で迫力を出す90年代白黒活劇描法。",
+        "en": "1990s tone-free monochrome adventure inkwork built on dense fine-nib hatching, expressive dark masses, and fierce eyes."
+      },
+      "features": {
+        "expression": [
+          "mono"
+        ],
+        "line": [
+          "thin"
+        ],
+        "proportion": [
+          "standard"
+        ],
+        "finish": [
+          "lineonly"
+        ]
+      },
+      "prompt": {
+        "ja": "網点スクリーントーンを一切貼らず、純白の原稿紙へ緻密な丸ペンの手描き斜線ハッチングと鋭い漆黒ベタだけを刻む90年代白黒活劇原稿。鋭く走る細丸ペン線の強弱と幾重にも交差する細密な平行斜線を重ね、衣服のひだや皮膚の陰影をすべてペン線だけで彫り上げる。美形テンプレにしない角張った頬骨と締まった力強い顎線、感情の高ぶりで額や眉間に深い縦皺が寄る骨太な6頭身骨格。鋭く切れ上がった上瞼と強い黒眉の下に、瞳ハイライトを入れない凝縮した黒目と広い白目の睨みを据えて迫力を出す。鼻梁は硬い短い影線と尖った鼻先で彫り、口は大きく見開く歯列や強く噛み締めた一文字線で叫びと決意を刻む。毛束を細かく分けず天使の輪を入れない荒々しく逆立つ黒ベタと細い白抜き斜線の束とし、毛先を鋭く尖らせて勢いを出す。6頭身の引き締まった肩と筋張った前腕・力強く開いた大きな指先とし、布のはためきを細かいペン斜線の流れで追う。場所を問わずエアブラシぼかしやグレーを使わず、純白紙・漆黒ベタ・手描き丸ペン斜線の疎密差だけで劇的な立体と熱量を作る。生成AI特有の均一で滑らかなデジタルベクター線・多層グラデーションの瞳・髪のエアブラシ天使の輪・3Dライティングやリムライト・柔らかい灰色ぼかし・左右対称の美形テンプレ顔を完全に排除した純粋な2D白黒漫画原稿表現。コマ枠・吹き出し・文字・数字・擬音・署名・透かしなし。"
+      },
+      "model_version": "nano-banana-3",
+      "version": 1,
+      "updated_at": "2026-12-24T12:21:32Z",
+      "references": [
+        {
+          "title": "うしおととら・正規可視範囲",
+          "url": "https://booklive.jp/product/index/title_id/183032/vol_no/001"
+        }
+      ],
+      "limitations": {
+        "ja": "脱力系のゆるい4コマや淡白な日常ログには多重ペン斜線の熱量と鋭さが過剰になりやすい。",
+        "en": "Intense multi-layer pen hatching and fierce expressions overpower understated slice-of-life beats."
+      },
+      "samples": [
+        {
+          "role": "mixed-gender",
+          "file": "6c493c114837eb01841a1293d32703ccf9460f00b922345de4f2ce0cfb864668.jpg",
+          "sha256": "6c493c114837eb01841a1293d32703ccf9460f00b922345de4f2ce0cfb864668",
+          "width": 864,
+          "height": 1152,
+          "thumb": "1dce11fd7fb926796fbfbc4cd5975b37675e4978e545cb37873703a54c6624da.jpg",
+          "thumb_sha256": "1dce11fd7fb926796fbfbc4cd5975b37675e4978e545cb37873703a54c6624da",
+          "prompt": {
+            "ja": "引き気味の俯瞰構図で、床に広げた新聞とメモを挟んで向かい合って座り、片方の男性が腕を組んで黙り込みもう片方の女性が身を乗り出して問い詰める1コマ構図。網点スクリーントーンを一切貼らず、純白の原稿紙へ緻密な丸ペンの手描き斜線ハッチングと鋭い漆黒ベタだけを刻む90年代白黒活劇原稿。鋭く走る細丸ペン線の強弱と幾重にも交差する細密な平行斜線を重ね、衣服のひだや皮膚の陰影をすべてペン線だけで彫り上げる。美形テンプレにしない角張った頬骨と締まった力強い顎線、感情の高ぶりで額や眉間に深い縦皺が寄る骨太な6頭身骨格。鋭く切れ上がった上瞼と強い黒眉の下に、瞳ハイライトを入れない凝縮した黒目と広い白目の睨みを据えて迫力を出す。鼻梁は硬い短い影線と尖った鼻先で彫り、口は大きく見開く歯列や強く噛み締めた一文字線で叫びと決意を刻む。毛束を細かく分けず天使の輪を入れない荒々しく逆立つ黒ベタと細い白抜き斜線の束とし、毛先を鋭く尖らせて勢いを出す。6頭身の引き締まった肩と筋張った前腕・力強く開いた大きな指先とし、布のはためきを細かいペン斜線の流れで追う。場所を問わずエアブラシぼかしやグレーを使わず、純白紙・漆黒ベタ・手描き丸ペン斜線の疎密差だけで劇的な立体と熱量を作る。生成AI特有の均一で滑らかなデジタルベクター線・多層グラデーションの瞳・髪のエアブラシ天使の輪・3Dライティングやリムライト・柔らかい灰色ぼかし・左右対称の美形テンプレ顔を完全に排除した純粋な2D白黒漫画原稿表現。コマ枠・吹き出し・文字・数字・擬音・署名・透かしなし。"
+          },
+          "native_job_id": "340dce9a-701e-4462-970e-d9da3f3ee233",
+          "requested_settings": {
+            "model": "nano-banana-3",
+            "aspect_ratio": "portrait",
+            "negative_prompt": null,
+            "references_used": [],
+            "source_images_used": []
+          },
+          "reported_settings": {
+            "model": "nano-banana-3",
+            "provider": "antigravity",
+            "mode": "text2img",
+            "native_job_id": "340dce9a-701e-4462-970e-d9da3f3ee233"
+          },
+          "visual_review": {
+            "status": "self-reviewed",
+            "sha256": "6c493c114837eb01841a1293d32703ccf9460f00b922345de4f2ce0cfb864668",
+            "observation": {
+              "ja": "スクリーントーンやエアブラシによるグレー、文字・吹き出し・コマ枠が一切ない純粋な白黒ペン画（床の新聞・書類も判読不能な抽象線のみ）。男女とも美形テンプレを排した角張った頬骨と深い眉間の皺、ハイライトのない凝縮した黒目と広い白目の鋭い睨み、天使の輪のない荒々しい黒ベタと細い白抜き斜線の毛束を備える。俯瞰斜めアングルの畳部屋で、腕組みし胡座で睨む男性に対し、広げた書類へ両指を大きく開いて前のめりに叫ぶ女性という緊張感ある動的構図を、強弱ある細丸ペン線と幾重もの斜線ハッチングだけで立体的に彫り上げている。",
+              "en": "Pure black-and-white pen-and-ink work with zero screentones, airbrush gray, text, speech bubbles, or panel borders (the spread papers contain only abstract unreadable mock lines). Both faces avoid generic AI anime templates, showing angular cheekbones, heavy furrowed brows, wide sclera with highlight-free condensed dark pupils, and spiky jet-black hair carved with sharp white ink strokes. The tilted high-angle tatami-room composition dynamically contrasts the stern cross-legged man with folded arms against the woman leaning forward with splayed fingers over the papers and shouting with bared teeth, sculpted entirely through varied maru-pen line weights and layered cross-hatching."
+            }
+          }
+        },
+        {
+          "role": "showcase",
+          "file": "6be4a7bf597787c442689fe78f9ced13493bbd66c68ca8b6849c468aeed7c94b.jpg",
+          "sha256": "6be4a7bf597787c442689fe78f9ced13493bbd66c68ca8b6849c468aeed7c94b",
+          "width": 864,
+          "height": 1152,
+          "thumb": "77be90d28e1c3b1a77f008622d7df400880728cff5f92379864523a1071ccf55.jpg",
+          "thumb_sha256": "77be90d28e1c3b1a77f008622d7df400880728cff5f92379864523a1071ccf55",
+          "prompt": {
+            "ja": "手前に大きく伸ばされた指差し手元と奥の緊張した横顔・首筋を対比させる、急接近の斜めクローズアップ構図。網点スクリーントーンを一切貼らず、純白の原稿紙へ緻密な丸ペンの手描き斜線ハッチングと鋭い漆黒ベタだけを刻む90年代白黒活劇原稿。鋭く走る細丸ペン線の強弱と幾重にも交差する細密な平行斜線を重ね、衣服のひだや皮膚の陰影をすべてペン線だけで彫り上げる。美形テンプレにしない角張った頬骨と締まった力強い顎線、感情の高ぶりで額や眉間に深い縦皺が寄る骨太な6頭身骨格。鋭く切れ上がった上瞼と強い黒眉の下に、瞳ハイライトを入れない凝縮した黒目と広い白目の睨みを据えて迫力を出す。鼻梁は硬い短い影線と尖った鼻先で彫り、口は大きく見開く歯列や強く噛み締めた一文字線で叫びと決意を刻む。毛束を細かく分けず天使の輪を入れない荒々しく逆立つ黒ベタと細い白抜き斜線の束とし、毛先を鋭く尖らせて勢いを出す。6頭身の引き締まった肩と筋張った前腕・力強く開いた大きな指先とし、布のはためきを細かいペン斜線の流れで追う。場所を問わずエアブラシぼかしやグレーを使わず、純白紙・漆黒ベタ・手描き丸ペン斜線の疎密差だけで劇的な立体と熱量を作る。生成AI特有の均一で滑らかなデジタルベクター線・多層グラデーションの瞳・髪のエアブラシ天使の輪・3Dライティングやリムライト・柔らかい灰色ぼかし・左右対称の美形テンプレ顔を完全に排除した純粋な2D白黒漫画原稿表現。コマ枠・吹き出し・文字・数字・擬音・署名・透かしなし。"
+          },
+          "native_job_id": "ca96d3db-5de7-4340-956f-09e95a0b9627",
+          "requested_settings": {
+            "model": "nano-banana-3",
+            "aspect_ratio": "portrait",
+            "negative_prompt": null,
+            "references_used": [],
+            "source_images_used": []
+          },
+          "reported_settings": {
+            "model": "nano-banana-3",
+            "provider": "antigravity",
+            "mode": "text2img",
+            "native_job_id": "ca96d3db-5de7-4340-956f-09e95a0b9627"
+          },
+          "visual_review": {
+            "status": "self-reviewed",
+            "sha256": "6be4a7bf597787c442689fe78f9ced13493bbd66c68ca8b6849c468aeed7c94b",
+            "observation": {
+              "ja": "純白の紙面に漆黒ベタと緻密な丸ペン斜線ハッチングだけを刻んだ完全白黒表現で、網点トーン・エアブラシぼかし・文字・吹き出し・枠線は一切なし。筋張った前腕と大きく迫り出す指先を極端なパースで手前へ突き出し、千切れた衣が翻る躍動感あふれる非立ち絵構図。角張った頬骨と硬い鼻梁の影線、眉間の深い縦皺、ハイライトなしの極小黒目と広い白目の強烈な睨み、歯を食いしばった口元、逆立つ鋭利な黒ベタ髪と細い白抜き線までレシピに忠実で、生成AI特有の滑らかなデジタル質感が完全に排されている。",
+              "en": "Pure monochrome dip-pen rendering on crisp white paper with zero screentones, gray gradients, text, bubbles, or borders. The extreme foreshortened composition thrusts a muscular, veined right arm and pointing index finger toward the lens while tattered cloth flares behind the shoulder. The face strongly matches the blueprint with sharp angular cheekbones, hard short hatching along the nose bridge, deeply furrowed black brows, a wide-sclera glare with a tiny highlight-free pupil, bared clenched teeth, and wildly swept jet-black hair with thin white-out highlights, all modeled solely via organic pen hatching and solid ink fills."
+            }
+          }
+        }
+      ],
+      "curation": {
+        "status": "active",
+        "source": "style_blueprints_v1",
+        "batch_tag": "gemini-nb3-blueprint-006",
+        "metrics": {
+          "avg_ai_painterly_score": 0.4575
+        }
+      }
+    },
+    {
+      "id": "gemini-shonen-nineties-mech-blockshadow-mono",
+      "category": "shonen",
+      "title": {
+        "ja": "90年代 幾何学三角影サイバー",
+        "en": "1990s Geometric Block-Shadow Action"
+      },
+      "summary": {
+        "ja": "硬質な太ペン輪郭と鋭角の三角黒ベタ影、鋭いブロック髪と高コントラスト白黒で切る90年代メカ・SF活劇描法。",
+        "en": "1990s sci-fi action monochrome combining sharp heavy outlines, angular triangular black shadows, and graphic block hair."
+      },
+      "features": {
+        "expression": [
+          "mono"
+        ],
+        "line": [
+          "thick"
+        ],
+        "proportion": [
+          "standard"
+        ],
+        "finish": [
+          "solid"
+        ]
+      },
+      "prompt": {
+        "ja": "中間グレーのぼかしを排し、純白紙へ硬質な太Gペン線と幾何学的な三角・台形の漆黒ベタ影をパキッと切り落とす90年代SF活劇白黒原稿。金属や布の折れを直線と鋭角で切り分ける硬質な太ペン主線とし、内部の機械継ぎ目や筋をシャープな極細線で締める。美形にしない硬く締まった角張る顎と平らな頬面、V字の甘い丸みを排した彫りの硬い6.5頭身の精悍な骨格とする。鋭い直線的な上瞼の下に瞳ハイライトを入れない小さく硬い黒目を据え、眉を低く鋭角に引いて冷徹な集中力を出す。鼻の下と唇の下へ鋭い三角形の黒ベタ影を落とし、口元は薄い硬い一文字線と引き締まった口角で無骨に決める。毛束を細かく分けず天使の輪を入れない鋭角ブロック状の漆黒ベタ塊とし、直線的に切り込んだ白いエッジ線だけで面を割る。6.5頭身の張った肩線と機能的で角張った指関節・厚手の上着シルエットとし、構造の継ぎ目を明確な黒影面で区切る。場所を問わずエアブラシぼかしを使わず、幾何学的な黒ベタ面と硬質な構造線・抜ける純白面の強い高コントラストで引き締める。生成AI特有の均一で滑らかなデジタルベクター線・多層グラデーションの瞳・髪のエアブラシ天使の輪・3Dライティングやリムライト・柔らかい灰色ぼかし・左右対称の美形テンプレ顔を完全に排除した純粋な2D白黒漫画原稿表現。コマ枠・吹き出し・文字・数字・擬音・署名・透かしなし。"
+      },
+      "model_version": "nano-banana-3",
+      "version": 1,
+      "updated_at": "2026-12-24T12:21:32Z",
+      "references": [
+        {
+          "title": "銃夢・正規可視範囲",
+          "url": "https://booklive.jp/product/index/title_id/240811/vol_no/001"
+        }
+      ],
+      "limitations": {
+        "ja": "温かな童話風やふんわりした恋愛描写には三角黒影と直線構造の硬さが冷たすぎる。",
+        "en": "Stark triangular black shadows and industrial angularity feel too severe for soft romance."
+      },
+      "samples": [
+        {
+          "role": "mixed-gender",
+          "file": "e5d9c5be5b8bb1a75c67fc04b355e3683e3ee4ee75ad3ff4e7f3649093c308ff.jpg",
+          "sha256": "e5d9c5be5b8bb1a75c67fc04b355e3683e3ee4ee75ad3ff4e7f3649093c308ff",
+          "width": 864,
+          "height": 1152,
+          "thumb": "52668af1b74bcceaf4b0a39797b9083a4e56d03c656d510334f276d72b87fc9b.jpg",
+          "thumb_sha256": "52668af1b74bcceaf4b0a39797b9083a4e56d03c656d510334f276d72b87fc9b",
+          "prompt": {
+            "ja": "引き気味の俯瞰構図で、床に広げた新聞とメモを挟んで向かい合って座り、片方の男性が腕を組んで黙り込みもう片方の女性が身を乗り出して問い詰める1コマ構図。中間グレーのぼかしを排し、純白紙へ硬質な太Gペン線と幾何学的な三角・台形の漆黒ベタ影をパキッと切り落とす90年代SF活劇白黒原稿。金属や布の折れを直線と鋭角で切り分ける硬質な太ペン主線とし、内部の機械継ぎ目や筋をシャープな極細線で締める。美形にしない硬く締まった角張る顎と平らな頬面、V字の甘い丸みを排した彫りの硬い6.5頭身の精悍な骨格とする。鋭い直線的な上瞼の下に瞳ハイライトを入れない小さく硬い黒目を据え、眉を低く鋭角に引いて冷徹な集中力を出す。鼻の下と唇の下へ鋭い三角形の黒ベタ影を落とし、口元は薄い硬い一文字線と引き締まった口角で無骨に決める。毛束を細かく分けず天使の輪を入れない鋭角ブロック状の漆黒ベタ塊とし、直線的に切り込んだ白いエッジ線だけで面を割る。6.5頭身の張った肩線と機能的で角張った指関節・厚手の上着シルエットとし、構造の継ぎ目を明確な黒影面で区切る。場所を問わずエアブラシぼかしを使わず、幾何学的な黒ベタ面と硬質な構造線・抜ける純白面の強い高コントラストで引き締める。生成AI特有の均一で滑らかなデジタルベクター線・多層グラデーションの瞳・髪のエアブラシ天使の輪・3Dライティングやリムライト・柔らかい灰色ぼかし・左右対称の美形テンプレ顔を完全に排除した純粋な2D白黒漫画原稿表現。コマ枠・吹き出し・文字・数字・擬音・署名・透かしなし。"
+          },
+          "native_job_id": "0e0ab213-f8f9-43d5-981d-1320e37d84b1",
+          "requested_settings": {
+            "model": "nano-banana-3",
+            "aspect_ratio": "portrait",
+            "negative_prompt": null,
+            "references_used": [],
+            "source_images_used": []
+          },
+          "reported_settings": {
+            "model": "nano-banana-3",
+            "provider": "antigravity",
+            "mode": "text2img",
+            "native_job_id": "0e0ab213-f8f9-43d5-981d-1320e37d84b1"
+          },
+          "visual_review": {
+            "status": "self-reviewed",
+            "sha256": "e5d9c5be5b8bb1a75c67fc04b355e3683e3ee4ee75ad3ff4e7f3649093c308ff",
+            "observation": {
+              "ja": "純白紙上に中間グレーのぼかしを一切使わず、硬質な太Gペン主線と極細の構造線、隔壁や床に落ちる幾何学的な漆黒ベタ影の高コントラストで構成された純粋な白黒原稿。床の開かれた資料は判読不能な模式線のみで、文字・吹き出し・コマ枠は一切ない。腕組みして座る男性と資料へ身を乗り出す女性はいずれも角張った顎と平らな頬面、低く鋭角な眉、ハイライトのない小さく硬い黒目、引き締まった一文字の口元、直線的な白エッジで割った漆黒ブロック髪を備え、俯瞰の緊迫した対話構図として成立している。",
+              "en": "Pure black-and-white monochrome on crisp white paper with zero gray airbrush shading, text, speech bubbles, or panel borders (open books show only unreadable schematic lines). Bold angular G-pen outlines and sharp fine structural lines define the bolted industrial walls, metal floor plates, and thick utility jackets, anchored by stark geometric solid-black shadow blocks on the upper bulkhead and beneath both figures. Both the cross-legged man and kneeling woman feature hard angular jawlines, flat cheek planes, low sharp brows, small unhighlighted dark eyes under straight upper lids, firm unsmiling mouths, and solid jet-black chunky hair blocks cut with crisp white edges in a dynamic high-angle confrontation composition."
+            }
+          }
+        },
+        {
+          "role": "showcase",
+          "file": "8f50c189bffa89c3ccf0723fb30ef58e90ef55cc388e77c3d8c1159adfc077c4.jpg",
+          "sha256": "8f50c189bffa89c3ccf0723fb30ef58e90ef55cc388e77c3d8c1159adfc077c4",
+          "width": 864,
+          "height": 1152,
+          "thumb": "6cd4aa6278b6094b0b691fae89227e3a678832060957aea3d6262f35e1039513.jpg",
+          "thumb_sha256": "6cd4aa6278b6094b0b691fae89227e3a678832060957aea3d6262f35e1039513",
+          "prompt": {
+            "ja": "手前に大きく伸ばされた指差し手元と奥の緊張した横顔・首筋を対比させる、急接近の斜めクローズアップ構図。中間グレーのぼかしを排し、純白紙へ硬質な太Gペン線と幾何学的な三角・台形の漆黒ベタ影をパキッと切り落とす90年代SF活劇白黒原稿。金属や布の折れを直線と鋭角で切り分ける硬質な太ペン主線とし、内部の機械継ぎ目や筋をシャープな極細線で締める。美形にしない硬く締まった角張る顎と平らな頬面、V字の甘い丸みを排した彫りの硬い6.5頭身の精悍な骨格とする。鋭い直線的な上瞼の下に瞳ハイライトを入れない小さく硬い黒目を据え、眉を低く鋭角に引いて冷徹な集中力を出す。鼻の下と唇の下へ鋭い三角形の黒ベタ影を落とし、口元は薄い硬い一文字線と引き締まった口角で無骨に決める。毛束を細かく分けず天使の輪を入れない鋭角ブロック状の漆黒ベタ塊とし、直線的に切り込んだ白いエッジ線だけで面を割る。6.5頭身の張った肩線と機能的で角張った指関節・厚手の上着シルエットとし、構造の継ぎ目を明確な黒影面で区切る。場所を問わずエアブラシぼかしを使わず、幾何学的な黒ベタ面と硬質な構造線・抜ける純白面の強い高コントラストで引き締める。生成AI特有の均一で滑らかなデジタルベクター線・多層グラデーションの瞳・髪のエアブラシ天使の輪・3Dライティングやリムライト・柔らかい灰色ぼかし・左右対称の美形テンプレ顔を完全に排除した純粋な2D白黒漫画原稿表現。コマ枠・吹き出し・文字・数字・擬音・署名・透かしなし。"
+          },
+          "native_job_id": "fff332cc-d0e6-4c52-a982-b1c23c371e46",
+          "requested_settings": {
+            "model": "nano-banana-3",
+            "aspect_ratio": "portrait",
+            "negative_prompt": null,
+            "references_used": [],
+            "source_images_used": []
+          },
+          "reported_settings": {
+            "model": "nano-banana-3",
+            "provider": "antigravity",
+            "mode": "text2img",
+            "native_job_id": "fff332cc-d0e6-4c52-a982-b1c23c371e46"
+          },
+          "visual_review": {
+            "status": "self-reviewed",
+            "sha256": "8f50c189bffa89c3ccf0723fb30ef58e90ef55cc388e77c3d8c1159adfc077c4",
+            "observation": {
+              "ja": "純白背景に文字・吹き出し・コマ枠・透かしや中間グレーぼかしを一切含まない、漆黒ベタと硬質なペン線のみの白黒原稿。画面手前へ大きく突き出した指差しの強いパース構図で、角張った指関節や厚手のSFジャケットの折れを太く硬いGペン主線とシャープな細線ハッチング、襟・脇の幾何学的な黒ベタ面で力強く切り分けている。男性の顔は角張る硬い顎と平らな頬面、低く鋭い眉、直線的な上瞼の下にハイライトなしの小さな黒目、鼻下・唇下の鋭い影と硬い一文字口、直線的な白エッジだけで面を割った漆黒ブロック髪で、AI美形テンプレを完全に排している。",
+              "en": "Pure high-contrast monochrome ink on stark white paper with no text, bubbles, watermarks, or borders, and zero soft gray airbrushing. Heavy angular G-pen contours and crisp tight hatching carve out the thick collared sci-fi jacket, deep solid-black lapel shadows, and dramatically foreshortened pointing hand with blocky articulated knuckles. The man's three-quarter face avoids generic AI smoothness via a hard squared jaw, chiseled flat cheek planes, low sharp brows, small unhighlighted dark eyes beneath straight upper lids, crisp nose/lip under-shadows, tight straight mouth, and a jagged jet-black hair block divided solely by sharp linear white edge cuts."
+            }
+          }
+        }
+      ],
+      "curation": {
+        "status": "active",
+        "source": "style_blueprints_v1",
+        "batch_tag": "gemini-nb3-blueprint-006",
+        "metrics": {
+          "avg_ai_painterly_score": 0.2384
+        }
+      }
+    },
+    {
+      "id": "gemini-shojo-nineties-punk-angular-lanky-mono",
+      "category": "shojo",
+      "title": {
+        "ja": "90年代 パンク細長厚唇ペン",
+        "en": "1990s Punk Lanky & Heavy-Eyeliner Shojo"
+      },
+      "summary": {
+        "ja": "7.5頭身の細長い手足と太い漆黒アイライン、ふっくら厚めの唇と荒々しい黒髪塊で尖った存在感を放つ90年代ロック少女描法。",
+        "en": "1990s punk shojo monochrome with 7.5-head lanky limbs, heavy black eyeliner, full expressive lips, and jagged ink-black hair."
+      },
+      "features": {
+        "expression": [
+          "mono"
+        ],
+        "line": [
+          "thick"
+        ],
+        "proportion": [
+          "realistic"
+        ],
+        "finish": [
+          "solid"
+        ]
+      },
+      "prompt": {
+        "ja": "純白の紙面へシャープな太黒ペン線と荒々しい漆黒ベタ塊・乾いた短い斜線だけで尖った気配を刻む90年代ロック白黒原稿。強弱の激しい鋭いGペン主線と荒いカケアミを軸とし、鎖骨や指の節・服の尖った皺を思い切りの良い黒線で引き切る。美形テンプレにしない細長く尖った輪郭とやや高い頬骨・骨張った首筋、V字の甘い丸顔を排した鋭くアンニュイな7.5頭身骨格。極太の漆黒アイラインで上下の瞼を重く縁取り、瞳ハイライトを入れない冷めた小さな黒目と細く鋭い眉でアンニュイな視線を作る。鼻梁は細い直線と小さな鼻孔記号で鋭く捉え、口元は輪郭をはっきり描いたふっくら厚めの唇と下唇の黒影で色気と反骨を出す。毛束を綺麗に整えず天使の輪を入れないギザギザに切り立った漆黒ベタ塊とし、鋭く散る無造作な毛先を太ペンで跳ねさせる。7.5頭身の極端に細長い手足と華奢で骨張った肩・長く細い指先とし、細身の衣服の尖った折り目を太黒線と黒ベタで締める。場所を問わずエアブラシぼかしや淡いグレーを使わず、漆黒のベタ面と乾いた粗斜線・広い純白余白の対比でエッジを立たせる。生成AI特有の均一で滑らかなデジタルベクター線・多層グラデーションの瞳・髪のエアブラシ天使の輪・3Dライティングやリムライト・柔らかい灰色ぼかし・左右対称の美形テンプレ顔を完全に排除した純粋な2D白黒漫画原稿表現。コマ枠・吹き出し・文字・数字・擬音・署名・透かしなし。"
+      },
+      "model_version": "nano-banana-3",
+      "version": 1,
+      "updated_at": "2026-12-24T12:21:32Z",
+      "references": [
+        {
+          "title": "NANA―ナナ―・正規可視範囲",
+          "url": "https://booklive.jp/product/index/title_id/150195/vol_no/001"
+        }
+      ],
+      "limitations": {
+        "ja": "素朴な児童物語やほのぼの日常エッセイには太アイラインと細長パンク頭身が尖りすぎる。",
+        "en": "Heavy black eyeliner, full lips, and ultra-lanky proportions feel too edgy for cozy tales."
+      },
+      "samples": [
+        {
+          "role": "mixed-gender",
+          "file": "21bf205d003a24ffe21e41f5c44beb21ea0e5cdc229ad793fb633177fd28edc5.jpg",
+          "sha256": "21bf205d003a24ffe21e41f5c44beb21ea0e5cdc229ad793fb633177fd28edc5",
+          "width": 864,
+          "height": 1152,
+          "thumb": "8a267e0cb2601ba911da180d3c75a743d92e22c5c1e95c44ba5c87e2f70df5fb.jpg",
+          "thumb_sha256": "8a267e0cb2601ba911da180d3c75a743d92e22c5c1e95c44ba5c87e2f70df5fb",
+          "prompt": {
+            "ja": "引き気味の俯瞰構図で、床に広げた新聞とメモを挟んで向かい合って座り、片方の男性が腕を組んで黙り込みもう片方の女性が身を乗り出して問い詰める1コマ構図。純白の紙面へシャープな太黒ペン線と荒々しい漆黒ベタ塊・乾いた短い斜線だけで尖った気配を刻む90年代ロック白黒原稿。強弱の激しい鋭いGペン主線と荒いカケアミを軸とし、鎖骨や指の節・服の尖った皺を思い切りの良い黒線で引き切る。美形テンプレにしない細長く尖った輪郭とやや高い頬骨・骨張った首筋、V字の甘い丸顔を排した鋭くアンニュイな7.5頭身骨格。極太の漆黒アイラインで上下の瞼を重く縁取り、瞳ハイライトを入れない冷めた小さな黒目と細く鋭い眉でアンニュイな視線を作る。鼻梁は細い直線と小さな鼻孔記号で鋭く捉え、口元は輪郭をはっきり描いたふっくら厚めの唇と下唇の黒影で色気と反骨を出す。毛束を綺麗に整えず天使の輪を入れないギザギザに切り立った漆黒ベタ塊とし、鋭く散る無造作な毛先を太ペンで跳ねさせる。7.5頭身の極端に細長い手足と華奢で骨張った肩・長く細い指先とし、細身の衣服の尖った折り目を太黒線と黒ベタで締める。場所を問わずエアブラシぼかしや淡いグレーを使わず、漆黒のベタ面と乾いた粗斜線・広い純白余白の対比でエッジを立たせる。生成AI特有の均一で滑らかなデジタルベクター線・多層グラデーションの瞳・髪のエアブラシ天使の輪・3Dライティングやリムライト・柔らかい灰色ぼかし・左右対称の美形テンプレ顔を完全に排除した純粋な2D白黒漫画原稿表現。コマ枠・吹き出し・文字・数字・擬音・署名・透かしなし。"
+          },
+          "native_job_id": "3b94a387-9da7-4a9a-898f-58ac5bcac31f",
+          "requested_settings": {
+            "model": "nano-banana-3",
+            "aspect_ratio": "portrait",
+            "negative_prompt": null,
+            "references_used": [],
+            "source_images_used": []
+          },
+          "reported_settings": {
+            "model": "nano-banana-3",
+            "provider": "antigravity",
+            "mode": "text2img",
+            "native_job_id": "3b94a387-9da7-4a9a-898f-58ac5bcac31f"
+          },
+          "visual_review": {
+            "status": "self-reviewed",
+            "sha256": "21bf205d003a24ffe21e41f5c44beb21ea0e5cdc229ad793fb633177fd28edc5",
+            "observation": {
+              "ja": "純白の広い余白に対し、強弱のある鋭い黒Gペン主線と漆黒ベタ塊・乾いた短い斜線のみで構成された純粋な2D白黒原稿。男女ともに細長く尖った輪郭、骨張った首筋と鎖骨、極太の黒アイラインで囲んだハイライトのない冷めた小さな黒目を備え、ギザギザに切り立ったベタ黒の無造作な髪や極端に細長い四肢・長く細い指先がレシピ通りに再現されている。床に散らばった新聞類（判読可能な文字なし）を挟み、腕を組んで俯く男と身を乗り出して手を伸ばす女の緊張感ある対峙構図で、コマ枠・吹き出し・文字・エアブラシぼかしはいずれも皆無。",
+              "en": "Pure 2D black-and-white ink work on wide crisp white negative space, built strictly from sharp variable-weight black G-pen lines, jagged solid jet-black fills, and dry short hatching with zero airbrush blur or gray gradients. Both figures feature gaunt angular jawlines, bony necks and collarbones, heavy black eyeliner framing small cold highlight-free pupils, spiky matte jet-black hair without glossy rings, and extremely lanky limbs with long slender fingers. The dynamic floor-level confrontation—he slouching cross-legged with folded arms, she lunging forward with an outstretched splayed hand over abstractly lined papers (no readable text)—contains no speech bubbles, panel borders, SFX, or watermarks."
+            }
+          }
+        },
+        {
+          "role": "showcase",
+          "file": "4340e5d3de4659593fd864311e798244723d31ac084df72ce6fd14c24a9d328b.jpg",
+          "sha256": "4340e5d3de4659593fd864311e798244723d31ac084df72ce6fd14c24a9d328b",
+          "width": 864,
+          "height": 1152,
+          "thumb": "5fd61ea7b5452a8beb5077f1ee48b5630a0db1467b65eea876ee79aaf05872ee.jpg",
+          "thumb_sha256": "5fd61ea7b5452a8beb5077f1ee48b5630a0db1467b65eea876ee79aaf05872ee",
+          "prompt": {
+            "ja": "手前に大きく伸ばされた指差し手元と奥の緊張した横顔・首筋を対比させる、急接近の斜めクローズアップ構図。純白の紙面へシャープな太黒ペン線と荒々しい漆黒ベタ塊・乾いた短い斜線だけで尖った気配を刻む90年代ロック白黒原稿。強弱の激しい鋭いGペン主線と荒いカケアミを軸とし、鎖骨や指の節・服の尖った皺を思い切りの良い黒線で引き切る。美形テンプレにしない細長く尖った輪郭とやや高い頬骨・骨張った首筋、V字の甘い丸顔を排した鋭くアンニュイな7.5頭身骨格。極太の漆黒アイラインで上下の瞼を重く縁取り、瞳ハイライトを入れない冷めた小さな黒目と細く鋭い眉でアンニュイな視線を作る。鼻梁は細い直線と小さな鼻孔記号で鋭く捉え、口元は輪郭をはっきり描いたふっくら厚めの唇と下唇の黒影で色気と反骨を出す。毛束を綺麗に整えず天使の輪を入れないギザギザに切り立った漆黒ベタ塊とし、鋭く散る無造作な毛先を太ペンで跳ねさせる。7.5頭身の極端に細長い手足と華奢で骨張った肩・長く細い指先とし、細身の衣服の尖った折り目を太黒線と黒ベタで締める。場所を問わずエアブラシぼかしや淡いグレーを使わず、漆黒のベタ面と乾いた粗斜線・広い純白余白の対比でエッジを立たせる。生成AI特有の均一で滑らかなデジタルベクター線・多層グラデーションの瞳・髪のエアブラシ天使の輪・3Dライティングやリムライト・柔らかい灰色ぼかし・左右対称の美形テンプレ顔を完全に排除した純粋な2D白黒漫画原稿表現。コマ枠・吹き出し・文字・数字・擬音・署名・透かしなし。"
+          },
+          "native_job_id": "b644e2d1-bce8-48f2-9314-806f84e18bcb",
+          "requested_settings": {
+            "model": "nano-banana-3",
+            "aspect_ratio": "portrait",
+            "negative_prompt": null,
+            "references_used": [],
+            "source_images_used": []
+          },
+          "reported_settings": {
+            "model": "nano-banana-3",
+            "provider": "antigravity",
+            "mode": "text2img",
+            "native_job_id": "b644e2d1-bce8-48f2-9314-806f84e18bcb"
+          },
+          "visual_review": {
+            "status": "self-reviewed",
+            "sha256": "4340e5d3de4659593fd864311e798244723d31ac084df72ce6fd14c24a9d328b",
+            "observation": {
+              "ja": "強弱の激しい鋭利なGペン主線と荒いカケアミ、漆黒ベタ塊のコントラストが際立つ純粋な2D白黒表現。細長く尖った輪郭と高い頬骨、骨張った首筋・鎖骨、上下を重く縁取った極太黒アイラインとハイライトのない冷めた小黒目、細い直線的な鼻筋と下唇に黒影を落とした厚めの輪郭明瞭な唇が極めて忠実に表現されている。天使の輪のないギザギザな漆黒の乱れ髪と鋭く折り重なる黒シャツの皺が乾いた斜線で締められ、手前へ大きく突き出した指差しポーズの強烈な遠近構図も立ち絵を排した動的表現として非常に優秀。文字・吹き出し・コマ枠・エアブラシ質感なし。",
+              "en": "Crisp 2D black-and-white ink manuscript combining expressive variable-weight G-pen linework, coarse dry crosshatching, and stark solid jet-black fills on pure white paper with no airbrush blur or digital gradients. The face faithfully captures an angular elongated jaw, high cheekbone, bony neck and collarbone, heavy black eyeliner around cold highlight-free small pupils, a sharp linear nose bridge, and clearly outlined full lips with a dark shadow beneath the lower lip. Spiky highlight-free solid black hair and sharp creased black shirt folds complement the highly dynamic foreshortened pointing composition thrust toward the viewer, with zero text, speech bubbles, borders, or watermarks."
+            }
+          }
+        }
+      ],
+      "curation": {
+        "status": "active",
+        "source": "style_blueprints_v1",
+        "batch_tag": "gemini-nb3-blueprint-006",
+        "metrics": {
+          "avg_ai_painterly_score": 0.2102
+        }
+      }
+    },
+    {
+      "id": "gemini-shojo-nineties-storybook-stipple-mono",
+      "category": "shojo",
+      "title": {
+        "ja": "90年代 童話細密点描ペン",
+        "en": "1990s Storybook Fine-Stipple Shojo"
+      },
+      "summary": {
+        "ja": "スクリーントーンを使わず、極細ペンの緻密な点描影と素朴な丸鼻・手織りのような線の温もりで紡ぐ90年代幻想少女描法。",
+        "en": "1990s storybook fantasy shojo monochrome rendered purely in fine-nib stippling, subtle hatching, and warm unglossy faces."
+      },
+      "features": {
+        "expression": [
+          "mono"
+        ],
+        "line": [
+          "thin"
+        ],
+        "proportion": [
+          "standard"
+        ],
+        "finish": [
+          "lineonly"
+        ]
+      },
+      "prompt": {
+        "ja": "スクリーントーンを一切使わず、純白の原稿紙へ極細つけペン主線と緻密な手描き点描スティップル影だけで挿絵調に紡ぐ90年代幻想白黒原稿。繊細に揺らぐ極細丸ペン主線と細やかな点描・短い平行ペン線を丁寧に織り込み、デジタルの機械的な均一さを避ける。美形テンプレにしない丸みのある素朴な頬と柔らかな丸顎、V字顎にしない5.5頭身前後の童話的な親しみやすい輪郭とする。穏やかな丸みのある目枠に瞳ハイライトを入れない深く澄んだ黒目を置き、控えめな短いまつ毛と細い柔らかな眉で静かな表情を作る。鼻は小さな丸みのある点記号または短い柔らかな線とし、口は小さく素直な曲線で落ち着いた会話や驚きの表情を描く。毛束を細かく分けず天使の輪を入れない細ペン流線の集合としてふんわりまとめ、内側を点描と極細の影線で優しく締める。5.5頭身の柔らかな肩と丁寧な丸みのある手元とし、布の豊かなドレープや襟・袖口の縫い目を極細ペン線で丹念に描く。場所を問わずエアブラシぼかしやグレーを使わず、手描き点描の密度差と細い装飾線・広い純白余白で絵本原画のような静謐さを保つ。生成AI特有の均一で滑らかなデジタルベクター線・多層グラデーションの瞳・髪のエアブラシ天使の輪・3Dライティングやリムライト・柔らかい灰色ぼかし・左右対称の美形テンプレ顔を完全に排除した純粋な2D白黒漫画原稿表現。コマ枠・吹き出し・文字・数字・擬音・署名・透かしなし。"
+      },
+      "model_version": "nano-banana-3",
+      "version": 1,
+      "updated_at": "2026-12-24T12:21:32Z",
+      "references": [
+        {
+          "title": "とんがり帽子のアトリエ・正規可視範囲",
+          "url": "https://booklive.jp/product/index/title_id/2555885/vol_no/001"
+        }
+      ],
+      "limitations": {
+        "ja": "荒々しい格闘アクションやパンク劇画には細密点描と丸い素朴骨格が穏やかすぎる。",
+        "en": "Delicate hand-stippled shading and soft storybook proportions lack punch for gritty action."
+      },
+      "samples": [
+        {
+          "role": "mixed-gender",
+          "file": "0df4789705fb1e07595d2038768a9219aa65af12acec2aac16550a09e34e0705.jpg",
+          "sha256": "0df4789705fb1e07595d2038768a9219aa65af12acec2aac16550a09e34e0705",
+          "width": 864,
+          "height": 1152,
+          "thumb": "4c08853c12684cb351c8cba123dcb9bfcd7496b75c27a2f3f5ad46dbf5a44e83.jpg",
+          "thumb_sha256": "4c08853c12684cb351c8cba123dcb9bfcd7496b75c27a2f3f5ad46dbf5a44e83",
+          "prompt": {
+            "ja": "引き気味の俯瞰構図で、床に広げた新聞とメモを挟んで向かい合って座り、片方の男性が腕を組んで黙り込みもう片方の女性が身を乗り出して問い詰める1コマ構図。スクリーントーンを一切使わず、純白の原稿紙へ極細つけペン主線と緻密な手描き点描スティップル影だけで挿絵調に紡ぐ90年代幻想白黒原稿。繊細に揺らぐ極細丸ペン主線と細やかな点描・短い平行ペン線を丁寧に織り込み、デジタルの機械的な均一さを避ける。美形テンプレにしない丸みのある素朴な頬と柔らかな丸顎、V字顎にしない5.5頭身前後の童話的な親しみやすい輪郭とする。穏やかな丸みのある目枠に瞳ハイライトを入れない深く澄んだ黒目を置き、控えめな短いまつ毛と細い柔らかな眉で静かな表情を作る。鼻は小さな丸みのある点記号または短い柔らかな線とし、口は小さく素直な曲線で落ち着いた会話や驚きの表情を描く。毛束を細かく分けず天使の輪を入れない細ペン流線の集合としてふんわりまとめ、内側を点描と極細の影線で優しく締める。5.5頭身の柔らかな肩と丁寧な丸みのある手元とし、布の豊かなドレープや襟・袖口の縫い目を極細ペン線で丹念に描く。場所を問わずエアブラシぼかしやグレーを使わず、手描き点描の密度差と細い装飾線・広い純白余白で絵本原画のような静謐さを保つ。生成AI特有の均一で滑らかなデジタルベクター線・多層グラデーションの瞳・髪のエアブラシ天使の輪・3Dライティングやリムライト・柔らかい灰色ぼかし・左右対称の美形テンプレ顔を完全に排除した純粋な2D白黒漫画原稿表現。コマ枠・吹き出し・文字・数字・擬音・署名・透かしなし。"
+          },
+          "native_job_id": "5e4a5039-e8f0-4b9d-8799-d8fb323ea13f",
+          "requested_settings": {
+            "model": "nano-banana-3",
+            "aspect_ratio": "portrait",
+            "negative_prompt": null,
+            "references_used": [],
+            "source_images_used": []
+          },
+          "reported_settings": {
+            "model": "nano-banana-3",
+            "provider": "antigravity",
+            "mode": "text2img",
+            "native_job_id": "5e4a5039-e8f0-4b9d-8799-d8fb323ea13f"
+          },
+          "visual_review": {
+            "status": "self-reviewed",
+            "sha256": "0df4789705fb1e07595d2038768a9219aa65af12acec2aac16550a09e34e0705",
+            "observation": {
+              "ja": "スクリーントーンやグレーのエアブラシぼかし、コマ枠・吹き出し・判読可能な文字を一切含まない純粋な白黒ペン画原稿（床の紙面も判読不能な短い線記号と細かな斜線ブロックのみ）。繊細に揺らぐ極細つけペン主線と短い平行線、髪・ベスト・エプロンのドレープや板張り床に施された緻密な手描き点描スティップルが調和している。男女とも美形テンプレを避けた丸みのある素朴な頬と柔らかな丸顎、5.5頭身前後の童話的プロポーションで、瞳ハイライトのない深い黒目、控えめなまつ毛と点記号の鼻、天使の輪のないふんわりと点描で締めた髪型が仕様通り。腕組みしてあぐらをかく少年と、床の紙に両手をついて身を乗り出し向き合う少女を俯瞰気味に捉えた物語性ある構図で、広い純白余白も静謐に活きている。",
+              "en": "Pure monochrome black ink on white paper with zero screentone, airbrush gray, borders, speech bubbles, or readable text (the papers on the floor contain only unreadable dash marks and tiny hatched blocks). Drawn with delicately wavering fine dip-pen outlines, short parallel strokes, and careful hand-drawn stipple shading across the hair, vest, apron drapery, and floorboards. Both characters feature soft rounded cheeks and chins at storybook-like ~5.5-head proportions, solid deep-black highlight-free pupils with modest lashes, dot/short-line noses, and softly grouped stippled hair without angel-ring highlights. The high-angle three-quarter vignette—boy seated cross-legged with folded arms facing the girl leaning forward on both hands over spread papers—forms a natural narrative composition with serene white negative space."
+            }
+          }
+        },
+        {
+          "role": "showcase",
+          "file": "68084454e9dc794fc65635ad2b7a3405991e6b7a1e46e112d5352659a4d71abd.jpg",
+          "sha256": "68084454e9dc794fc65635ad2b7a3405991e6b7a1e46e112d5352659a4d71abd",
+          "width": 864,
+          "height": 1152,
+          "thumb": "5b790ab0510976760eddee59b4d1b3712e786202ed2763f253ced78760524b32.jpg",
+          "thumb_sha256": "5b790ab0510976760eddee59b4d1b3712e786202ed2763f253ced78760524b32",
+          "prompt": {
+            "ja": "手前に大きく伸ばされた指差し手元と奥の緊張した横顔・首筋を対比させる、急接近の斜めクローズアップ構図。スクリーントーンを一切使わず、純白の原稿紙へ極細つけペン主線と緻密な手描き点描スティップル影だけで挿絵調に紡ぐ90年代幻想白黒原稿。繊細に揺らぐ極細丸ペン主線と細やかな点描・短い平行ペン線を丁寧に織り込み、デジタルの機械的な均一さを避ける。美形テンプレにしない丸みのある素朴な頬と柔らかな丸顎、V字顎にしない5.5頭身前後の童話的な親しみやすい輪郭とする。穏やかな丸みのある目枠に瞳ハイライトを入れない深く澄んだ黒目を置き、控えめな短いまつ毛と細い柔らかな眉で静かな表情を作る。鼻は小さな丸みのある点記号または短い柔らかな線とし、口は小さく素直な曲線で落ち着いた会話や驚きの表情を描く。毛束を細かく分けず天使の輪を入れない細ペン流線の集合としてふんわりまとめ、内側を点描と極細の影線で優しく締める。5.5頭身の柔らかな肩と丁寧な丸みのある手元とし、布の豊かなドレープや襟・袖口の縫い目を極細ペン線で丹念に描く。場所を問わずエアブラシぼかしやグレーを使わず、手描き点描の密度差と細い装飾線・広い純白余白で絵本原画のような静謐さを保つ。生成AI特有の均一で滑らかなデジタルベクター線・多層グラデーションの瞳・髪のエアブラシ天使の輪・3Dライティングやリムライト・柔らかい灰色ぼかし・左右対称の美形テンプレ顔を完全に排除した純粋な2D白黒漫画原稿表現。コマ枠・吹き出し・文字・数字・擬音・署名・透かしなし。"
+          },
+          "native_job_id": "edcaa0ac-876c-4696-8e8f-a9aa87225341",
+          "requested_settings": {
+            "model": "nano-banana-3",
+            "aspect_ratio": "portrait",
+            "negative_prompt": null,
+            "references_used": [],
+            "source_images_used": []
+          },
+          "reported_settings": {
+            "model": "nano-banana-3",
+            "provider": "antigravity",
+            "mode": "text2img",
+            "native_job_id": "edcaa0ac-876c-4696-8e8f-a9aa87225341"
+          },
+          "visual_review": {
+            "status": "self-reviewed",
+            "sha256": "68084454e9dc794fc65635ad2b7a3405991e6b7a1e46e112d5352659a4d71abd",
+            "observation": {
+              "ja": "コマ枠・文字・吹き出し・擬音・透かしやスクリーントーン、エアブラシぼかしを一切排した純白紙上の白黒ペン画表現。極細の有機的なつけペン主線で髪の柔らかな流線や襟・袖口の細やかな縫い目ステッチ、布の豊かなドレープを丁寧に描き、顎下や指の関節・袖口の影もすべて手描き点描と極細の掛け線のみで構築している。横顔の輪郭は尖らせない柔らかな丸顎と小さな鼻・素直に開いた口元を備え、瞳はハイライトのない深く澄んだ黒目でAI的なツヤやグラデーションを回避。左を見据える横顔と画面手前へ大胆な遠近感で突き出された指差しの手が、広い白余白の中で立ち絵ではない躍動的なクローズアップ構図を成立させている。",
+              "en": "Pure monochrome black ink on crisp white paper with no panel borders, text, bubbles, SFX, watermarks, screentone, or digital airbrush shading. Ultra-fine organic pen lines capture the loose hair flow, soft collar and cuff seam stitches, and rich sleeve folds, while all shadows under the jaw, along the finger creases, and inside the cuff are built purely from hand-drawn stipple dots and fine crosshatching. The side-profile face shows a gentle rounded chin, delicate small nose, quietly parted lips, thin soft brow, and a deep solid-black eye without specular highlights or glossy AI rendering. The dramatic foreshortened pointing hand thrust toward the viewer paired with the leftward gaze creates a dynamic non-tachie close-up framed cleanly in generous white space."
+            }
+          }
+        }
+      ],
+      "curation": {
+        "status": "active",
+        "source": "style_blueprints_v1",
+        "batch_tag": "gemini-nb3-blueprint-006",
+        "metrics": {
+          "avg_ai_painterly_score": 0.2457
+        }
+      }
+    },
+    {
+      "id": "gemini-seinen-twok-clinical-minimal-psych-mono",
+      "category": "seinen",
+      "title": {
+        "ja": "2000年代 無機質細線心理劇",
+        "en": "2000s Clinical Minimal Psychological Seinen"
+      },
+      "summary": {
+        "ja": "感情を排した極細均質線と無影の白い顔、虚ろに開いた広い白目と粗い1段網点で不気味な静けさを描く2000年代心理劇描法。",
+        "en": "2000s clinical psychological seinen monochrome combining detached hair-thin ink, shadowless pale faces, wide vacant eyes, and coarse single-step tone."
+      },
+      "features": {
+        "expression": [
+          "mono"
+        ],
+        "line": [
+          "thin"
+        ],
+        "proportion": [
+          "realistic"
+        ],
+        "finish": [
+          "tone"
+        ]
+      },
+      "prompt": {
+        "ja": "純白の紙面へ冷たく均質な極細ペン主線と平らな1種類の粗め網点スクリーントーンだけで無機質な緊張を張る2000年代心理サスペンス白黒原稿。感情の抑揚を極力排した冷たくシャープな極細つけペン線とし、定規に近い端正な構造線と硬直した輪郭で画面を統制する。美形にしない実在比率の面長・やや平たい頬・V字顎にしない硬く締まった下顎とし、顔面へ不要な影を落とさない真っ白な写実面とする。広く開いた冷たい白目の中央へハイライトなしの小さな黒点瞳をぽつんと浮かべ、動かぬ細眉と薄い下瞼線で空虚な凝視を作る。高い鼻筋を最小限の細い線と鼻孔の2点だけで無機質に示し、口元は薄く平らな一文字線で感情の読めない静けさを保つ。毛束を細かく分けず天使の輪を入れない乾いた黒ベタまたは規則的な極細平行線の塊とし、額の生え際を端正かつ冷たく締める。7.5頭身の端正で硬直した姿勢と長い指先とし、衣服の折り目も最小限の硬い直線で整えて生活の温もりを削ぎ落とす。場所を問わずエアブラシぼかしや多段グラデを使わず、平らな1段粗網点・小さな黒ベタ・冷たい細線建築背景と白い無影空間で緊張を凍らせる。生成AI特有の均一で滑らかなデジタルベクター線・多層グラデーションの瞳・髪のエアブラシ天使の輪・3Dライティングやリムライト・柔らかい灰色ぼかし・左右対称の美形テンプレ顔を完全に排除した純粋な2D白黒漫画原稿表現。コマ枠・吹き出し・文字・数字・擬音・署名・透かしなし。"
+      },
+      "model_version": "nano-banana-3",
+      "version": 1,
+      "updated_at": "2026-12-24T12:21:32Z",
+      "references": [
+        {
+          "title": "MONSTER 完全版・正規可視範囲",
+          "url": "https://booklive.jp/product/index/title_id/20042361/vol_no/001"
+        }
+      ],
+      "limitations": {
+        "ja": "熱血活劇や人情コメディには無影の白い顔と無機質な細線が冷徹すぎることがある。",
+        "en": "Shadowless clinical faces and cold uniform ink suppress warmth and slapstick energy."
+      },
+      "samples": [
+        {
+          "role": "mixed-gender",
+          "file": "6749646e84ba9faf9304c08b7124f74d26076a9b5dcf1e5b07c26c2fca0ad263.jpg",
+          "sha256": "6749646e84ba9faf9304c08b7124f74d26076a9b5dcf1e5b07c26c2fca0ad263",
+          "width": 864,
+          "height": 1152,
+          "thumb": "a7663958b97a3b34f342c08aa16080c49f02fb6586789a4111874ea7246fe618.jpg",
+          "thumb_sha256": "a7663958b97a3b34f342c08aa16080c49f02fb6586789a4111874ea7246fe618",
+          "prompt": {
+            "ja": "引き気味の俯瞰構図で、床に広げた新聞とメモを挟んで向かい合って座り、片方の男性が腕を組んで黙り込みもう片方の女性が身を乗り出して問い詰める1コマ構図。純白の紙面へ冷たく均質な極細ペン主線と平らな1種類の粗め網点スクリーントーンだけで無機質な緊張を張る2000年代心理サスペンス白黒原稿。感情の抑揚を極力排した冷たくシャープな極細つけペン線とし、定規に近い端正な構造線と硬直した輪郭で画面を統制する。美形にしない実在比率の面長・やや平たい頬・V字顎にしない硬く締まった下顎とし、顔面へ不要な影を落とさない真っ白な写実面とする。広く開いた冷たい白目の中央へハイライトなしの小さな黒点瞳をぽつんと浮かべ、動かぬ細眉と薄い下瞼線で空虚な凝視を作る。高い鼻筋を最小限の細い線と鼻孔の2点だけで無機質に示し、口元は薄く平らな一文字線で感情の読めない静けさを保つ。毛束を細かく分けず天使の輪を入れない乾いた黒ベタまたは規則的な極細平行線の塊とし、額の生え際を端正かつ冷たく締める。7.5頭身の端正で硬直した姿勢と長い指先とし、衣服の折り目も最小限の硬い直線で整えて生活の温もりを削ぎ落とす。場所を問わずエアブラシぼかしや多段グラデを使わず、平らな1段粗網点・小さな黒ベタ・冷たい細線建築背景と白い無影空間で緊張を凍らせる。生成AI特有の均一で滑らかなデジタルベクター線・多層グラデーションの瞳・髪のエアブラシ天使の輪・3Dライティングやリムライト・柔らかい灰色ぼかし・左右対称の美形テンプレ顔を完全に排除した純粋な2D白黒漫画原稿表現。コマ枠・吹き出し・文字・数字・擬音・署名・透かしなし。"
+          },
+          "native_job_id": "0d0420a6-d76a-4b01-96f4-44f7046e02b7",
+          "requested_settings": {
+            "model": "nano-banana-3",
+            "aspect_ratio": "portrait",
+            "negative_prompt": null,
+            "references_used": [],
+            "source_images_used": []
+          },
+          "reported_settings": {
+            "model": "nano-banana-3",
+            "provider": "antigravity",
+            "mode": "text2img",
+            "native_job_id": "0d0420a6-d76a-4b01-96f4-44f7046e02b7"
+          },
+          "visual_review": {
+            "status": "self-reviewed",
+            "sha256": "6749646e84ba9faf9304c08b7124f74d26076a9b5dcf1e5b07c26c2fca0ad263",
+            "observation": {
+              "ja": "高い俯瞰の斜め構図で、畳の部屋に広げた紙面を挟み、腕を組んで胡座をかく男性と両手を紙に突いて前のめりに睨み据える女性を配置した緊張感ある非立ち絵の漫画構図。障子・襖・畳の縁は定規を引いたような冷たく均質な極細ペン線で統制され、純白の紙面に衣服と最小限の影へ平らな1段の粗め網点スクリーントーンのみを用いた純粋な白黒原稿で、エアブラシぼかしや3Dライティングは皆無。両者とも顔に不要な影のない実在比率の面長・硬い輪郭、ハイライトや天使の輪を排した乾いた黒ベタの髪、広い白目の中央にハイライトなしの小さな黒点瞳と平らな一文字口を備え、紙面も判読不能な抽象線のみで文字・数字・吹き出し・コマ枠・透かしは一切ない。",
+              "en": "High-angle oblique composition showing a man sitting cross-legged with folded arms and a woman leaning forward with both hands splayed over spread-out papers on a stark tatami floor. Ultra-fine, cold ruler-like dip-pen lines structure the shoji, fusuma, and tatami against crisp pure-white paper, paired only with flat single-density coarse halftone screentone on clothing and minimal floor shadows—zero airbrush gradients or 3D lighting. Both characters exhibit realistic non-idealized oblong faces without facial shading, solid dry black hair without highlights, thin flat mouths, and wide cold sclera holding tiny highlightless black dot pupils. The papers contain only abstract unreadable line dashes, with no letters, numbers, bubbles, SFX, or panel borders."
+            }
+          }
+        },
+        {
+          "role": "showcase",
+          "file": "80a51014b566fc53d01e71a873621c16901021803b34cf98a2e3ebead0ba86b8.jpg",
+          "sha256": "80a51014b566fc53d01e71a873621c16901021803b34cf98a2e3ebead0ba86b8",
+          "width": 864,
+          "height": 1152,
+          "thumb": "2a00ef36710f177c22f6ad002f83d873fad2a471306e48cd9e3356cc10c999d4.jpg",
+          "thumb_sha256": "2a00ef36710f177c22f6ad002f83d873fad2a471306e48cd9e3356cc10c999d4",
+          "prompt": {
+            "ja": "手前に大きく伸ばされた指差し手元と奥の緊張した横顔・首筋を対比させる、急接近の斜めクローズアップ構図。純白の紙面へ冷たく均質な極細ペン主線と平らな1種類の粗め網点スクリーントーンだけで無機質な緊張を張る2000年代心理サスペンス白黒原稿。感情の抑揚を極力排した冷たくシャープな極細つけペン線とし、定規に近い端正な構造線と硬直した輪郭で画面を統制する。美形にしない実在比率の面長・やや平たい頬・V字顎にしない硬く締まった下顎とし、顔面へ不要な影を落とさない真っ白な写実面とする。広く開いた冷たい白目の中央へハイライトなしの小さな黒点瞳をぽつんと浮かべ、動かぬ細眉と薄い下瞼線で空虚な凝視を作る。高い鼻筋を最小限の細い線と鼻孔の2点だけで無機質に示し、口元は薄く平らな一文字線で感情の読めない静けさを保つ。毛束を細かく分けず天使の輪を入れない乾いた黒ベタまたは規則的な極細平行線の塊とし、額の生え際を端正かつ冷たく締める。7.5頭身の端正で硬直した姿勢と長い指先とし、衣服の折り目も最小限の硬い直線で整えて生活の温もりを削ぎ落とす。場所を問わずエアブラシぼかしや多段グラデを使わず、平らな1段粗網点・小さな黒ベタ・冷たい細線建築背景と白い無影空間で緊張を凍らせる。生成AI特有の均一で滑らかなデジタルベクター線・多層グラデーションの瞳・髪のエアブラシ天使の輪・3Dライティングやリムライト・柔らかい灰色ぼかし・左右対称の美形テンプレ顔を完全に排除した純粋な2D白黒漫画原稿表現。コマ枠・吹き出し・文字・数字・擬音・署名・透かしなし。"
+          },
+          "native_job_id": "f4e68988-8c67-43a5-a6e9-2f462ea4b59f",
+          "requested_settings": {
+            "model": "nano-banana-3",
+            "aspect_ratio": "portrait",
+            "negative_prompt": null,
+            "references_used": [],
+            "source_images_used": []
+          },
+          "reported_settings": {
+            "model": "nano-banana-3",
+            "provider": "antigravity",
+            "mode": "text2img",
+            "native_job_id": "f4e68988-8c67-43a5-a6e9-2f462ea4b59f"
+          },
+          "visual_review": {
+            "status": "self-reviewed",
+            "sha256": "80a51014b566fc53d01e71a873621c16901021803b34cf98a2e3ebead0ba86b8",
+            "observation": {
+              "ja": "余白の広い無機質な白い廊下を背景に、スーツ姿の男性が横顔気味に視線を据えながら手前左上へ人差し指を突き出す強い遠近感のクローズアップ構図。極細の硬質なつけペン主線で指の皺や襟元、定規的な直線ドア枠を端正に描き、陰影はジャケットの均一な粗め1段網点トーン、最小限の黒ベタ皺、顎下の細い平行斜線のみで構成され、エアブラシぼかしや多段グラデ、リムライトは完全に排除されている。顔面は無影の真っ白な写実面で、硬く締まった下顎、最小限の鼻筋、感情のない薄い一文字口、天使の輪のない乾いた黒ベタ髪、広く開いた冷たい白目にハイライトなしの小さな黒点瞳を的確に再現。純粋な白黒モノクロであり、文字・数字・吹き出し・擬音・コマ枠・透かしは一切見られない。",
+              "en": "Dramatic foreshortened close-up of a suited man in three-quarter profile thrusting his pointing index finger toward the upper-left foreground against a sparse, stark white architectural corridor. Clean, controlled dip-pen ink lines define the crisp collar, hand creases, and minimal straight doorframe lines, while shading is restricted strictly to uniform coarse halftone screentone on the jacket, small solid black ink folds, and fine parallel hatching under the jaw—completely free of digital gradients, airbrush blur, or rim lighting. The face maintains a realistic shadowless white plane with a firm jawline, minimal sharp nose, thin expressionless mouth, solid dry black hair with a crisp hairline, and wide cold sclera containing a single small highlightless black pupil. Pure black-and-white monochrome with no text, numbers, bubbles, SFX, or border frames."
+            }
+          }
+        }
+      ],
+      "curation": {
+        "status": "active",
+        "source": "style_blueprints_v1",
+        "batch_tag": "gemini-nb3-blueprint-006",
+        "metrics": {
+          "avg_ai_painterly_score": 0.2217
+        }
+      }
+    },
+    {
+      "id": "gemini-seinen-twok-ballpoint-urban-raw-mono",
+      "category": "seinen",
+      "title": {
+        "ja": "2000年代 ボールペン生傷スケッチ",
+        "en": "2000s Raw Ballpoint-Scratch Urban Seinen"
+      },
+      "summary": {
+        "ja": "ボールペン風の乾いた引っ掻き重ね線と疲れた垂れ目、雑然とした服皺と網点ゼロの生々しさで日常の閉塞を刻む2000年代描法。",
+        "en": "2000s raw urban seinen monochrome with scratchy ballpoint-like overlapping lines, weary drooping eyes, rumpled folds, and zero screentone."
+      },
+      "features": {
+        "expression": [
+          "mono"
+        ],
+        "line": [
+          "rough"
+        ],
+        "proportion": [
+          "standard"
+        ],
+        "finish": [
+          "lineonly"
+        ]
+      },
+      "prompt": {
+        "ja": "スクリーントーンを一切貼らず、白い紙へボールペンや乾いた細ペンで執拗に引っ掻いた重ね線だけで生々しさを刻む2000年代リアル白黒原稿。かすれとインク溜まりのある細い引っ掻き線を幾度も重ね引きし、輪郭の迷いや手の震え・雑然とした粗ハッチングをそのまま残す。美形にしない少しむくんだ頬や不揃いな顎・猫背気味の首元を持つ疲れた等身大の骨格とし、V字顎にしない生身の不格好さを描く。疲れて重く垂れた上瞼と深い目の下の隈に、瞳ハイライトを入れない濁った小さな黒目を置き、頼りなく下がった不揃い眉を添える。やや丸く平凡な鼻と小鼻の線を粗い重ね線で描き、半開きで力の抜けた口や歪んだ苦笑いの唇で閉塞感を滲ませる。毛束を綺麗に整えず天使の輪を入れないボサボサの引っ掻き黒線塊とし、寝癖のように飛び出す無造作な毛先をそのまま残す。6頭身の少し前傾した猫背と力の抜けた腕・節の目立つ不器用な手元とし、よれてたるんだ普段着の雑然とした皺を細かい重ね線で追う。場所を問わずエアブラシぼかしや網点を使わず、乱雑な引っ掻きハッチングの濃淡と散らかった小物線・乾いた白紙余白だけで閉塞感を作る。生成AI特有の均一で滑らかなデジタルベクター線・多層グラデーションの瞳・髪のエアブラシ天使の輪・3Dライティングやリムライト・柔らかい灰色ぼかし・左右対称の美形テンプレ顔を完全に排除した純粋な2D白黒漫画原稿表現。コマ枠・吹き出し・文字・数字・擬音・署名・透かしなし。"
+      },
+      "model_version": "nano-banana-3",
+      "version": 1,
+      "updated_at": "2026-12-24T12:21:32Z",
+      "references": [
+        {
+          "title": "ヒミズ・正規可視範囲",
+          "url": "https://booklive.jp/product/index/title_id/40570/vol_no/001"
+        }
+      ],
+      "limitations": {
+        "ja": "爽やかな広告カットや端正なファンタジーには引っ掻き線の倦怠感と雑然さが重すぎる。",
+        "en": "Scratchy weary lines and rumpled apathy conflict with upbeat or polished heroic themes."
+      },
+      "samples": [
+        {
+          "role": "mixed-gender",
+          "file": "913d67aa3a287def0dd0fbca29619ae2bcdc2fe5ac75fb4d30a92dd3f43e7d9c.jpg",
+          "sha256": "913d67aa3a287def0dd0fbca29619ae2bcdc2fe5ac75fb4d30a92dd3f43e7d9c",
+          "width": 864,
+          "height": 1152,
+          "thumb": "8849d8d3d487ec69f782a56d93bae861b86f4ce43e8ff620411c60a280f302e0.jpg",
+          "thumb_sha256": "8849d8d3d487ec69f782a56d93bae861b86f4ce43e8ff620411c60a280f302e0",
+          "prompt": {
+            "ja": "引き気味の俯瞰構図で、床に広げた新聞とメモを挟んで向かい合って座り、片方の男性が腕を組んで黙り込みもう片方の女性が身を乗り出して問い詰める1コマ構図。スクリーントーンを一切貼らず、白い紙へボールペンや乾いた細ペンで執拗に引っ掻いた重ね線だけで生々しさを刻む2000年代リアル白黒原稿。かすれとインク溜まりのある細い引っ掻き線を幾度も重ね引きし、輪郭の迷いや手の震え・雑然とした粗ハッチングをそのまま残す。美形にしない少しむくんだ頬や不揃いな顎・猫背気味の首元を持つ疲れた等身大の骨格とし、V字顎にしない生身の不格好さを描く。疲れて重く垂れた上瞼と深い目の下の隈に、瞳ハイライトを入れない濁った小さな黒目を置き、頼りなく下がった不揃い眉を添える。やや丸く平凡な鼻と小鼻の線を粗い重ね線で描き、半開きで力の抜けた口や歪んだ苦笑いの唇で閉塞感を滲ませる。毛束を綺麗に整えず天使の輪を入れないボサボサの引っ掻き黒線塊とし、寝癖のように飛び出す無造作な毛先をそのまま残す。6頭身の少し前傾した猫背と力の抜けた腕・節の目立つ不器用な手元とし、よれてたるんだ普段着の雑然とした皺を細かい重ね線で追う。場所を問わずエアブラシぼかしや網点を使わず、乱雑な引っ掻きハッチングの濃淡と散らかった小物線・乾いた白紙余白だけで閉塞感を作る。生成AI特有の均一で滑らかなデジタルベクター線・多層グラデーションの瞳・髪のエアブラシ天使の輪・3Dライティングやリムライト・柔らかい灰色ぼかし・左右対称の美形テンプレ顔を完全に排除した純粋な2D白黒漫画原稿表現。コマ枠・吹き出し・文字・数字・擬音・署名・透かしなし。"
+          },
+          "native_job_id": "6be47835-18cd-4062-abcb-137d8cb5d1be",
+          "requested_settings": {
+            "model": "nano-banana-3",
+            "aspect_ratio": "portrait",
+            "negative_prompt": null,
+            "references_used": [],
+            "source_images_used": []
+          },
+          "reported_settings": {
+            "model": "nano-banana-3",
+            "provider": "antigravity",
+            "mode": "text2img",
+            "native_job_id": "6be47835-18cd-4062-abcb-137d8cb5d1be"
+          },
+          "visual_review": {
+            "status": "self-reviewed",
+            "sha256": "913d67aa3a287def0dd0fbca29619ae2bcdc2fe5ac75fb4d30a92dd3f43e7d9c",
+            "observation": {
+              "ja": "スクリーントーンやエアブラシぼかし、文字・吹き出し・コマ枠を一切含まない純粋な白黒ペン原稿。細ペン・ボールペン風の乾いた重ね線と粗いハッチングだけで雑然とした畳部屋・段ボール・散らばった判読不能な雑誌や書類・よれた部屋着を生々しく描写している。男女とも美形テンプレを避けた疲れた骨格で、深い目の下の隈とハイライトのない濁った黒目、ボサボサの跳ね毛を備え、俯瞰構図で対峙する緊迫感のある非立ち絵レイアウトになっている。",
+              "en": "Pure black-and-white raw fine-pen/ballpoint ink illustration with zero screentones, airbrush blur, text, bubbles, or borders. Scratchy overlapping contour lines and dense irregular cross-hatching render the cluttered tatami apartment, crumpled loungewear, and scattered illegible papers/magazines. Both figures avoid generic AI anime symmetry, showing tired unidealized faces with deep under-eye bags, dull highlight-free pupils, unruly flyaway hair, and tense hunched posture in a dynamic high-angle confrontation."
+            }
+          }
+        },
+        {
+          "role": "showcase",
+          "file": "e1fe3fbff97f743f00a2d6a98c9745045b6f665e05f940fb23ae091bac76bbe3.jpg",
+          "sha256": "e1fe3fbff97f743f00a2d6a98c9745045b6f665e05f940fb23ae091bac76bbe3",
+          "width": 864,
+          "height": 1152,
+          "thumb": "10c44b32e523084811d5396a63a952c883d1c19ab556c5f0bf5d78a0402783be.jpg",
+          "thumb_sha256": "10c44b32e523084811d5396a63a952c883d1c19ab556c5f0bf5d78a0402783be",
+          "prompt": {
+            "ja": "手前に大きく伸ばされた指差し手元と奥の緊張した横顔・首筋を対比させる、急接近の斜めクローズアップ構図。スクリーントーンを一切貼らず、白い紙へボールペンや乾いた細ペンで執拗に引っ掻いた重ね線だけで生々しさを刻む2000年代リアル白黒原稿。かすれとインク溜まりのある細い引っ掻き線を幾度も重ね引きし、輪郭の迷いや手の震え・雑然とした粗ハッチングをそのまま残す。美形にしない少しむくんだ頬や不揃いな顎・猫背気味の首元を持つ疲れた等身大の骨格とし、V字顎にしない生身の不格好さを描く。疲れて重く垂れた上瞼と深い目の下の隈に、瞳ハイライトを入れない濁った小さな黒目を置き、頼りなく下がった不揃い眉を添える。やや丸く平凡な鼻と小鼻の線を粗い重ね線で描き、半開きで力の抜けた口や歪んだ苦笑いの唇で閉塞感を滲ませる。毛束を綺麗に整えず天使の輪を入れないボサボサの引っ掻き黒線塊とし、寝癖のように飛び出す無造作な毛先をそのまま残す。6頭身の少し前傾した猫背と力の抜けた腕・節の目立つ不器用な手元とし、よれてたるんだ普段着の雑然とした皺を細かい重ね線で追う。場所を問わずエアブラシぼかしや網点を使わず、乱雑な引っ掻きハッチングの濃淡と散らかった小物線・乾いた白紙余白だけで閉塞感を作る。生成AI特有の均一で滑らかなデジタルベクター線・多層グラデーションの瞳・髪のエアブラシ天使の輪・3Dライティングやリムライト・柔らかい灰色ぼかし・左右対称の美形テンプレ顔を完全に排除した純粋な2D白黒漫画原稿表現。コマ枠・吹き出し・文字・数字・擬音・署名・透かしなし。"
+          },
+          "native_job_id": "ccee23ea-276a-48f2-b20b-bba82311e390",
+          "requested_settings": {
+            "model": "nano-banana-3",
+            "aspect_ratio": "portrait",
+            "negative_prompt": null,
+            "references_used": [],
+            "source_images_used": []
+          },
+          "reported_settings": {
+            "model": "nano-banana-3",
+            "provider": "antigravity",
+            "mode": "text2img",
+            "native_job_id": "ccee23ea-276a-48f2-b20b-bba82311e390"
+          },
+          "visual_review": {
+            "status": "self-reviewed",
+            "sha256": "e1fe3fbff97f743f00a2d6a98c9745045b6f665e05f940fb23ae091bac76bbe3",
+            "observation": {
+              "ja": "網点や灰色エアブラシ・文字・吹き出し・コマ枠を完全に排した純粋な白黒細ペン表現。迷いのある引っ掻き線と粗いハッチングで、余白の多い乾いた白紙上に乱雑な部屋と人物を刻んでいる。重く垂れた上瞼と深い隈、ハイライトのない小さな黒目、平凡な鼻と半開きの口、ボサボサの寝癖毛といった非テンプレの疲れた造形に加え、節の目立つ指差し手を大きく手前に突き出した奥行きのある動的クローズアップ構図がレシピに忠実。",
+              "en": "Pure monochrome dry-pen artwork on clean white paper with no screentones, grey airbrush shading, text, bubbles, or frame borders. Hesitant overlapping ink scratches and sparse hatching leave breathing white-paper margins around the messy room hints. The close-up features a weary, unidealized face with heavy drooping eyelids, pronounced dark under-eye circles, small dull highlight-free pupils, ordinary rounded nose, slack half-open mouth, and tousled bedhead, anchored dynamically by a foreshortened bony pointing hand in the foreground."
+            }
+          }
+        }
+      ],
+      "curation": {
+        "status": "active",
+        "source": "style_blueprints_v1",
+        "batch_tag": "gemini-nb3-blueprint-006",
+        "metrics": {
+          "avg_ai_painterly_score": 0.5377
+        }
+      }
+    },
+    {
+      "id": "gemini-josei-twok-classical-kimono-flow-mono",
+      "category": "josei",
+      "title": {
+        "ja": "2000年代 古典細筆切れ長線",
+        "en": "2000s Classical Fine-Brush Flow Josei"
+      },
+      "summary": {
+        "ja": "流麗で凛とした細筆の抑揚線と長い直鼻、切れ長の古典目と無トーンの白紙美で品格を宿す2000年代歴史女性誌描法。",
+        "en": "2000s classical historical josei monochrome featuring poised fine-brush contours, long straight noses, narrow classical eyes, and tone-free ink."
+      },
+      "features": {
+        "expression": [
+          "mono"
+        ],
+        "line": [
+          "thin"
+        ],
+        "proportion": [
+          "realistic"
+        ],
+        "finish": [
+          "lineonly"
+        ]
+      },
+      "prompt": {
+        "ja": "機械的な網点を使わず、純白の和紙調余白へ凛と抜ける細筆・細丸ペンの流麗な抑揚線と漆黒ベタだけを置く2000年代古典白黒原稿。入りと抜きが優雅に伸びる細筆調の強弱黒線を主軸とし、長い布の落ちる曲線を一息で流麗に引き切る端正な運筆を保つ。美形にしない古典的な面長卵型の骨格と高貴な長い首筋、V字顎にしない滑らかで品のある下顎輪郭とする。細くすっと切れ上がった古典的な一重・奥二重の瞼に、ハイライトなしの静かな小さな黒目と長く細い優雅な眉を描く。長く真っ直ぐに通った鼻筋を極細の一本線で優美に引き、口元は小さく引き締まった控えめな唇で威厳と抑制された感情を表す。毛束を細かく分けず天使の輪を入れない漆黒ベタの結い上げ・流し髪とし、額の生え際と輪郭だけを細筆の繊細な白抜き数本で締める。7.5頭身の背筋の通った凛とした立ち居振る舞いと細長く上品な指先とし、布地の重なりと袖のたわみを美しい一筆の流れで描く。場所を問わずエアブラシぼかしや網点を使わず、純白の余白7割・漆黒ベタ・最小限の極細平行影線だけで静謐な品格を保つ。生成AI特有の均一で滑らかなデジタルベクター線・多層グラデーションの瞳・髪のエアブラシ天使の輪・3Dライティングやリムライト・柔らかい灰色ぼかし・左右対称の美形テンプレ顔を完全に排除した純粋な2D白黒漫画原稿表現。コマ枠・吹き出し・文字・数字・擬音・署名・透かしなし。"
+      },
+      "model_version": "nano-banana-3",
+      "version": 1,
+      "updated_at": "2026-12-24T12:21:32Z",
+      "references": [
+        {
+          "title": "大奥・正規可視範囲",
+          "url": "https://booklive.jp/product/index/title_id/277470/vol_no/001"
+        }
+      ],
+      "limitations": {
+        "ja": "ドタバタ現代ギャグや泥臭い喧嘩活劇には流麗な細筆と古典切れ長目が優雅すぎる。",
+        "en": "Poised classical brushwork and aristocratic narrow eyes soften gritty or slapstick moods."
+      },
+      "samples": [
+        {
+          "role": "mixed-gender",
+          "file": "29c2118367689151b15622ea3b2f57a536ce2034839ca08b53babfe16c22eea2.jpg",
+          "sha256": "29c2118367689151b15622ea3b2f57a536ce2034839ca08b53babfe16c22eea2",
+          "width": 864,
+          "height": 1152,
+          "thumb": "17907b5f2f47a4ea4ee73bf7e8d3ad13d1758a65127acaa19d899370003d571e.jpg",
+          "thumb_sha256": "17907b5f2f47a4ea4ee73bf7e8d3ad13d1758a65127acaa19d899370003d571e",
+          "prompt": {
+            "ja": "引き気味の俯瞰構図で、床に広げた新聞とメモを挟んで向かい合って座り、片方の男性が腕を組んで黙り込みもう片方の女性が身を乗り出して問い詰める1コマ構図。機械的な網点を使わず、純白の和紙調余白へ凛と抜ける細筆・細丸ペンの流麗な抑揚線と漆黒ベタだけを置く2000年代古典白黒原稿。入りと抜きが優雅に伸びる細筆調の強弱黒線を主軸とし、長い布の落ちる曲線を一息で流麗に引き切る端正な運筆を保つ。美形にしない古典的な面長卵型の骨格と高貴な長い首筋、V字顎にしない滑らかで品のある下顎輪郭とする。細くすっと切れ上がった古典的な一重・奥二重の瞼に、ハイライトなしの静かな小さな黒目と長く細い優雅な眉を描く。長く真っ直ぐに通った鼻筋を極細の一本線で優美に引き、口元は小さく引き締まった控えめな唇で威厳と抑制された感情を表す。毛束を細かく分けず天使の輪を入れない漆黒ベタの結い上げ・流し髪とし、額の生え際と輪郭だけを細筆の繊細な白抜き数本で締める。7.5頭身の背筋の通った凛とした立ち居振る舞いと細長く上品な指先とし、布地の重なりと袖のたわみを美しい一筆の流れで描く。場所を問わずエアブラシぼかしや網点を使わず、純白の余白7割・漆黒ベタ・最小限の極細平行影線だけで静謐な品格を保つ。生成AI特有の均一で滑らかなデジタルベクター線・多層グラデーションの瞳・髪のエアブラシ天使の輪・3Dライティングやリムライト・柔らかい灰色ぼかし・左右対称の美形テンプレ顔を完全に排除した純粋な2D白黒漫画原稿表現。コマ枠・吹き出し・文字・数字・擬音・署名・透かしなし。"
+          },
+          "native_job_id": "6eb4505c-1d35-4f90-b7e8-835749abf135",
+          "requested_settings": {
+            "model": "nano-banana-3",
+            "aspect_ratio": "portrait",
+            "negative_prompt": null,
+            "references_used": [],
+            "source_images_used": []
+          },
+          "reported_settings": {
+            "model": "nano-banana-3",
+            "provider": "antigravity",
+            "mode": "text2img",
+            "native_job_id": "6eb4505c-1d35-4f90-b7e8-835749abf135"
+          },
+          "visual_review": {
+            "status": "self-reviewed",
+            "sha256": "29c2118367689151b15622ea3b2f57a536ce2034839ca08b53babfe16c22eea2",
+            "observation": {
+              "ja": "純白の余白を7割以上活かした純粋な白黒原稿で、網点・エアブラシぼかし・コマ枠・文字・吹き出しは一切なし（広げた図面は判読不能な幾何線のみ）。入り抜きの美しい細丸ペン・細筆調の抑揚線で着物や畳の縁が流麗に描かれ、漆黒ベタと最小限の極細平行影線のみで端正に締めている。男女とも面長な古典骨格にハイライトなしの細長い切れ長の目、通った鼻筋、控えめな口元を備え、髪も天使の輪のない漆黒ベタと生え際の繊細な白抜きで構成。腕組みして座る男性と地図へ手を伸ばす女性を俯瞰の対角構図で捉えた、物語性のある非立ち絵構図になっている。",
+              "en": "Genuine black-and-white ink illustration on clean white space (~75% negative space) with zero screentones, airbrush blur, borders, or text; only unreadable geometric map lines appear on the open sheets. Modulated fine-brush/maru-pen black lines sweep cleanly across the kimono sleeves and tatami seams, paired with solid jet-black beta fills and sparse fine parallel hatching. Both figures show classical elongated facial proportions, narrow highlight-free eyes, straight slender noses, restrained lips, and solid black tied hair accented only by fine white hairline strands. The high-angle diagonal composition—a cross-legged man with folded arms facing a woman reaching toward the spread map—forms a strong narrative non-tachie scene."
+            }
+          }
+        },
+        {
+          "role": "showcase",
+          "file": "137fa36d4077bc7b44271fca66fe7f838e98beab21505de730c60a2190aee0e7.jpg",
+          "sha256": "137fa36d4077bc7b44271fca66fe7f838e98beab21505de730c60a2190aee0e7",
+          "width": 864,
+          "height": 1152,
+          "thumb": "0d705eef0c38e1bb0e1f4c116c39b2d6f448152e1aa8c11fd31585f8c21d9027.jpg",
+          "thumb_sha256": "0d705eef0c38e1bb0e1f4c116c39b2d6f448152e1aa8c11fd31585f8c21d9027",
+          "prompt": {
+            "ja": "手前に大きく伸ばされた指差し手元と奥の緊張した横顔・首筋を対比させる、急接近の斜めクローズアップ構図。機械的な網点を使わず、純白の和紙調余白へ凛と抜ける細筆・細丸ペンの流麗な抑揚線と漆黒ベタだけを置く2000年代古典白黒原稿。入りと抜きが優雅に伸びる細筆調の強弱黒線を主軸とし、長い布の落ちる曲線を一息で流麗に引き切る端正な運筆を保つ。美形にしない古典的な面長卵型の骨格と高貴な長い首筋、V字顎にしない滑らかで品のある下顎輪郭とする。細くすっと切れ上がった古典的な一重・奥二重の瞼に、ハイライトなしの静かな小さな黒目と長く細い優雅な眉を描く。長く真っ直ぐに通った鼻筋を極細の一本線で優美に引き、口元は小さく引き締まった控えめな唇で威厳と抑制された感情を表す。毛束を細かく分けず天使の輪を入れない漆黒ベタの結い上げ・流し髪とし、額の生え際と輪郭だけを細筆の繊細な白抜き数本で締める。7.5頭身の背筋の通った凛とした立ち居振る舞いと細長く上品な指先とし、布地の重なりと袖のたわみを美しい一筆の流れで描く。場所を問わずエアブラシぼかしや網点を使わず、純白の余白7割・漆黒ベタ・最小限の極細平行影線だけで静謐な品格を保つ。生成AI特有の均一で滑らかなデジタルベクター線・多層グラデーションの瞳・髪のエアブラシ天使の輪・3Dライティングやリムライト・柔らかい灰色ぼかし・左右対称の美形テンプレ顔を完全に排除した純粋な2D白黒漫画原稿表現。コマ枠・吹き出し・文字・数字・擬音・署名・透かしなし。"
+          },
+          "native_job_id": "98e7bfec-4fb4-49c6-abb1-5ba6279ca1da",
+          "requested_settings": {
+            "model": "nano-banana-3",
+            "aspect_ratio": "portrait",
+            "negative_prompt": null,
+            "references_used": [],
+            "source_images_used": []
+          },
+          "reported_settings": {
+            "model": "nano-banana-3",
+            "provider": "antigravity",
+            "mode": "text2img",
+            "native_job_id": "98e7bfec-4fb4-49c6-abb1-5ba6279ca1da"
+          },
+          "visual_review": {
+            "status": "self-reviewed",
+            "sha256": "137fa36d4077bc7b44271fca66fe7f838e98beab21505de730c60a2190aee0e7",
+            "observation": {
+              "ja": "コマ枠・文字・網点・ぼかしを完全に排した純白と漆黒ベタの純粋な白黒クローズアップ原稿。細筆・細丸ペンの流麗な強弱線で着物の襟元と袖のたわみが一筆の勢いで描かれ、顎下や襟・袖奥に最小限の極細平行影線だけを置いている。顔はV字顎にしない滑らかな古典的面長輪郭と長い首筋、極細の一本線で通した鼻筋、ハイライトなしの小さな黒目を収めた細い切れ長の一重瞼、長く細い眉と引き締まった小さな唇で高い品格を保つ。髪は天使の輪のない漆黒ベタに生え際の繊細な白抜きのみ。手前に大きく突き出した五指の指差しと視線の連動により、迫力ある非立ち絵の漫画構図となっている。",
+              "en": "Authentic borderless black-and-white monochrome close-up with crisp white paper negative space, no screentones, no soft gray shading, and no text or frames. Fluid tapered brush-pen lines define the overlapping kimono collar and wide sleeve folds in continuous strokes, complemented by solid jet-black flowing hair with delicate white hairline strands and minimal ultra-fine parallel hatching under the jaw and inside the sleeve. The three-quarter profile exhibits classical elongated oval bone structure, a smooth dignified jawline rather than a V-chin, a single fine straight nose line, a narrow upturned monolid eye with a small highlight-free pupil, a thin graceful brow, and small composed lips. The foreshortened five-finger pointing hand in the foreground creates a dynamic, non-tachie narrative manga composition."
+            }
+          }
+        }
+      ],
+      "curation": {
+        "status": "active",
+        "source": "style_blueprints_v1",
+        "batch_tag": "gemini-nb3-blueprint-006",
+        "metrics": {
+          "avg_ai_painterly_score": 0.1331
+        }
+      }
+    },
+    {
+      "id": "gemini-josei-tens-deadpan-minimal-wire-mono",
+      "category": "josei",
+      "title": {
+        "ja": "2010年代 淡白ワイヤー無表情",
+        "en": "2010s Deadpan Minimal Wire-Line Josei"
+      },
+      "summary": {
+        "ja": "装飾を極限まで削いだ極細ワイヤー線と完全無影の白顔、小さな点瞳と図案的省略で現代の距離感を映す2010年代女性誌描法。",
+        "en": "2010s minimalist josei monochrome using stark wire-thin lines, completely unshaded white faces, tiny dot pupils, and graphic restraint."
+      },
+      "features": {
+        "expression": [
+          "mono"
+        ],
+        "line": [
+          "thin"
+        ],
+        "proportion": [
+          "realistic"
+        ],
+        "finish": [
+          "lineonly"
+        ]
+      },
+      "prompt": {
+        "ja": "網点も陰影グラデも完全に排し、純白の画面へ針金のように細く乾いた極細均一線と平らな黒ベタ小面だけを置く2010年代ミニマル白黒原稿。強弱を極限まで抑えた極細ワイヤー状の乾いたモノラインで輪郭を引き、省略できる線は思い切って抜き去る設計的な線画とする。美形にしない平らで淡白なやや面長骨格とV字顎にしない自然な顎先、頬の陰影線も赤面線も入れない真っ白な顔面とする。平らな細い上瞼線の下にハイライトなしの小さな黒点瞳を淡々と置き、装飾のない細い直線眉で乾いた無表情を作る。鼻は短い縦の極細線1本か小点に極限省略し、口も短く水平な一本線だけで抑制された会話の間を伝える。毛束を細かく分けず天使の輪を入れない完全な白抜きシルエットまたは平らなマット黒ベタの単純な塊に図案化する。7頭身のすらりと自然体な立ち姿と簡潔に整理した長い指先とし、衣服の折り目も構造上の要所2〜3本だけに絞る。場所を問わずエアブラシぼかしや網点を使わず、画面8割の広い純白余白と極細直線だけで構成した図案的な背景空間とする。生成AI特有の均一で滑らかなデジタルベクター線・多層グラデーションの瞳・髪のエアブラシ天使の輪・3Dライティングやリムライト・柔らかい灰色ぼかし・左右対称の美形テンプレ顔を完全に排除した純粋な2D白黒漫画原稿表現。コマ枠・吹き出し・文字・数字・擬音・署名・透かしなし。"
+      },
+      "model_version": "nano-banana-3",
+      "version": 1,
+      "updated_at": "2026-12-24T12:21:32Z",
+      "references": [
+        {
+          "title": "違国日記・正規可視範囲",
+          "url": "https://booklive.jp/product/index/title_id/479184/vol_no/001"
+        }
+      ],
+      "limitations": {
+        "ja": "感情を爆発させる熱血展開や濃密なホラーには極細ワイヤー線の淡白さが静かすぎる。",
+        "en": "Ultra-restrained wire lines and deadpan dot eyes underplay intense passion or horror."
+      },
+      "samples": [
+        {
+          "role": "mixed-gender",
+          "file": "4cd39fe4eba92f376f954cef58440d3727c57ca6aadb816f98b8bfbc13902825.jpg",
+          "sha256": "4cd39fe4eba92f376f954cef58440d3727c57ca6aadb816f98b8bfbc13902825",
+          "width": 864,
+          "height": 1152,
+          "thumb": "bff49f89439915656da73900100849e56c38cce39029b6f6159dc9a9a099984b.jpg",
+          "thumb_sha256": "bff49f89439915656da73900100849e56c38cce39029b6f6159dc9a9a099984b",
+          "prompt": {
+            "ja": "引き気味の俯瞰構図で、床に広げた新聞とメモを挟んで向かい合って座り、片方の男性が腕を組んで黙り込みもう片方の女性が身を乗り出して問い詰める1コマ構図。網点も陰影グラデも完全に排し、純白の画面へ針金のように細く乾いた極細均一線と平らな黒ベタ小面だけを置く2010年代ミニマル白黒原稿。強弱を極限まで抑えた極細ワイヤー状の乾いたモノラインで輪郭を引き、省略できる線は思い切って抜き去る設計的な線画とする。美形にしない平らで淡白なやや面長骨格とV字顎にしない自然な顎先、頬の陰影線も赤面線も入れない真っ白な顔面とする。平らな細い上瞼線の下にハイライトなしの小さな黒点瞳を淡々と置き、装飾のない細い直線眉で乾いた無表情を作る。鼻は短い縦の極細線1本か小点に極限省略し、口も短く水平な一本線だけで抑制された会話の間を伝える。毛束を細かく分けず天使の輪を入れない完全な白抜きシルエットまたは平らなマット黒ベタの単純な塊に図案化する。7頭身のすらりと自然体な立ち姿と簡潔に整理した長い指先とし、衣服の折り目も構造上の要所2〜3本だけに絞る。場所を問わずエアブラシぼかしや網点を使わず、画面8割の広い純白余白と極細直線だけで構成した図案的な背景空間とする。生成AI特有の均一で滑らかなデジタルベクター線・多層グラデーションの瞳・髪のエアブラシ天使の輪・3Dライティングやリムライト・柔らかい灰色ぼかし・左右対称の美形テンプレ顔を完全に排除した純粋な2D白黒漫画原稿表現。コマ枠・吹き出し・文字・数字・擬音・署名・透かしなし。"
+          },
+          "native_job_id": "ed6eda58-b85c-4ce3-a9b6-8533f6abba67",
+          "requested_settings": {
+            "model": "nano-banana-3",
+            "aspect_ratio": "portrait",
+            "negative_prompt": null,
+            "references_used": [],
+            "source_images_used": []
+          },
+          "reported_settings": {
+            "model": "nano-banana-3",
+            "provider": "antigravity",
+            "mode": "text2img",
+            "native_job_id": "ed6eda58-b85c-4ce3-a9b6-8533f6abba67"
+          },
+          "visual_review": {
+            "status": "self-reviewed",
+            "sha256": "4cd39fe4eba92f376f954cef58440d3727c57ca6aadb816f98b8bfbc13902825",
+            "observation": {
+              "ja": "網点やグラデーション、ぼかしを完全に排した純粋な白黒二値の極細均一線と平らな黒ベタで構成されており、広い純白余白（約8割）と極細直線による床板・壁角の図案的空間がレシピに忠実。俯瞰の部屋角で資料を挟み向き合う男女の非立ち絵構図になっており、男性のマットな黒ベタ髪・女性の白抜き髪シルエットともに天使の輪や過剰な毛束分割がない。小さな黒点瞳・極限省略した鼻・短い水平の口・頬の陰影なしという淡白な無表情表現が徹底され、衣服の折り目も要所のみに整理されており、文字・吹き出し・コマ枠も一切ない。",
+              "en": "Clean pure black-and-white composition using dry, ultra-thin uniform monoline and flat matte black hair with zero screentones, grayscale gradients, or airbrush shading. A high-angle corner perspective frames a cross-legged man and a kneeling woman facing each other across schematic papers on a minimalist lined floor surrounded by roughly 75-80% white space. Facial features are restrained and deadpan—small highlight-free dark dot eyes, minimal nose marks, short horizontal mouth lines, and plain unadorned cheeks—with sparse structural clothing creases and no readable text, speech bubbles, or panel borders."
+            }
+          }
+        },
+        {
+          "role": "showcase",
+          "file": "0f9640e69a9f8d280e36470de98501c48238e453c83cee4aea9b1b74e17be88d.jpg",
+          "sha256": "0f9640e69a9f8d280e36470de98501c48238e453c83cee4aea9b1b74e17be88d",
+          "width": 864,
+          "height": 1152,
+          "thumb": "96ff3af7ba71321104e690710b5be34d2c9a1c6773464d55c0aaeecd6c812e65.jpg",
+          "thumb_sha256": "96ff3af7ba71321104e690710b5be34d2c9a1c6773464d55c0aaeecd6c812e65",
+          "prompt": {
+            "ja": "手前に大きく伸ばされた指差し手元と奥の緊張した横顔・首筋を対比させる、急接近の斜めクローズアップ構図。網点も陰影グラデも完全に排し、純白の画面へ針金のように細く乾いた極細均一線と平らな黒ベタ小面だけを置く2010年代ミニマル白黒原稿。強弱を極限まで抑えた極細ワイヤー状の乾いたモノラインで輪郭を引き、省略できる線は思い切って抜き去る設計的な線画とする。美形にしない平らで淡白なやや面長骨格とV字顎にしない自然な顎先、頬の陰影線も赤面線も入れない真っ白な顔面とする。平らな細い上瞼線の下にハイライトなしの小さな黒点瞳を淡々と置き、装飾のない細い直線眉で乾いた無表情を作る。鼻は短い縦の極細線1本か小点に極限省略し、口も短く水平な一本線だけで抑制された会話の間を伝える。毛束を細かく分けず天使の輪を入れない完全な白抜きシルエットまたは平らなマット黒ベタの単純な塊に図案化する。7頭身のすらりと自然体な立ち姿と簡潔に整理した長い指先とし、衣服の折り目も構造上の要所2〜3本だけに絞る。場所を問わずエアブラシぼかしや網点を使わず、画面8割の広い純白余白と極細直線だけで構成した図案的な背景空間とする。生成AI特有の均一で滑らかなデジタルベクター線・多層グラデーションの瞳・髪のエアブラシ天使の輪・3Dライティングやリムライト・柔らかい灰色ぼかし・左右対称の美形テンプレ顔を完全に排除した純粋な2D白黒漫画原稿表現。コマ枠・吹き出し・文字・数字・擬音・署名・透かしなし。"
+          },
+          "native_job_id": "1e53d865-c8a1-4fae-8595-81f6ad933c1c",
+          "requested_settings": {
+            "model": "nano-banana-3",
+            "aspect_ratio": "portrait",
+            "negative_prompt": null,
+            "references_used": [],
+            "source_images_used": []
+          },
+          "reported_settings": {
+            "model": "nano-banana-3",
+            "provider": "antigravity",
+            "mode": "text2img",
+            "native_job_id": "1e53d865-c8a1-4fae-8595-81f6ad933c1c"
+          },
+          "visual_review": {
+            "status": "self-reviewed",
+            "sha256": "0f9640e69a9f8d280e36470de98501c48238e453c83cee4aea9b1b74e17be88d",
+            "observation": {
+              "ja": "強弱を抑えた針金状の極細均一線と平らなマット黒ベタ髪、数本の背景直線と画面約8割の純白余白のみで構成された純粋な白黒原稿で、網点やエアブラシぼかしが一切ない。左下前景から大きく突き出された指差しの手と右奥で淡々と振り返るすらりとした7頭身男性の対比が、立ち絵ではない緊張感ある奥行き構図を生んでいる。やや面長で自然な顎先の無装飾な顔面に、平らな上瞼線とハイライトなしの黒点瞳、直線眉、短い線だけの鼻と口が乾いた無表情を作っており、衣服の皺も構造上の2〜3本に絞られ、文字・吹き出し・コマ枠も皆無。",
+              "en": "Pure black-and-white minimal ink drawing rendered with crisp, dry wire-thin monoline, flat matte solid black hair, and ~80% pure white negative space defined by only a few sparse architectural room lines. The dynamic foreground-to-background composition uses a large pointing hand entering from the lower left toward a slender standing young man on the right, avoiding a generic tachie layout. His plain, slightly elongated face features natural jawline proportions, blank unshaded cheeks, flat upper eyelids over tiny highlight-free black dot pupils, straight thin eyebrows, a minimal nose stroke, and a short flat mouth line, with clothing folds reduced to 2-3 key structural lines and no text, bubbles, or borders."
+            }
+          }
+        }
+      ],
+      "curation": {
+        "status": "active",
+        "source": "style_blueprints_v1",
+        "batch_tag": "gemini-nb3-blueprint-006",
+        "metrics": {
+          "avg_ai_painterly_score": 0.0834
+        }
+      }
+    },
+    {
+      "id": "gemini-kodomo-twok-crayon-pencil-picture-mono",
+      "category": "kodomo",
+      "title": {
+        "ja": "2000年代 黒クレヨン餅頬絵本",
+        "en": "2000s Soft Crayon & Mochi-Cheek Kodomo"
+      },
+      "summary": {
+        "ja": "黒クレヨンや太芯鉛筆の温かくかすれた粒線と餅のように丸い頬、素朴な黒点目で絵本の手触りを残す2000年代児童描法。",
+        "en": "2000s picture-book kodomo monochrome drawn in grainy black crayon/soft pencil, mochi-round cheeks, and simple dot eyes."
+      },
+      "features": {
+        "expression": [
+          "mono"
+        ],
+        "line": [
+          "rough"
+        ],
+        "proportion": [
+          "chibi"
+        ],
+        "finish": [
+          "lineonly"
+        ]
+      },
+      "prompt": {
+        "ja": "スクリーントーンを一切使わず、画用紙のざらついた紙目を拾う黒クレヨンと太芯軟鉛筆の粒線だけで描く2000年代絵本調白黒原稿。太めの黒クレヨンや4B鉛筆でゆっくり引いたかすれ粒のある柔らかな手描き輪郭とし、線の端のわずかなにじみと素朴な歪みを残す。美形にしない横幅たっぷりの餅のような丸顔とふっくら垂れた頬、V字顎にしない3〜3.5頭身の愛嬌ある丸輪郭とする。離れ気味に配置した小さな黒点または短い弧線の目とし、瞳ハイライトを入れない素朴な表情と短く頼りない眉を上に添える。鼻は小さな丸点または完全省略とし、口は小さく素朴な半円や波線でほのぼのした驚きや照れを描く。毛束を細かく分けず天使の輪を入れないクレヨン擦れの丸い暗色塊とし、紙の白粒が透ける温かな質感のまま仕上げる。3〜3.5頭身の丸く短い胴体と小さな手足・ころんとした丸い指先とし、普段着の輪郭を少なめの柔らかな曲線で包む。場所を問わずエアブラシぼかしや網点を使わず、クレヨンを寝かせた粒影と素朴な手描き小物・7割以上の白い画用紙余白で優しさを保つ。生成AI特有の均一で滑らかなデジタルベクター線・多層グラデーションの瞳・髪のエアブラシ天使の輪・3Dライティングやリムライト・柔らかい灰色ぼかし・左右対称の美形テンプレ顔を完全に排除した純粋な2D白黒漫画原稿表現。コマ枠・吹き出し・文字・数字・擬音・署名・透かしなし。"
+      },
+      "model_version": "nano-banana-3",
+      "version": 1,
+      "updated_at": "2026-12-24T12:21:32Z",
+      "references": [
+        {
+          "title": "きょうの猫村さん・正規可視範囲",
+          "url": "https://booklive.jp/product/index/title_id/324356/vol_no/001"
+        }
+      ],
+      "limitations": {
+        "ja": "シャープなSFや硬派サスペンスには黒クレヨン粒と3頭身餅頬の優しさが柔らかすぎる。",
+        "en": "Grainy crayon contours and 3-head mochi-cheek proportions cannot convey sharp tension."
+      },
+      "samples": [
+        {
+          "role": "mixed-gender",
+          "file": "b32567a89f1c6baefe02fec78f7d5c122c4a1e0efe2eada2486f87871a5046d0.jpg",
+          "sha256": "b32567a89f1c6baefe02fec78f7d5c122c4a1e0efe2eada2486f87871a5046d0",
+          "width": 864,
+          "height": 1152,
+          "thumb": "df7f79c4655417a728434576e58ebc8c1c2a9c2680a7361434dc5676d01bd92c.jpg",
+          "thumb_sha256": "df7f79c4655417a728434576e58ebc8c1c2a9c2680a7361434dc5676d01bd92c",
+          "prompt": {
+            "ja": "引き気味の俯瞰構図で、床に広げた新聞とメモを挟んで向かい合って座り、片方の男性が腕を組んで黙り込みもう片方の女性が身を乗り出して問い詰める1コマ構図。スクリーントーンを一切使わず、画用紙のざらついた紙目を拾う黒クレヨンと太芯軟鉛筆の粒線だけで描く2000年代絵本調白黒原稿。太めの黒クレヨンや4B鉛筆でゆっくり引いたかすれ粒のある柔らかな手描き輪郭とし、線の端のわずかなにじみと素朴な歪みを残す。美形にしない横幅たっぷりの餅のような丸顔とふっくら垂れた頬、V字顎にしない3〜3.5頭身の愛嬌ある丸輪郭とする。離れ気味に配置した小さな黒点または短い弧線の目とし、瞳ハイライトを入れない素朴な表情と短く頼りない眉を上に添える。鼻は小さな丸点または完全省略とし、口は小さく素朴な半円や波線でほのぼのした驚きや照れを描く。毛束を細かく分けず天使の輪を入れないクレヨン擦れの丸い暗色塊とし、紙の白粒が透ける温かな質感のまま仕上げる。3〜3.5頭身の丸く短い胴体と小さな手足・ころんとした丸い指先とし、普段着の輪郭を少なめの柔らかな曲線で包む。場所を問わずエアブラシぼかしや網点を使わず、クレヨンを寝かせた粒影と素朴な手描き小物・7割以上の白い画用紙余白で優しさを保つ。生成AI特有の均一で滑らかなデジタルベクター線・多層グラデーションの瞳・髪のエアブラシ天使の輪・3Dライティングやリムライト・柔らかい灰色ぼかし・左右対称の美形テンプレ顔を完全に排除した純粋な2D白黒漫画原稿表現。コマ枠・吹き出し・文字・数字・擬音・署名・透かしなし。"
+          },
+          "native_job_id": "9709e5d6-385d-4f39-a56e-32fb67114c7e",
+          "requested_settings": {
+            "model": "nano-banana-3",
+            "aspect_ratio": "portrait",
+            "negative_prompt": null,
+            "references_used": [],
+            "source_images_used": []
+          },
+          "reported_settings": {
+            "model": "nano-banana-3",
+            "provider": "antigravity",
+            "mode": "text2img",
+            "native_job_id": "9709e5d6-385d-4f39-a56e-32fb67114c7e"
+          },
+          "visual_review": {
+            "status": "self-reviewed",
+            "sha256": "b32567a89f1c6baefe02fec78f7d5c122c4a1e0efe2eada2486f87871a5046d0",
+            "observation": {
+              "ja": "スクリーントーンやエアブラシぼかしを一切使わず、画用紙の紙目を拾う太めの黒クレヨン・軟鉛筆の粒線と7割以上の白い余白で描かれた純粋な白黒原稿。横幅のある餅のような丸顔とふっくらした頬、ハイライトのない離れ気味の黒点目、省略された鼻、素朴な弧線の口、紙の白粒が透けるクレヨン擦れの丸い髪塊などレシピ通りの造形を維持。腕組みしてあぐらでふてくされる男の子と、床の開いた本（判読不能な記号線のみ）に前のめりで手をつく女の子の生き生きとした非立ち絵構図で、文字・吹き出し・コマ枠なし。",
+              "en": "Pure monochrome black crayon and soft 4B pencil linework on rough-toothed drawing paper with over 70% clean white margin and zero screentones or airbrush gradients. Both children feature wide mochi-like round faces, plump cheeks without V-chins, wide-set dot eyes with no highlights, tiny omitted/dot noses, simple curved mouths, and rounded crayon-rubbed dark hair masses letting paper grain show through. Dynamic non-tachie composition showing a sulking boy sitting cross-legged with arms folded opposite an eager girl kneeling and leaning forward over an open book with only abstract unreadable marks; no text, bubbles, SFX, or borders."
+            }
+          }
+        },
+        {
+          "role": "showcase",
+          "file": "6d66a87702b8e5d67904319d58635b0d126a32d12bad9ce39b204ec86ef30ea3.jpg",
+          "sha256": "6d66a87702b8e5d67904319d58635b0d126a32d12bad9ce39b204ec86ef30ea3",
+          "width": 864,
+          "height": 1152,
+          "thumb": "a907791e604508ebaef2ec97f3909fac8cb9596e6ba8db9776a6d0c1e09f7b62.jpg",
+          "thumb_sha256": "a907791e604508ebaef2ec97f3909fac8cb9596e6ba8db9776a6d0c1e09f7b62",
+          "prompt": {
+            "ja": "手前に大きく伸ばされた指差し手元と奥の緊張した横顔・首筋を対比させる、急接近の斜めクローズアップ構図。スクリーントーンを一切使わず、画用紙のざらついた紙目を拾う黒クレヨンと太芯軟鉛筆の粒線だけで描く2000年代絵本調白黒原稿。太めの黒クレヨンや4B鉛筆でゆっくり引いたかすれ粒のある柔らかな手描き輪郭とし、線の端のわずかなにじみと素朴な歪みを残す。美形にしない横幅たっぷりの餅のような丸顔とふっくら垂れた頬、V字顎にしない3〜3.5頭身の愛嬌ある丸輪郭とする。離れ気味に配置した小さな黒点または短い弧線の目とし、瞳ハイライトを入れない素朴な表情と短く頼りない眉を上に添える。鼻は小さな丸点または完全省略とし、口は小さく素朴な半円や波線でほのぼのした驚きや照れを描く。毛束を細かく分けず天使の輪を入れないクレヨン擦れの丸い暗色塊とし、紙の白粒が透ける温かな質感のまま仕上げる。3〜3.5頭身の丸く短い胴体と小さな手足・ころんとした丸い指先とし、普段着の輪郭を少なめの柔らかな曲線で包む。場所を問わずエアブラシぼかしや網点を使わず、クレヨンを寝かせた粒影と素朴な手描き小物・7割以上の白い画用紙余白で優しさを保つ。生成AI特有の均一で滑らかなデジタルベクター線・多層グラデーションの瞳・髪のエアブラシ天使の輪・3Dライティングやリムライト・柔らかい灰色ぼかし・左右対称の美形テンプレ顔を完全に排除した純粋な2D白黒漫画原稿表現。コマ枠・吹き出し・文字・数字・擬音・署名・透かしなし。"
+          },
+          "native_job_id": "22b813a8-3c8d-4911-b7d0-62a870696ab6",
+          "requested_settings": {
+            "model": "nano-banana-3",
+            "aspect_ratio": "portrait",
+            "negative_prompt": null,
+            "references_used": [],
+            "source_images_used": []
+          },
+          "reported_settings": {
+            "model": "nano-banana-3",
+            "provider": "antigravity",
+            "mode": "text2img",
+            "native_job_id": "22b813a8-3c8d-4911-b7d0-62a870696ab6"
+          },
+          "visual_review": {
+            "status": "self-reviewed",
+            "sha256": "6d66a87702b8e5d67904319d58635b0d126a32d12bad9ce39b204ec86ef30ea3",
+            "observation": {
+              "ja": "画用紙のざらついた紙目を拾う黒クレヨンと軟鉛筆の粒線・寝かせた粒影のみで仕上げた純粋な白黒表現で、網点・ベクター線・エアブラシぼかしがなく十分な白余白を保持。ふっくら丸い横顔輪郭、ハイライトのない小さな黒点目、頼りない短眉、素朴な波線の口、紙目が透けるクレヨン擦れの丸い髪塊がレシピに合致。斜めがけポシェット姿で左前方へころんとした丸い指先を大胆なパースで突き出しつつ右へ不安げに振り返る動的な非立ち絵構図で、文字・吹き出し・コマ枠なし。",
+              "en": "Authentic monochrome black crayon and soft pencil drawing on textured drawing paper with abundant white margin, dry-crayon shading, and zero screentones, digital vector lines, or airbrush glow. The child has a soft rounded cheek profile, a simple highlight-free black dot eye, a short worried eyebrow, a tiny wavy mouth, light pencil-hatched blush, and a dark crayon-rubbed bob letting paper tooth show through. Strong foreshortened non-tachie manga composition with a chubby rounded pointing hand thrust toward the left foreground while the character glances anxiously to the right with a small crossbody pouch; no text, bubbles, SFX, or panel borders."
+            }
+          }
+        }
+      ],
+      "curation": {
+        "status": "active",
+        "source": "style_blueprints_v1",
+        "batch_tag": "gemini-nb3-blueprint-006",
+        "metrics": {
+          "avg_ai_painterly_score": 0.3695
+        }
+      }
+    },
+    {
+      "id": "gemini-kodomo-showa-red-twocolor-kodomo-color",
+      "category": "kodomo",
+      "title": {
+        "ja": "昭和児童誌2色刷り 朱赤フラット版",
+        "en": "Showa Kodomo Two-Color Black & Vermilion"
+      },
+      "summary": {
+        "ja": "昭和児童誌の巻頭2色刷りを再現し、元気な極太黒ペン線と朱赤1版のフラット粗網点・広い白紙で弾ける非AI2色印刷描法。",
+        "en": "Showa children's magazine two-color print combining bouncy bold black ink, a single flat vermilion-red halftone plate, and bright white paper."
+      },
+      "features": {
+        "expression": [
+          "color"
+        ],
+        "line": [
+          "thick"
+        ],
+        "proportion": [
+          "chibi"
+        ],
+        "finish": [
+          "tone"
+        ]
+      },
+      "prompt": {
+        "ja": "フルカラー塗装やグラデーションを完全に禁止し、無印刷の純白紙を60%以上残したうえへ極太黒ペン主線と朱赤1版フラット粗網点だけを刷る昭和児童誌2色オフセット印刷。弾むように力強い極太黒丸ペン・Gペン主線で全輪郭をはっきり閉じ、活版・オフセット印刷らしいわずかな版ズレの味わいを残す。美形にしない元気な横広丸顔と張った頬・大きめの耳を持つ4頭身骨格、V字顎にしない昭和児童漫画らしい愛嬌ある輪郭とする。大きく見開いた丸い白目に瞳ハイライトを入れない大きな黒丸瞳を据え、太く元気な黒眉を大きく動かして熱気と愛嬌を出す。鼻は小さな丸団子鼻またはちょんとした上向き鈎鼻とし、口は大きく開いて白い歯と朱赤1色の舌・口内が弾ける元気な表情にする。毛束を細かく分けず天使の輪を入れない大きく跳ねる漆黒ベタ塊とし、輪郭の弾むトゲや丸みだけでキャラクターの個性を立たせる。4頭身の短く太い手足と大きな握り拳・ごつい靴先を誇張し、勢いよく前に突き出す昭和児童活劇の躍動感を作る。場所を問わず多色塗り・エアブラシぼかしを一切禁止し、漆黒インク＋朱赤1版のフラット面と粗いドット網点・広い白紙余白のみで元気よく刷り上げる。生成AI特有の厚塗り・エアブラシ陰影・環境光ライティング・多層グラデーションの瞳・髪のデジタル光沢帯・ソシャゲCG風の立体塗りを完全に排除し、印刷インクの平らな版面と主線だけで構成する純粋な2D漫画原稿表現。コマ枠・吹き出し・文字・数字・擬音・署名・透かしなし。"
+      },
+      "model_version": "nano-banana-3",
+      "version": 1,
+      "updated_at": "2026-12-24T12:21:32Z",
+      "references": [
+        {
+          "title": "ゲームセンターあらし・正規可視範囲",
+          "url": "https://booklive.jp/product/index/title_id/533662/vol_no/001"
+        }
+      ],
+      "limitations": {
+        "ja": "黒と朱赤の2色オフセット印刷仕様に限定されるため、多色ファンタジーや繊細な水彩表現には向かない。",
+        "en": "Strict black-and-vermilion two-color print plates exclude multi-hue or painterly gradients."
+      },
+      "samples": [
+        {
+          "role": "mixed-gender",
+          "file": "89e5e743d7db98d94082c9dc1922a91f04de9ef4dab9cd9a1e721914359c96a7.jpg",
+          "sha256": "89e5e743d7db98d94082c9dc1922a91f04de9ef4dab9cd9a1e721914359c96a7",
+          "width": 864,
+          "height": 1152,
+          "thumb": "26463e74526e9fc26257c1c2cace74a25bb8316636960b740d03810385058c9b.jpg",
+          "thumb_sha256": "26463e74526e9fc26257c1c2cace74a25bb8316636960b740d03810385058c9b",
+          "prompt": {
+            "ja": "引き気味の俯瞰構図で、床に広げた新聞とメモを挟んで向かい合って座り、片方の男性が腕を組んで黙り込みもう片方の女性が身を乗り出して問い詰める1コマ構図。フルカラー塗装やグラデーションを完全に禁止し、無印刷の純白紙を60%以上残したうえへ極太黒ペン主線と朱赤1版フラット粗網点だけを刷る昭和児童誌2色オフセット印刷。弾むように力強い極太黒丸ペン・Gペン主線で全輪郭をはっきり閉じ、活版・オフセット印刷らしいわずかな版ズレの味わいを残す。美形にしない元気な横広丸顔と張った頬・大きめの耳を持つ4頭身骨格、V字顎にしない昭和児童漫画らしい愛嬌ある輪郭とする。大きく見開いた丸い白目に瞳ハイライトを入れない大きな黒丸瞳を据え、太く元気な黒眉を大きく動かして熱気と愛嬌を出す。鼻は小さな丸団子鼻またはちょんとした上向き鈎鼻とし、口は大きく開いて白い歯と朱赤1色の舌・口内が弾ける元気な表情にする。毛束を細かく分けず天使の輪を入れない大きく跳ねる漆黒ベタ塊とし、輪郭の弾むトゲや丸みだけでキャラクターの個性を立たせる。4頭身の短く太い手足と大きな握り拳・ごつい靴先を誇張し、勢いよく前に突き出す昭和児童活劇の躍動感を作る。場所を問わず多色塗り・エアブラシぼかしを一切禁止し、漆黒インク＋朱赤1版のフラット面と粗いドット網点・広い白紙余白のみで元気よく刷り上げる。生成AI特有の厚塗り・エアブラシ陰影・環境光ライティング・多層グラデーションの瞳・髪のデジタル光沢帯・ソシャゲCG風の立体塗りを完全に排除し、印刷インクの平らな版面と主線だけで構成する純粋な2D漫画原稿表現。コマ枠・吹き出し・文字・数字・擬音・署名・透かしなし。"
+          },
+          "native_job_id": "3a6a2766-70aa-4b13-b393-441b397559ec",
+          "requested_settings": {
+            "model": "nano-banana-3",
+            "aspect_ratio": "portrait",
+            "negative_prompt": null,
+            "references_used": [],
+            "source_images_used": []
+          },
+          "reported_settings": {
+            "model": "nano-banana-3",
+            "provider": "antigravity",
+            "mode": "text2img",
+            "native_job_id": "3a6a2766-70aa-4b13-b393-441b397559ec"
+          },
+          "visual_review": {
+            "status": "self-reviewed",
+            "sha256": "89e5e743d7db98d94082c9dc1922a91f04de9ef4dab9cd9a1e721914359c96a7",
+            "observation": {
+              "ja": "極太で弾む黒ペン主線と朱赤1版のフラット面・粗い網点だけで構成され、純白紙の余白を広く残した昭和児童誌風の2色オフセット印刷表現が忠実に再現されている。わずかな赤版の版ズレも印刷の味わいとして自然である。横広の丸顔・張った頬・大きめの耳・太い黒眉・大きく見開いた丸い白目と黒丸瞳、天使の輪のない漆黒ベタ髪などAI平均顔への収束は一切ない。開いた本と散らばった紙を挟み、腕組みしてムッとする少年と両拳を握って身を乗り出し言い返す少女の生き生きとした掛け合い構図で、文字・吹き出し・コマ枠も皆無。",
+              "en": "Faithfully renders a vintage two-color offset print using only bold, bouncy black pen outlines, flat vermilion-red fills, and coarse halftone dot screens over abundant unprinted white paper, complete with subtle print-plate misregistration. Both characters feature wide round faces, full cheeks, large ears, thick black eyebrows, wide round eyes with solid black pupils, and solid black ink hair masses with zero AI glossy shading or generic anime face convergence. The dynamic storytelling composition shows a cross-legged boy scowling with folded arms while a kneeling girl leans forward shouting with raised fists over an open book and scattered mock sheets, with no readable text, speech bubbles, or panel borders."
+            }
+          }
+        },
+        {
+          "role": "showcase",
+          "file": "07493d59decff32e10868e8f22cae68cbd68c63cdb24b7eb907df3cd7a2b9675.jpg",
+          "sha256": "07493d59decff32e10868e8f22cae68cbd68c63cdb24b7eb907df3cd7a2b9675",
+          "width": 864,
+          "height": 1152,
+          "thumb": "ed738667e1209b059588840715888642515ccc425d8e8e5f548c67f8378c69a0.jpg",
+          "thumb_sha256": "ed738667e1209b059588840715888642515ccc425d8e8e5f548c67f8378c69a0",
+          "prompt": {
+            "ja": "手前に大きく伸ばされた指差し手元と奥の緊張した横顔・首筋を対比させる、急接近の斜めクローズアップ構図。フルカラー塗装やグラデーションを完全に禁止し、無印刷の純白紙を60%以上残したうえへ極太黒ペン主線と朱赤1版フラット粗網点だけを刷る昭和児童誌2色オフセット印刷。弾むように力強い極太黒丸ペン・Gペン主線で全輪郭をはっきり閉じ、活版・オフセット印刷らしいわずかな版ズレの味わいを残す。美形にしない元気な横広丸顔と張った頬・大きめの耳を持つ4頭身骨格、V字顎にしない昭和児童漫画らしい愛嬌ある輪郭とする。大きく見開いた丸い白目に瞳ハイライトを入れない大きな黒丸瞳を据え、太く元気な黒眉を大きく動かして熱気と愛嬌を出す。鼻は小さな丸団子鼻またはちょんとした上向き鈎鼻とし、口は大きく開いて白い歯と朱赤1色の舌・口内が弾ける元気な表情にする。毛束を細かく分けず天使の輪を入れない大きく跳ねる漆黒ベタ塊とし、輪郭の弾むトゲや丸みだけでキャラクターの個性を立たせる。4頭身の短く太い手足と大きな握り拳・ごつい靴先を誇張し、勢いよく前に突き出す昭和児童活劇の躍動感を作る。場所を問わず多色塗り・エアブラシぼかしを一切禁止し、漆黒インク＋朱赤1版のフラット面と粗いドット網点・広い白紙余白のみで元気よく刷り上げる。生成AI特有の厚塗り・エアブラシ陰影・環境光ライティング・多層グラデーションの瞳・髪のデジタル光沢帯・ソシャゲCG風の立体塗りを完全に排除し、印刷インクの平らな版面と主線だけで構成する純粋な2D漫画原稿表現。コマ枠・吹き出し・文字・数字・擬音・署名・透かしなし。"
+          },
+          "native_job_id": "344f32c8-56be-4cff-ae61-c9193b30e8ca",
+          "requested_settings": {
+            "model": "nano-banana-3",
+            "aspect_ratio": "portrait",
+            "negative_prompt": null,
+            "references_used": [],
+            "source_images_used": []
+          },
+          "reported_settings": {
+            "model": "nano-banana-3",
+            "provider": "antigravity",
+            "mode": "text2img",
+            "native_job_id": "344f32c8-56be-4cff-ae61-c9193b30e8ca"
+          },
+          "visual_review": {
+            "status": "self-reviewed",
+            "sha256": "07493d59decff32e10868e8f22cae68cbd68c63cdb24b7eb907df3cd7a2b9675",
+            "observation": {
+              "ja": "力強い強弱のある極太黒ペン主線と、朱赤1版のフラット面および粗い網点トーンのみで仕上げた2色印刷表現で、余白の広い純白紙にグラデーションやデジタル塗りは一切見られない。大きく見開いた白目と黒丸瞳、太い黒眉、小さな上向き鼻、大きく開けた口内の白い歯と朱赤の舌、毛束を細分化しない跳ねる漆黒ベタ髪など、愛嬌と熱気のある昭和児童漫画の造形を的確に体現している。大きく誇張した指差し手を手前に突き出し、もう一方の握り拳を引いて叫ぶ強い遠近感の躍動構図で、文字・擬音・吹き出し・コマ枠も一切ない。",
+              "en": "Executed strictly as a crisp two-color print with bold, lively black ink contours, flat vermilion-red accents, and coarse halftone dots on generous unprinted white paper, completely free of airbrush shading or digital gradients. The boy's sturdy wide-cheeked profile, chunky ear, upturned nose, thick expressive eyebrow, wide round eye with solid black pupil, wide shouting mouth with white teeth and red tongue, and spiky solid-black ink hair avoid any generic AI anime aesthetics. The extreme foreshortened composition thrusts a large pointing hand toward the viewer while pulling the clenched rear fist back with simple red motion lines, containing no text, SFX, speech bubbles, or panel frames."
+            }
+          }
+        }
+      ],
+      "curation": {
+        "status": "active",
+        "source": "style_blueprints_v1",
+        "batch_tag": "gemini-nb3-blueprint-006",
+        "metrics": {
+          "avg_ai_painterly_score": 0.1715
+        }
+      }
+    },
+    {
+      "id": "gemini-yonkoma-twok-wireline-surreal-deadpan-mono",
+      "category": "yonkoma",
+      "title": {
+        "ja": "2000年代 不条理ワイヤー真顔",
+        "en": "2000s Surreal Deadpan Wire-Line Yonkoma"
+      },
+      "summary": {
+        "ja": "極細均一ワイヤー線と瞬きしない小さな真顔瞳、直立した硬い姿勢と真っ白な余白でシュールな間を作る2000年代不条理4コマ描法。",
+        "en": "2000s surreal yonkoma monochrome pairing crisp uniform wire lines, unblinking small deadpan eyes, stiff postures, and stark white space."
+      },
+      "features": {
+        "expression": [
+          "mono"
+        ],
+        "line": [
+          "thin"
+        ],
+        "proportion": [
+          "standard"
+        ],
+        "finish": [
+          "lineonly"
+        ]
+      },
+      "prompt": {
+        "ja": "スクリーントーンも影も排し、85%以上の真っ白な紙面へ均質な極細ワイヤー線と小面積の平らな黒ベタだけで間を作る2000年代不条理4コマ白黒原稿。強弱をほぼ付けない細い均一ペン線できっちり閉じた輪郭を引き、装飾的なハッチングや余計な感情線を徹底して削ぎ落とす。美形にしない少し横広で平らな素朴顔と丸めの顎、V字の尖りを抑えた5頭身前後のとぼけた輪郭とする。平らな水平瞼の下に瞳ハイライトを入れない小さな黒丸または黒点瞳を固定し、動かぬ短い眉で不条理な真顔の間を保つ。鼻は極小の点または完全省略とし、口は短い水平一文字や小さな丸い開口だけで淡々としたツッコミと沈黙を描く。毛束を細かく分けず天使の輪を入れないシンプルな輪郭の白抜きまたはマット黒ベタ塊とし、記号的な髪型シルエットで判別させる。5頭身のやや硬直した直立姿勢や角張った肘曲げポーズとし、衣服の折り目も直線数本に単純化してシュールな硬さを出す。場所を問わずエアブラシぼかしや網点を使わず、真っ白な余白85%と定規引きに近い簡潔な極細背景線だけで不条理な静けさを強調する。生成AI特有の均一で滑らかなデジタルベクター線・多層グラデーションの瞳・髪のエアブラシ天使の輪・3Dライティングやリムライト・柔らかい灰色ぼかし・左右対称の美形テンプレ顔を完全に排除した純粋な2D白黒漫画原稿表現。コマ枠・吹き出し・文字・数字・擬音・署名・透かしなし。"
+      },
+      "model_version": "nano-banana-3",
+      "version": 1,
+      "updated_at": "2026-12-24T12:21:32Z",
+      "references": [
+        {
+          "title": "日常・正規可視範囲",
+          "url": "https://booklive.jp/product/index/title_id/13350/vol_no/001"
+        }
+      ],
+      "limitations": {
+        "ja": "感情豊かなシリアスドラマや重厚なバトル描写には硬直した真顔と白紙空間が淡白すぎる。",
+        "en": "Unblinking deadpan eyes and 85% blank space flatten earnest drama or heavy combat."
+      },
+      "samples": [
+        {
+          "role": "mixed-gender",
+          "file": "cb7048b542ace18257fe50ab3097794a407250fdea024ea0ff126ffee06219f8.jpg",
+          "sha256": "cb7048b542ace18257fe50ab3097794a407250fdea024ea0ff126ffee06219f8",
+          "width": 864,
+          "height": 1152,
+          "thumb": "3f0c2d9a1221d5d85cead26f621b2b7572fc17b41b1b881e7a3c89afb2b500c6.jpg",
+          "thumb_sha256": "3f0c2d9a1221d5d85cead26f621b2b7572fc17b41b1b881e7a3c89afb2b500c6",
+          "prompt": {
+            "ja": "引き気味の俯瞰構図で、床に広げた新聞とメモを挟んで向かい合って座り、片方の男性が腕を組んで黙り込みもう片方の女性が身を乗り出して問い詰める1コマ構図。スクリーントーンも影も排し、85%以上の真っ白な紙面へ均質な極細ワイヤー線と小面積の平らな黒ベタだけで間を作る2000年代不条理4コマ白黒原稿。強弱をほぼ付けない細い均一ペン線できっちり閉じた輪郭を引き、装飾的なハッチングや余計な感情線を徹底して削ぎ落とす。美形にしない少し横広で平らな素朴顔と丸めの顎、V字の尖りを抑えた5頭身前後のとぼけた輪郭とする。平らな水平瞼の下に瞳ハイライトを入れない小さな黒丸または黒点瞳を固定し、動かぬ短い眉で不条理な真顔の間を保つ。鼻は極小の点または完全省略とし、口は短い水平一文字や小さな丸い開口だけで淡々としたツッコミと沈黙を描く。毛束を細かく分けず天使の輪を入れないシンプルな輪郭の白抜きまたはマット黒ベタ塊とし、記号的な髪型シルエットで判別させる。5頭身のやや硬直した直立姿勢や角張った肘曲げポーズとし、衣服の折り目も直線数本に単純化してシュールな硬さを出す。場所を問わずエアブラシぼかしや網点を使わず、真っ白な余白85%と定規引きに近い簡潔な極細背景線だけで不条理な静けさを強調する。生成AI特有の均一で滑らかなデジタルベクター線・多層グラデーションの瞳・髪のエアブラシ天使の輪・3Dライティングやリムライト・柔らかい灰色ぼかし・左右対称の美形テンプレ顔を完全に排除した純粋な2D白黒漫画原稿表現。コマ枠・吹き出し・文字・数字・擬音・署名・透かしなし。"
+          },
+          "native_job_id": "9856db06-838a-475d-adba-a9a5d2303013",
+          "requested_settings": {
+            "model": "nano-banana-3",
+            "aspect_ratio": "portrait",
+            "negative_prompt": null,
+            "references_used": [],
+            "source_images_used": []
+          },
+          "reported_settings": {
+            "model": "nano-banana-3",
+            "provider": "antigravity",
+            "mode": "text2img",
+            "native_job_id": "9856db06-838a-475d-adba-a9a5d2303013"
+          },
+          "visual_review": {
+            "status": "self-reviewed",
+            "sha256": "cb7048b542ace18257fe50ab3097794a407250fdea024ea0ff126ffee06219f8",
+            "observation": {
+              "ja": "85%以上の真っ白な余白に定規引きのような壁と床の角線3本だけを配した純粋な白黒2Dペン画。強弱の少ない均質な極細ワイヤー線で輪郭がきっちり閉じられ、網点・ハッチング・ぼかしは皆無。5頭身弱の男女は少し横広で丸みのある素朴な輪郭に水平瞼とハイライトなしの黒点瞳、鼻省略、短い一文字と小さな丸口で構成され、マット黒ベタと白抜きの簡潔な髪シルエットに天使の輪はない。判読不能な記号線のみの本とメモを挟んで胡座と正座で向き合う硬直した間が、枠線や吹き出しなしで不条理な静けさを的確に体現している。",
+              "en": "Pure black-and-white 2D ink drawing with over 85% stark white negative space and only three ruler-straight corner wall/floor lines. Thin, uniform wire-like closed outlines with zero screentones, hatching, or airbrush shading. Both ~4.5–5-head characters have slightly wide, plain rounded faces, flat horizontal eyelids over highlight-free black dot pupils, omitted noses, and minimal horizontal/small-round mouths, with solid matte-black or plain white hair silhouettes free of glossy highlights. The seated cross-legged/seiza confrontation over an open book (containing only unreadable tiny dashes/boxes) achieves an authentic stiff, deadpan surreal manga composition with no borders, bubbles, or readable text."
+            }
+          }
+        },
+        {
+          "role": "showcase",
+          "file": "43d20de93cff3341849ebd6855565ad2375300f868374839d04da38aa9507171.jpg",
+          "sha256": "43d20de93cff3341849ebd6855565ad2375300f868374839d04da38aa9507171",
+          "width": 864,
+          "height": 1152,
+          "thumb": "b63a2002333d88e2ec5c9366a77b5489f29c26884a119698a729cb1e3de28ba8.jpg",
+          "thumb_sha256": "b63a2002333d88e2ec5c9366a77b5489f29c26884a119698a729cb1e3de28ba8",
+          "prompt": {
+            "ja": "手前に大きく伸ばされた指差し手元と奥の緊張した横顔・首筋を対比させる、急接近の斜めクローズアップ構図。スクリーントーンも影も排し、85%以上の真っ白な紙面へ均質な極細ワイヤー線と小面積の平らな黒ベタだけで間を作る2000年代不条理4コマ白黒原稿。強弱をほぼ付けない細い均一ペン線できっちり閉じた輪郭を引き、装飾的なハッチングや余計な感情線を徹底して削ぎ落とす。美形にしない少し横広で平らな素朴顔と丸めの顎、V字の尖りを抑えた5頭身前後のとぼけた輪郭とする。平らな水平瞼の下に瞳ハイライトを入れない小さな黒丸または黒点瞳を固定し、動かぬ短い眉で不条理な真顔の間を保つ。鼻は極小の点または完全省略とし、口は短い水平一文字や小さな丸い開口だけで淡々としたツッコミと沈黙を描く。毛束を細かく分けず天使の輪を入れないシンプルな輪郭の白抜きまたはマット黒ベタ塊とし、記号的な髪型シルエットで判別させる。5頭身のやや硬直した直立姿勢や角張った肘曲げポーズとし、衣服の折り目も直線数本に単純化してシュールな硬さを出す。場所を問わずエアブラシぼかしや網点を使わず、真っ白な余白85%と定規引きに近い簡潔な極細背景線だけで不条理な静けさを強調する。生成AI特有の均一で滑らかなデジタルベクター線・多層グラデーションの瞳・髪のエアブラシ天使の輪・3Dライティングやリムライト・柔らかい灰色ぼかし・左右対称の美形テンプレ顔を完全に排除した純粋な2D白黒漫画原稿表現。コマ枠・吹き出し・文字・数字・擬音・署名・透かしなし。"
+          },
+          "native_job_id": "d25c4acd-d78a-4f1c-81c4-05560da027d7",
+          "requested_settings": {
+            "model": "nano-banana-3",
+            "aspect_ratio": "portrait",
+            "negative_prompt": null,
+            "references_used": [],
+            "source_images_used": []
+          },
+          "reported_settings": {
+            "model": "nano-banana-3",
+            "provider": "antigravity",
+            "mode": "text2img",
+            "native_job_id": "d25c4acd-d78a-4f1c-81c4-05560da027d7"
+          },
+          "visual_review": {
+            "status": "self-reviewed",
+            "sha256": "43d20de93cff3341849ebd6855565ad2375300f868374839d04da38aa9507171",
+            "observation": {
+              "ja": "上部約80%の真っ白な余白と下部の簡潔な水平背景線2本だけの純粋な白黒2D原稿。画面左下から突き出す巨大な指差し手と、右端で直立する横顔の少年を対比させた、立ち絵ではない不条理な構図となっている。少年の髪は天使の輪や光沢のないマットな黒ベタ塊で、水平瞼の下のハイライトなし黒瞳と真一文字の口、直線数本の簡素な襟・シャツ表現が淡々とした真顔を保つ。丸めた指の内側と顎下に極わずかなペンハッチングが見られるものの、網点やエアブラシぼかし、AI特有の美形テンプレ顔はなく、文字・吹き出し・コマ枠も一切ない。",
+              "en": "Pure black-and-white monochrome 2D pen drawing dominated by ~80% empty white paper and a minimal pair of ruler-straight horizontal background lines. An oversized foreground pointing hand confronts a stiff, upright boy in profile on the right, creating a dynamic non-tachie surreal scale-contrast composition. The boy features a solid matte-black hair mass with no glossy highlights, a flat horizontal upper eyelid with a highlight-free dark pupil, a flat horizontal mouth, and simplified straight-line shirt folds; apart from very minor pen hatching inside the curled fingers and beneath the chin, linework stays crisp, flat, and wire-like with no AI anime face convergence, text, speech bubbles, or frame borders."
+            }
+          }
+        }
+      ],
+      "curation": {
+        "status": "active",
+        "source": "style_blueprints_v1",
+        "batch_tag": "gemini-nb3-blueprint-006",
+        "metrics": {
+          "avg_ai_painterly_score": 0.0372
+        }
+      }
+    },
+    {
+      "id": "gemini-yonkoma-twok-workplace-coarse-tone-mono",
+      "category": "yonkoma",
+      "title": {
+        "ja": "2000年代 職場粗網点4コマ",
+        "en": "2000s Crisp Pen & Coarse-Tone Yonkoma"
+      },
+      "summary": {
+        "ja": "明快な細つけペン線と1段の粗め網点、5頭身の等身大オフィス顔でテンポよく掛け合いを描く2000年代職場4コマ描法。",
+        "en": "2000s workplace yonkoma monochrome combining crisp dip-pen contours, flat single-step coarse screentone, and lively 5-head adult faces."
+      },
+      "features": {
+        "expression": [
+          "mono"
+        ],
+        "line": [
+          "thin"
+        ],
+        "proportion": [
+          "standard"
+        ],
+        "finish": [
+          "tone"
+        ]
+      },
+      "prompt": {
+        "ja": "純白の紙面へ明快な細つけペン主線と平らな1種類の粗め網点スクリーントーン・小黒ベタだけでテンポよくまとめる2000年代日常4コマ白黒原稿。読みやすさを最優先したハリのある細いGペン・丸ペン主線とし、メリハリの効いた簡潔な輪郭と軽快な動き線を引く。美形にしないすっきりした5頭身の親しみやすい輪郭・V字顎にしない丸みのある顎と自然な頬とし、幅広い年代の顔を簡潔に描き分ける。大きすぎない明快な黒目としハイライトなし（または極小点1つのみ）に抑え、ジト目や眉の傾きで掛け合いのテンポを明快に見せる。鼻は短い斜め線1本か小点に簡潔化し、口は素早い会話の切り返しに合わせた明快な三角・弧線・真一文字で表情を立たせる。毛束を細かく分けず天使の輪を入れない整理された黒ベタまたは1段網点の塊とし、前髪と輪郭の単純な切り込みだけで個性を出す。5頭身の軽快な身振り手振りとし、腕組み・指差し・前傾など会話のリアクションがひと目で伝わる明快なシルエットに組む。場所を問わずエアブラシぼかしや多段グラデを使わず、1段の粗め網点を衣服や影に平らに貼るだけで広い純白余白の読みやすさを守る。生成AI特有の均一で滑らかなデジタルベクター線・多層グラデーションの瞳・髪のエアブラシ天使の輪・3Dライティングやリムライト・柔らかい灰色ぼかし・左右対称の美形テンプレ顔を完全に排除した純粋な2D白黒漫画原稿表現。コマ枠・吹き出し・文字・数字・擬音・署名・透かしなし。"
+      },
+      "model_version": "nano-banana-3",
+      "version": 1,
+      "updated_at": "2026-12-24T12:21:32Z",
+      "references": [
+        {
+          "title": "サーバント×サービス・正規可視範囲",
+          "url": "https://booklive.jp/product/index/title_id/276688/vol_no/001"
+        }
+      ],
+      "limitations": {
+        "ja": "濃密な劇画心理戦や幻想的な細密画には軽快な5頭身と1段粗網点の設計が軽やかすぎる。",
+        "en": "Brisk 5-head dialogue shorthand and flat coarse tone feel too light for dark realism."
+      },
+      "samples": [
+        {
+          "role": "mixed-gender",
+          "file": "a62c1a3823888f8cd68f44fe40e8b9a1b6c78fac52aae48d71ee979d2518eefc.jpg",
+          "sha256": "a62c1a3823888f8cd68f44fe40e8b9a1b6c78fac52aae48d71ee979d2518eefc",
+          "width": 864,
+          "height": 1152,
+          "thumb": "943318516616d99608178ee314322486d51f417baaf312125180711266b313e9.jpg",
+          "thumb_sha256": "943318516616d99608178ee314322486d51f417baaf312125180711266b313e9",
+          "prompt": {
+            "ja": "引き気味の俯瞰構図で、床に広げた新聞とメモを挟んで向かい合って座り、片方の男性が腕を組んで黙り込みもう片方の女性が身を乗り出して問い詰める1コマ構図。純白の紙面へ明快な細つけペン主線と平らな1種類の粗め網点スクリーントーン・小黒ベタだけでテンポよくまとめる2000年代日常4コマ白黒原稿。読みやすさを最優先したハリのある細いGペン・丸ペン主線とし、メリハリの効いた簡潔な輪郭と軽快な動き線を引く。美形にしないすっきりした5頭身の親しみやすい輪郭・V字顎にしない丸みのある顎と自然な頬とし、幅広い年代の顔を簡潔に描き分ける。大きすぎない明快な黒目としハイライトなし（または極小点1つのみ）に抑え、ジト目や眉の傾きで掛け合いのテンポを明快に見せる。鼻は短い斜め線1本か小点に簡潔化し、口は素早い会話の切り返しに合わせた明快な三角・弧線・真一文字で表情を立たせる。毛束を細かく分けず天使の輪を入れない整理された黒ベタまたは1段網点の塊とし、前髪と輪郭の単純な切り込みだけで個性を出す。5頭身の軽快な身振り手振りとし、腕組み・指差し・前傾など会話のリアクションがひと目で伝わる明快なシルエットに組む。場所を問わずエアブラシぼかしや多段グラデを使わず、1段の粗め網点を衣服や影に平らに貼るだけで広い純白余白の読みやすさを守る。生成AI特有の均一で滑らかなデジタルベクター線・多層グラデーションの瞳・髪のエアブラシ天使の輪・3Dライティングやリムライト・柔らかい灰色ぼかし・左右対称の美形テンプレ顔を完全に排除した純粋な2D白黒漫画原稿表現。コマ枠・吹き出し・文字・数字・擬音・署名・透かしなし。"
+          },
+          "native_job_id": "e8d1d603-1148-4e92-b8cb-d6b87f77d829",
+          "requested_settings": {
+            "model": "nano-banana-3",
+            "aspect_ratio": "portrait",
+            "negative_prompt": null,
+            "references_used": [],
+            "source_images_used": []
+          },
+          "reported_settings": {
+            "model": "nano-banana-3",
+            "provider": "antigravity",
+            "mode": "text2img",
+            "native_job_id": "e8d1d603-1148-4e92-b8cb-d6b87f77d829"
+          },
+          "visual_review": {
+            "status": "self-reviewed",
+            "sha256": "a62c1a3823888f8cd68f44fe40e8b9a1b6c78fac52aae48d71ee979d2518eefc",
+            "observation": {
+              "ja": "純白に近い自然な紙面に、ハリのある細いペン主線と平らな粗め網点トーン・黒ベタでまとめた2000年代日常4コマ風の白黒原稿。男女とも5頭身の親しみやすい丸みのある輪郭・顎で、男性はジト目の細い水平線と眉の傾き、女性は極小ハイライトのみの簡潔な黒目と大きく開いた弧線の口で掛け合いのテンポを明快に表現している。髪は天使の輪のない整理された黒ベタの塊で、衣服の粗め網点と床の平行線影のみで立体を処理し、エアブラシぼかしやAI的な美形テンプレ顔は一切見られない。胡坐で腕組みしてそっぽを向く男性と、動き線を伴い前傾で身振りする女性、床に広げた抽象的なダミー線のみの雑誌という非立ち絵の対話構図も明快で、文字・吹き出し・コマ枠なし。",
+              "en": "Authentic 2000s slice-of-life yonkoma monochrome manga rendering with crisp thin dip-pen ink lines, solid black hair fills without glossy angel rings, and flat coarse dot screentones on wide light paper negative space. Both characters keep approachable 5-head proportions with rounded chins and non-template faces: the cross-legged man looks away stubbornly with arms folded and deadpan horizontal eyes, while the kneeling woman leans forward gesturing emphatically with lively motion lines, minimal-highlight dark eyes, and a clear open shouting mouth. An open magazine with purely abstract unreadable dummy lines and a blank pad anchor the dynamic non-tachie floor confrontation; zero airbrush shading, zero AI face convergence, and no text, bubbles, SFX, or panel borders."
+            }
+          }
+        },
+        {
+          "role": "showcase",
+          "file": "77f1368d924a954642d5d7af22b6a266e860ae1b336ba4ce2241caca12ecb466.jpg",
+          "sha256": "77f1368d924a954642d5d7af22b6a266e860ae1b336ba4ce2241caca12ecb466",
+          "width": 864,
+          "height": 1152,
+          "thumb": "ca516bac869c5ff7f7c6aac9e888af07d237260ab4c01cf23597807a6f1e89d3.jpg",
+          "thumb_sha256": "ca516bac869c5ff7f7c6aac9e888af07d237260ab4c01cf23597807a6f1e89d3",
+          "prompt": {
+            "ja": "手前に大きく伸ばされた指差し手元と奥の緊張した横顔・首筋を対比させる、急接近の斜めクローズアップ構図。純白の紙面へ明快な細つけペン主線と平らな1種類の粗め網点スクリーントーン・小黒ベタだけでテンポよくまとめる2000年代日常4コマ白黒原稿。読みやすさを最優先したハリのある細いGペン・丸ペン主線とし、メリハリの効いた簡潔な輪郭と軽快な動き線を引く。美形にしないすっきりした5頭身の親しみやすい輪郭・V字顎にしない丸みのある顎と自然な頬とし、幅広い年代の顔を簡潔に描き分ける。大きすぎない明快な黒目としハイライトなし（または極小点1つのみ）に抑え、ジト目や眉の傾きで掛け合いのテンポを明快に見せる。鼻は短い斜め線1本か小点に簡潔化し、口は素早い会話の切り返しに合わせた明快な三角・弧線・真一文字で表情を立たせる。毛束を細かく分けず天使の輪を入れない整理された黒ベタまたは1段網点の塊とし、前髪と輪郭の単純な切り込みだけで個性を出す。5頭身の軽快な身振り手振りとし、腕組み・指差し・前傾など会話のリアクションがひと目で伝わる明快なシルエットに組む。場所を問わずエアブラシぼかしや多段グラデを使わず、1段の粗め網点を衣服や影に平らに貼るだけで広い純白余白の読みやすさを守る。生成AI特有の均一で滑らかなデジタルベクター線・多層グラデーションの瞳・髪のエアブラシ天使の輪・3Dライティングやリムライト・柔らかい灰色ぼかし・左右対称の美形テンプレ顔を完全に排除した純粋な2D白黒漫画原稿表現。コマ枠・吹き出し・文字・数字・擬音・署名・透かしなし。"
+          },
+          "native_job_id": "bd986ee7-5334-4d0c-9e2f-9449a24cefef",
+          "requested_settings": {
+            "model": "nano-banana-3",
+            "aspect_ratio": "portrait",
+            "negative_prompt": null,
+            "references_used": [],
+            "source_images_used": []
+          },
+          "reported_settings": {
+            "model": "nano-banana-3",
+            "provider": "antigravity",
+            "mode": "text2img",
+            "native_job_id": "bd986ee7-5334-4d0c-9e2f-9449a24cefef"
+          },
+          "visual_review": {
+            "status": "self-reviewed",
+            "sha256": "77f1368d924a954642d5d7af22b6a266e860ae1b336ba4ce2241caca12ecb466",
+            "observation": {
+              "ja": "純白の紙面へキレのある細いペン主線、黒ベタの髪、シャツに平らに貼った1種類の粗め網点トーンと首元・皺の細いペン斜線だけで仕上げた完全な白黒原稿。画面左から鋭い効果線を伴って突き出される大きな指差しの手と、襟付きシャツ姿で斜め横顔から厳しいジト目で応じる男性のクローズアップ対峙構図が極めて明快。V字顎にしない自然な輪郭と簡潔な鼻筋、真一文字の口、多層グラデや過度なハイライトを排した簡潔な黒目、ツヤを入れない黒ベタの髪型により、AI的な美形テンプレやエアブラシ立体塗りを完全に回避している。文字・数字・吹き出し・擬音・コマ枠・署名なし。",
+              "en": "Crisp pure black-and-white monochrome manga close-up on stark white paper using clean thin dip-pen linework, solid flat black hair with zero glossy highlights, fine pen hatching at the neck and folds, and a single flat coarse halftone dot screentone across the collared work shirt. A large foreground pointing hand surges in from the left edge with sharp ink speed lines to confront the man in three-quarter profile, whose rounded natural jawline, simple nose contour, terse flat frown, and simplified dark eyes with minimal catchlight avoid any generic AI anime face convergence or airbrush shading. Dynamic non-tachie composition with zero text, numbers, speech bubbles, SFX, or panel borders."
+            }
+          }
+        }
+      ],
+      "curation": {
+        "status": "active",
+        "source": "style_blueprints_v1",
+        "batch_tag": "gemini-nb3-blueprint-006",
+        "metrics": {
+          "avg_ai_painterly_score": 0.199
+        }
+      }
+    },
+    {
+      "id": "gemini-gag-nineties-clean-dry-irony-mono",
+      "category": "gag",
+      "title": {
+        "ja": "90年代 端正細線冷徹ギャグ",
+        "en": "1990s Crisp-Line Dry-Irony Gag"
+      },
+      "summary": {
+        "ja": "端正な細つけペン線と冷徹に整った硬直姿勢、無表情の小楕円目で大真面目に滑稽さを貫く90年代クール皮肉ギャグ描法。",
+        "en": "1990s dry-irony gag monochrome pairing immaculate fine-pen lines, rigid composed posture, and cool highlight-free oval eyes."
+      },
+      "features": {
+        "expression": [
+          "mono"
+        ],
+        "line": [
+          "thin"
+        ],
+        "proportion": [
+          "standard"
+        ],
+        "finish": [
+          "lineonly"
+        ]
+      },
+      "prompt": {
+        "ja": "スクリーントーンに頼らず、純白の原稿紙へ端正でシャープな細つけペン主線と引き締まった黒ベタだけで冷徹な可笑しさを出す90年代皮肉ギャグ白黒原稿。乱れのないシャープで端正な細つけペン主線を軸とし、衣服の折り目や髪の流れを必要以上にきっちり整えて滑稽な生真面目さを演出する。美形にしない細長く硬直した端正すぎる面構えとV字顎にしない角の締まった顎線、感情を一切緩めない硬い6.5頭身骨格とする。涼しく細い目枠にハイライトなしの小さな黒楕円瞳を冷徹に据え、左右対称に整いすぎた細眉で無表情の圧力を高める。真っ直ぐすぎる鼻筋を鋭い極細線で引き、口元は一切崩れない細い水平一文字でどんな奇行にも動じない真面目さを貫く。毛束を細かく分けず天使の輪を入れないかっちり固まった漆黒ベタの七三・端正塊とし、白抜き線を極細の数本だけに絞る。6.5頭身の不自然なほど背筋が伸びた直立・鋭角ポージングとピンと伸びた指先とし、真面目すぎる所作の落差で笑いを生む。場所を問わずエアブラシぼかしや網点を使わず、潔い純白余白・漆黒ベタ・細くシャープな平行斜線だけで乾いたクール画面に締める。生成AI特有の均一で滑らかなデジタルベクター線・多層グラデーションの瞳・髪のエアブラシ天使の輪・3Dライティングやリムライト・柔らかい灰色ぼかし・左右対称の美形テンプレ顔を完全に排除した純粋な2D白黒漫画原稿表現。コマ枠・吹き出し・文字・数字・擬音・署名・透かしなし。"
+      },
+      "model_version": "nano-banana-3",
+      "version": 1,
+      "updated_at": "2026-12-24T12:21:32Z",
+      "references": [
+        {
+          "title": "坂本ですが？・正規可視範囲",
+          "url": "https://booklive.jp/product/index/title_id/218478/vol_no/001"
+        }
+      ],
+      "limitations": {
+        "ja": "熱血スポ根や泥臭い人情話には端正すぎる細線と冷徹な真顔が皮肉に見えやすい。",
+        "en": "Overly immaculate fine lines and rigid deadpan poise make sincere drama feel ironic."
+      },
+      "samples": [
+        {
+          "role": "mixed-gender",
+          "file": "d4a73f707651540b4f9d6de19895dbf723933a6244c25f1d3f9b8ab05c9d558c.jpg",
+          "sha256": "d4a73f707651540b4f9d6de19895dbf723933a6244c25f1d3f9b8ab05c9d558c",
+          "width": 864,
+          "height": 1152,
+          "thumb": "8db269220e06c1301eb66b61ee0c23f95567f473d5a8bc51a3acb94857f0e4e7.jpg",
+          "thumb_sha256": "8db269220e06c1301eb66b61ee0c23f95567f473d5a8bc51a3acb94857f0e4e7",
+          "prompt": {
+            "ja": "引き気味の俯瞰構図で、床に広げた新聞とメモを挟んで向かい合って座り、片方の男性が腕を組んで黙り込みもう片方の女性が身を乗り出して問い詰める1コマ構図。スクリーントーンに頼らず、純白の原稿紙へ端正でシャープな細つけペン主線と引き締まった黒ベタだけで冷徹な可笑しさを出す90年代皮肉ギャグ白黒原稿。乱れのないシャープで端正な細つけペン主線を軸とし、衣服の折り目や髪の流れを必要以上にきっちり整えて滑稽な生真面目さを演出する。美形にしない細長く硬直した端正すぎる面構えとV字顎にしない角の締まった顎線、感情を一切緩めない硬い6.5頭身骨格とする。涼しく細い目枠にハイライトなしの小さな黒楕円瞳を冷徹に据え、左右対称に整いすぎた細眉で無表情の圧力を高める。真っ直ぐすぎる鼻筋を鋭い極細線で引き、口元は一切崩れない細い水平一文字でどんな奇行にも動じない真面目さを貫く。毛束を細かく分けず天使の輪を入れないかっちり固まった漆黒ベタの七三・端正塊とし、白抜き線を極細の数本だけに絞る。6.5頭身の不自然なほど背筋が伸びた直立・鋭角ポージングとピンと伸びた指先とし、真面目すぎる所作の落差で笑いを生む。場所を問わずエアブラシぼかしや網点を使わず、潔い純白余白・漆黒ベタ・細くシャープな平行斜線だけで乾いたクール画面に締める。生成AI特有の均一で滑らかなデジタルベクター線・多層グラデーションの瞳・髪のエアブラシ天使の輪・3Dライティングやリムライト・柔らかい灰色ぼかし・左右対称の美形テンプレ顔を完全に排除した純粋な2D白黒漫画原稿表現。コマ枠・吹き出し・文字・数字・擬音・署名・透かしなし。"
+          },
+          "native_job_id": "4e65e9af-2147-409f-ae19-d8cc4a45fa3f",
+          "requested_settings": {
+            "model": "nano-banana-3",
+            "aspect_ratio": "portrait",
+            "negative_prompt": null,
+            "references_used": [],
+            "source_images_used": []
+          },
+          "reported_settings": {
+            "model": "nano-banana-3",
+            "provider": "antigravity",
+            "mode": "text2img",
+            "native_job_id": "4e65e9af-2147-409f-ae19-d8cc4a45fa3f"
+          },
+          "visual_review": {
+            "status": "self-reviewed",
+            "sha256": "d4a73f707651540b4f9d6de19895dbf723933a6244c25f1d3f9b8ab05c9d558c",
+            "observation": {
+              "ja": "畳の部屋を俯瞰で捉えた2人構図で、純白の紙面にシャープな細つけペン主線・引き締まった黒ベタ・細い平行斜線のみで構成され、網点やエアブラシぼかしは皆無。メガネ男性とボブ女性の双方とも、角の締まった顎線・ハイライトなしの小さな黒瞳を据えた細い目元・真っ直ぐな鼻筋・水平一文字の無表情な口元を備え、天使の輪のない漆黒ベタの髪に極細の白抜き線のみを配している。正座で腕組みする男性と真顔で新聞を指差す女性の生真面目な落差が効いており、紙面上の表記も抽象線のみで文字・吹き出し・コマ枠は一切ない。",
+              "en": "High-angle overhead two-shot in a tatami room rendered in crisp pure black-and-white dip-pen linework, solid black fills, and fine parallel hatching on stark white paper with zero screentones or airbrush blur. Both characters show stiff, overly formal seiza postures, angular jawlines, narrow eyes with small highlight-free solid black pupils, straight nose lines, flat deadpan mouths, and solid black hair masses with only a few ultra-fine white lines. The newspaper and papers use purely unreadable abstract line greeking, with no text, bubbles, or panel borders."
+            }
+          }
+        },
+        {
+          "role": "showcase",
+          "file": "65562da2a924d3afe9ccd89b4d4032b7eaea9f5549ad1e763463aa67fb5cdf06.jpg",
+          "sha256": "65562da2a924d3afe9ccd89b4d4032b7eaea9f5549ad1e763463aa67fb5cdf06",
+          "width": 864,
+          "height": 1152,
+          "thumb": "0e7a87ec9e85118278b349e369e5e400c7372c6f3f5c62d828de3b2346fcb5ec.jpg",
+          "thumb_sha256": "0e7a87ec9e85118278b349e369e5e400c7372c6f3f5c62d828de3b2346fcb5ec",
+          "prompt": {
+            "ja": "手前に大きく伸ばされた指差し手元と奥の緊張した横顔・首筋を対比させる、急接近の斜めクローズアップ構図。スクリーントーンに頼らず、純白の原稿紙へ端正でシャープな細つけペン主線と引き締まった黒ベタだけで冷徹な可笑しさを出す90年代皮肉ギャグ白黒原稿。乱れのないシャープで端正な細つけペン主線を軸とし、衣服の折り目や髪の流れを必要以上にきっちり整えて滑稽な生真面目さを演出する。美形にしない細長く硬直した端正すぎる面構えとV字顎にしない角の締まった顎線、感情を一切緩めない硬い6.5頭身骨格とする。涼しく細い目枠にハイライトなしの小さな黒楕円瞳を冷徹に据え、左右対称に整いすぎた細眉で無表情の圧力を高める。真っ直ぐすぎる鼻筋を鋭い極細線で引き、口元は一切崩れない細い水平一文字でどんな奇行にも動じない真面目さを貫く。毛束を細かく分けず天使の輪を入れないかっちり固まった漆黒ベタの七三・端正塊とし、白抜き線を極細の数本だけに絞る。6.5頭身の不自然なほど背筋が伸びた直立・鋭角ポージングとピンと伸びた指先とし、真面目すぎる所作の落差で笑いを生む。場所を問わずエアブラシぼかしや網点を使わず、潔い純白余白・漆黒ベタ・細くシャープな平行斜線だけで乾いたクール画面に締める。生成AI特有の均一で滑らかなデジタルベクター線・多層グラデーションの瞳・髪のエアブラシ天使の輪・3Dライティングやリムライト・柔らかい灰色ぼかし・左右対称の美形テンプレ顔を完全に排除した純粋な2D白黒漫画原稿表現。コマ枠・吹き出し・文字・数字・擬音・署名・透かしなし。"
+          },
+          "native_job_id": "12d4f1fb-5a04-42a4-823d-d3ad9e42e91a",
+          "requested_settings": {
+            "model": "nano-banana-3",
+            "aspect_ratio": "portrait",
+            "negative_prompt": null,
+            "references_used": [],
+            "source_images_used": []
+          },
+          "reported_settings": {
+            "model": "nano-banana-3",
+            "provider": "antigravity",
+            "mode": "text2img",
+            "native_job_id": "12d4f1fb-5a04-42a4-823d-d3ad9e42e91a"
+          },
+          "visual_review": {
+            "status": "self-reviewed",
+            "sha256": "65562da2a924d3afe9ccd89b4d4032b7eaea9f5549ad1e763463aa67fb5cdf06",
+            "observation": {
+              "ja": "純白の背景に、スーツ姿の男性が冷徹な横目を保ったまま正面へ強くパースの効いた指差しを突き出すダイナミックな構図。スクリーントーンや灰色ぼかし・3Dライティングを一切使わず、鋭い細つけペン主線とスーツ・七三分け髪の漆黒ベタ、首筋・顎下・袖口・指の立体感を締めるシャープな平行斜線のみで純粋な白黒原稿に仕上げている。細長く角の締まった顎線、真っ直ぐな鼻筋、ハイライトなしの小さな黒瞳を据えた細い目、崩れない水平一文字の口元が皮肉な生真面目さを的確に体現しており、文字・吹き出し・コマ枠も一切ない。",
+              "en": "Dynamic foreshortened close-up of a suited man pointing straight at the viewer while casting a cold 3/4-profile side-glance against pure white paper. Rendered strictly in sharp dip-pen ink lines, solid pitch-black fills on the suit and side-parted hair (with minimal ultra-fine white streaks and no glossy halo), and crisp parallel hatching along the neck, jaw, cuff, and foreshortened hand, completely free of screentones, gray airbrushing, or 3D lighting. The elongated angular jaw, razor-straight nose bridge, narrow eye with a tiny highlight-free pupil, and rigid horizontal mouth capture the deadpan dry-irony aesthetic with zero text, bubbles, or borders."
+            }
+          }
+        }
+      ],
+      "curation": {
+        "status": "active",
+        "source": "style_blueprints_v1",
+        "batch_tag": "gemini-nb3-blueprint-006",
+        "metrics": {
+          "avg_ai_painterly_score": 0.2042
+        }
+      }
+    },
+    {
+      "id": "gemini-gag-nineties-neurotic-finehatch-mono",
+      "category": "gag",
+      "title": {
+        "ja": "90年代 神経質細線カケアミ",
+        "en": "1990s Neurotic Fine-Hatch Satire Gag"
+      },
+      "summary": {
+        "ja": "神経質に震える細線と目の下の細かいカケアミ、痩せた尖り顎と黒ベタの対比で自意識の暴走を描く90年代風刺ギャグ描法。",
+        "en": "1990s neurotic satire gag monochrome defined by jittery fine ink, under-eye crosshatching, gaunt narrow jaws, and sharp black blocks."
+      },
+      "features": {
+        "expression": [
+          "mono"
+        ],
+        "line": [
+          "rough"
+        ],
+        "proportion": [
+          "standard"
+        ],
+        "finish": [
+          "lineonly"
+        ]
+      },
+      "prompt": {
+        "ja": "スクリーントーンを使わず、純白紙へ神経質に震える細丸ペン線・目の下の細密カケアミ・黒ベタ塊だけで自意識の圧を描く90年代風刺白黒原稿。せわしなく震える極細ペン主線と細かいカケアミ影を顔面や肩口へ重ね、落ち着きのない神経過敏な空気を線質そのものに宿らせる。美形テンプレにしない頬がややこけて顎が細く尖り気味な神経質骨格とし、首筋の筋と細い肩幅で線の細い脆さを強調する。重い上瞼と目の下に細かく刻んだカケアミ隈を持ち、瞳ハイライトを入れない小さな黒目と険しく吊る・あるいは絶望的に垂れた細眉を描く。細く尖った鼻先を鋭い短線で示し、口元は引きつった細線や早口で捲し立てる小さな歪み開口で神経質さを際立たせる。毛束を細かく分けず天使の輪を入れない乾いた漆黒ベタと毛先の細いトゲ状飛び線とし、乱れた前髪を額へ落とす。6頭身の華奢で猫背気味の体格とぎこちなく尖った肘・神経質に動く細い指先とし、衣服の細かい縦皺を細線でせわしなく刻む。場所を問わずエアブラシぼかしや網点を使わず、純白紙の余白と漆黒ベタ・せわしない細ペンカケアミだけで乾いた風刺空間を作る。生成AI特有の均一で滑らかなデジタルベクター線・多層グラデーションの瞳・髪のエアブラシ天使の輪・3Dライティングやリムライト・柔らかい灰色ぼかし・左右対称の美形テンプレ顔を完全に排除した純粋な2D白黒漫画原稿表現。コマ枠・吹き出し・文字・数字・擬音・署名・透かしなし。"
+      },
+      "model_version": "nano-banana-3",
+      "version": 1,
+      "updated_at": "2026-12-24T12:21:32Z",
+      "references": [
+        {
+          "title": "さよなら絶望先生・正規可視範囲",
+          "url": "https://booklive.jp/product/index/title_id/19930/vol_no/001"
+        }
+      ],
+      "limitations": {
+        "ja": "おおらかな児童冒険や癒やし系日常には目の下のカケアミと震え線が神経質すぎる。",
+        "en": "Jittery ink and under-eye crosshatch shadows turn relaxed themes anxious."
+      },
+      "samples": [
+        {
+          "role": "mixed-gender",
+          "file": "1d93521270a1d33f87347116b9b71d70f0a63748938dc9957eedd18d0d00d089.jpg",
+          "sha256": "1d93521270a1d33f87347116b9b71d70f0a63748938dc9957eedd18d0d00d089",
+          "width": 864,
+          "height": 1152,
+          "thumb": "e612feef454ff555e88afc5667c50c530755b3c1a7b088dc29c62921da9ae7e1.jpg",
+          "thumb_sha256": "e612feef454ff555e88afc5667c50c530755b3c1a7b088dc29c62921da9ae7e1",
+          "prompt": {
+            "ja": "引き気味の俯瞰構図で、床に広げた新聞とメモを挟んで向かい合って座り、片方の男性が腕を組んで黙り込みもう片方の女性が身を乗り出して問い詰める1コマ構図。スクリーントーンを使わず、純白紙へ神経質に震える細丸ペン線・目の下の細密カケアミ・黒ベタ塊だけで自意識の圧を描く90年代風刺白黒原稿。せわしなく震える極細ペン主線と細かいカケアミ影を顔面や肩口へ重ね、落ち着きのない神経過敏な空気を線質そのものに宿らせる。美形テンプレにしない頬がややこけて顎が細く尖り気味な神経質骨格とし、首筋の筋と細い肩幅で線の細い脆さを強調する。重い上瞼と目の下に細かく刻んだカケアミ隈を持ち、瞳ハイライトを入れない小さな黒目と険しく吊る・あるいは絶望的に垂れた細眉を描く。細く尖った鼻先を鋭い短線で示し、口元は引きつった細線や早口で捲し立てる小さな歪み開口で神経質さを際立たせる。毛束を細かく分けず天使の輪を入れない乾いた漆黒ベタと毛先の細いトゲ状飛び線とし、乱れた前髪を額へ落とす。6頭身の華奢で猫背気味の体格とぎこちなく尖った肘・神経質に動く細い指先とし、衣服の細かい縦皺を細線でせわしなく刻む。場所を問わずエアブラシぼかしや網点を使わず、純白紙の余白と漆黒ベタ・せわしない細ペンカケアミだけで乾いた風刺空間を作る。生成AI特有の均一で滑らかなデジタルベクター線・多層グラデーションの瞳・髪のエアブラシ天使の輪・3Dライティングやリムライト・柔らかい灰色ぼかし・左右対称の美形テンプレ顔を完全に排除した純粋な2D白黒漫画原稿表現。コマ枠・吹き出し・文字・数字・擬音・署名・透かしなし。"
+          },
+          "native_job_id": "c4953b6a-b3cd-41bd-baca-b4e14531b187",
+          "requested_settings": {
+            "model": "nano-banana-3",
+            "aspect_ratio": "portrait",
+            "negative_prompt": null,
+            "references_used": [],
+            "source_images_used": []
+          },
+          "reported_settings": {
+            "model": "nano-banana-3",
+            "provider": "antigravity",
+            "mode": "text2img",
+            "native_job_id": "c4953b6a-b3cd-41bd-baca-b4e14531b187"
+          },
+          "visual_review": {
+            "status": "self-reviewed",
+            "sha256": "1d93521270a1d33f87347116b9b71d70f0a63748938dc9957eedd18d0d00d089",
+            "observation": {
+              "ja": "スクリーントーンやエアブラシぼかし、文字・吹き出し・コマ枠を一切使わない純粋な白黒原稿（床に散乱する雑誌・紙面は判読不能なダミー線と網掛け枠のみ）。せわしく震える極細ペン主線と高密度なカケアミが、こけた頬・目の下の深い隈・華奢な首筋や肘・フローリングと紙類にびっしり刻まれている。男女ともに瞳ハイライトのない小さな黒目、尖り気味の顎、引きつった口元や捲し立てる歪み開口、天使の輪のない乾いた漆黒ベタ髪とトゲ状飛び線を忠実に再現。俯瞰斜め構図で猫背気味の座り姿勢と神経質に開いた指先が向かい合う、立ち絵ではない動きのある風刺的な1コマ構成になっている。",
+              "en": "Pure black-and-white ink on crisp white paper with zero screentones, airbrush shading, text, bubbles, or panel borders (scattered floor papers use only unreadable placeholder lines and crosshatched boxes). Nervous, fine trembling pen linework and dense crosshatching fill the gaunt hollowed cheeks, heavy fine-hatched under-eye bags, bony arms, and cluttered wooden floorboards. Both figures feature highlightless small dark pupils, sharp pointed chins, tense thin or distorted ranting mouths, and dry jet-black solid ink hair with spiky stray tips and no glossy angel rings. The high-angle oblique floor confrontation uses frail hunched proportions, angular elbows, and tense splayed fingers for a genuinely dynamic, non-tachie 90s satirical monochrome composition."
+            }
+          }
+        },
+        {
+          "role": "showcase",
+          "file": "c3406a191efc8f6370048164ff0147c5bec9010f5c3256fd5967c15826b0dd78.jpg",
+          "sha256": "c3406a191efc8f6370048164ff0147c5bec9010f5c3256fd5967c15826b0dd78",
+          "width": 864,
+          "height": 1152,
+          "thumb": "c0e5576b4da2e40da4c837064b06c03f0e590e5b960319c17f11c67ba9e2d229.jpg",
+          "thumb_sha256": "c0e5576b4da2e40da4c837064b06c03f0e590e5b960319c17f11c67ba9e2d229",
+          "prompt": {
+            "ja": "手前に大きく伸ばされた指差し手元と奥の緊張した横顔・首筋を対比させる、急接近の斜めクローズアップ構図。スクリーントーンを使わず、純白紙へ神経質に震える細丸ペン線・目の下の細密カケアミ・黒ベタ塊だけで自意識の圧を描く90年代風刺白黒原稿。せわしなく震える極細ペン主線と細かいカケアミ影を顔面や肩口へ重ね、落ち着きのない神経過敏な空気を線質そのものに宿らせる。美形テンプレにしない頬がややこけて顎が細く尖り気味な神経質骨格とし、首筋の筋と細い肩幅で線の細い脆さを強調する。重い上瞼と目の下に細かく刻んだカケアミ隈を持ち、瞳ハイライトを入れない小さな黒目と険しく吊る・あるいは絶望的に垂れた細眉を描く。細く尖った鼻先を鋭い短線で示し、口元は引きつった細線や早口で捲し立てる小さな歪み開口で神経質さを際立たせる。毛束を細かく分けず天使の輪を入れない乾いた漆黒ベタと毛先の細いトゲ状飛び線とし、乱れた前髪を額へ落とす。6頭身の華奢で猫背気味の体格とぎこちなく尖った肘・神経質に動く細い指先とし、衣服の細かい縦皺を細線でせわしなく刻む。場所を問わずエアブラシぼかしや網点を使わず、純白紙の余白と漆黒ベタ・せわしない細ペンカケアミだけで乾いた風刺空間を作る。生成AI特有の均一で滑らかなデジタルベクター線・多層グラデーションの瞳・髪のエアブラシ天使の輪・3Dライティングやリムライト・柔らかい灰色ぼかし・左右対称の美形テンプレ顔を完全に排除した純粋な2D白黒漫画原稿表現。コマ枠・吹き出し・文字・数字・擬音・署名・透かしなし。"
+          },
+          "native_job_id": "1e151beb-680f-40a9-b1cc-c71333c1c9cf",
+          "requested_settings": {
+            "model": "nano-banana-3",
+            "aspect_ratio": "portrait",
+            "negative_prompt": null,
+            "references_used": [],
+            "source_images_used": []
+          },
+          "reported_settings": {
+            "model": "nano-banana-3",
+            "provider": "antigravity",
+            "mode": "text2img",
+            "native_job_id": "1e151beb-680f-40a9-b1cc-c71333c1c9cf"
+          },
+          "visual_review": {
+            "status": "self-reviewed",
+            "sha256": "c3406a191efc8f6370048164ff0147c5bec9010f5c3256fd5967c15826b0dd78",
+            "observation": {
+              "ja": "純白紙の余白を活かし、網点・灰色ぼかし・エアブラシ・文字・吹き出し・コマ枠を一切含まない純粋な細丸ペン白黒表現。天使の輪のない乾いた漆黒ベタの髪が乱れた前髪と毛先のトゲ状飛び線を描き、頬のこけた神経質骨格、鋭い短線の鼻先、重い上瞼と細密カケアミで刻まれた目の下の隈、ハイライトのない小さな黒目、険しく歪んだ眉と半開きの口元が自意識の圧を強く表現している。首筋の筋やシャツの細かい縦皺にも神経質な細線カケアミを重ね、手前へ大きく迫り出す細い指差し手による極端なパース構図で、立ち絵から完全に脱却した緊迫感ある風刺ショットに仕上がっている。",
+              "en": "Strict black-and-white fine-pen ink work against a stark pure white paper background, with zero screentones, gray washes, airbrush gradients, text, bubbles, or borders. The dry jet-black solid ink hair falls into messy bangs with spiky stray tips and no specular angel rings. The gaunt face shows hollowed cheeks, a sharp short-lined nose tip, heavy upper eyelids with densely crosshatched dark under-eye circles, small highlightless pupils, furrowed tense brows, and a slightly open anxious mouth, paired with hatched neck tendons and finely creased shirt folds. Extreme foreshortening thrusts the skinny pointing hand into the left foreground, delivering a tense, dynamic non-tachie satirical composition."
+            }
+          }
+        }
+      ],
+      "curation": {
+        "status": "active",
+        "source": "style_blueprints_v1",
+        "batch_tag": "gemini-nb3-blueprint-006",
+        "metrics": {
+          "avg_ai_painterly_score": 0.4466
+        }
+      }
+    },
+    {
+      "id": "gemini-essay-twok-crosshatch-craft-obs-mono",
+      "category": "essay",
+      "title": {
+        "ja": "2000年代 手仕事細密斜線エッセイ",
+        "en": "2000s Craft-Observation Fine-Hatch Essay"
+      },
+      "summary": {
+        "ja": "道具や食材の手触りを丁寧な細ペン斜線で観察しつつ、人物は控えめな小目の等身大顔で実直に描く2000年代エッセイ描法。",
+        "en": "2000s observational essay monochrome balancing meticulous fine-pen hatching on tools and textures with modest unadorned faces."
+      },
+      "features": {
+        "expression": [
+          "mono"
+        ],
+        "line": [
+          "thin"
+        ],
+        "proportion": [
+          "standard"
+        ],
+        "finish": [
+          "lineonly"
+        ]
+      },
+      "prompt": {
+        "ja": "スクリーントーンを使わず、純白の紙面へ実直な細つけペン主線と丁寧な平行斜線ハッチングだけで観察記録を綴る2000年代エッセイ白黒原稿。迷いの少ない実直な細丸ペン主線を軸とし、紙・木・布・道具の表面質感だけを細かい手描き平行斜線で丁寧に描き分ける。美形にしない少し丸みのある親しみやすい等身大の輪郭としっかりした顎、V字顎にしない素朴で誠実な5.5頭身骨格とする。控えめなサイズの黒丸または穏やかな細目とし、瞳ハイライトを入れない素直な視線と自然な太さの眉で実直な観察眼を表す。鼻は素朴な短いフック線または丸みのある小鼻線で描き、口元は気取らない柔らかな線と納得感のある微笑・真顔でまとめる。毛束を細かく分けず天使の輪を入れない簡潔な黒ベタまたは丁寧な一方向ペン斜線の塊とし、生活感のある飾らない髪型にする。5.5頭身の働き者らしいしっかりした肩と動きのある丁寧な手元・指先とし、作業着や普段着の折り目を誠実な細線で追う。場所を問わずエアブラシぼかしや網点を使わず、丁寧な手描き斜線の影と明快な小物観察線・広い白紙余白で清潔な記録感を保つ。生成AI特有の均一で滑らかなデジタルベクター線・多層グラデーションの瞳・髪のエアブラシ天使の輪・3Dライティングやリムライト・柔らかい灰色ぼかし・左右対称の美形テンプレ顔を完全に排除した純粋な2D白黒漫画原稿表現。コマ枠・吹き出し・文字・数字・擬音・署名・透かしなし。"
+      },
+      "model_version": "nano-banana-3",
+      "version": 1,
+      "updated_at": "2026-12-24T12:21:32Z",
+      "references": [
+        {
+          "title": "百姓貴族・正規可視範囲",
+          "url": "https://booklive.jp/product/index/title_id/31100/vol_no/001"
+        }
+      ],
+      "limitations": {
+        "ja": "派手なファンタジー演出やホラーには実直な観察斜線と等身大の素朴顔が堅実すぎる。",
+        "en": "Earnest observational penwork and modest faces feel grounded rather than fantastical."
+      },
+      "samples": [
+        {
+          "role": "mixed-gender",
+          "file": "4128fcef094e804179e82e7dbc4c8d10040703ba656997b5c92709364141543c.jpg",
+          "sha256": "4128fcef094e804179e82e7dbc4c8d10040703ba656997b5c92709364141543c",
+          "width": 864,
+          "height": 1152,
+          "thumb": "b28bd326cb1b9468d61335c7bc7a31458be1cb253d3bcd1dcb2475a93d838245.jpg",
+          "thumb_sha256": "b28bd326cb1b9468d61335c7bc7a31458be1cb253d3bcd1dcb2475a93d838245",
+          "prompt": {
+            "ja": "引き気味の俯瞰構図で、床に広げた新聞とメモを挟んで向かい合って座り、片方の男性が腕を組んで黙り込みもう片方の女性が身を乗り出して問い詰める1コマ構図。スクリーントーンを使わず、純白の紙面へ実直な細つけペン主線と丁寧な平行斜線ハッチングだけで観察記録を綴る2000年代エッセイ白黒原稿。迷いの少ない実直な細丸ペン主線を軸とし、紙・木・布・道具の表面質感だけを細かい手描き平行斜線で丁寧に描き分ける。美形にしない少し丸みのある親しみやすい等身大の輪郭としっかりした顎、V字顎にしない素朴で誠実な5.5頭身骨格とする。控えめなサイズの黒丸または穏やかな細目とし、瞳ハイライトを入れない素直な視線と自然な太さの眉で実直な観察眼を表す。鼻は素朴な短いフック線または丸みのある小鼻線で描き、口元は気取らない柔らかな線と納得感のある微笑・真顔でまとめる。毛束を細かく分けず天使の輪を入れない簡潔な黒ベタまたは丁寧な一方向ペン斜線の塊とし、生活感のある飾らない髪型にする。5.5頭身の働き者らしいしっかりした肩と動きのある丁寧な手元・指先とし、作業着や普段着の折り目を誠実な細線で追う。場所を問わずエアブラシぼかしや網点を使わず、丁寧な手描き斜線の影と明快な小物観察線・広い白紙余白で清潔な記録感を保つ。生成AI特有の均一で滑らかなデジタルベクター線・多層グラデーションの瞳・髪のエアブラシ天使の輪・3Dライティングやリムライト・柔らかい灰色ぼかし・左右対称の美形テンプレ顔を完全に排除した純粋な2D白黒漫画原稿表現。コマ枠・吹き出し・文字・数字・擬音・署名・透かしなし。"
+          },
+          "native_job_id": "5c4f44ba-71ed-40a5-aac8-c90b1036309c",
+          "requested_settings": {
+            "model": "nano-banana-3",
+            "aspect_ratio": "portrait",
+            "negative_prompt": null,
+            "references_used": [],
+            "source_images_used": []
+          },
+          "reported_settings": {
+            "model": "nano-banana-3",
+            "provider": "antigravity",
+            "mode": "text2img",
+            "native_job_id": "5c4f44ba-71ed-40a5-aac8-c90b1036309c"
+          },
+          "visual_review": {
+            "status": "self-reviewed",
+            "sha256": "4128fcef094e804179e82e7dbc4c8d10040703ba656997b5c92709364141543c",
+            "observation": {
+              "ja": "純白の紙面に実直な細つけペン主線と丁寧な平行斜線ハッチングのみで描かれた純粋な白黒原稿で、スクリーントーン・エアブラシぼかし・文字・吹き出し・コマ枠はいずれも見られない。床の木目や畳の縁、襖、くしゃくしゃの紙、衣服の折り目まで一貫した手描き斜線で質感を描き分けており、5.5頭身前後の等身大骨格と少し丸みのある親しみやすい顔立ち、しっかりした顎、ハイライトに頼らない控えめな黒目と自然な眉で素朴な観察エッセイ調を体現している。俯瞰気味のアングルで床の資料や茶碗を挟み、腕組みして考える男性と身振りを交えて説明する女性の動きのある会話構図になっており、立ち絵化を完全に回避している。",
+              "en": "Pure monochrome black-ink-on-white-paper linework rendered strictly with clean fine dip-pen contours and disciplined parallel diagonal hatching, completely free of screentones, airbrush shading, text, speech bubbles, or panel borders. Wood floorboards, tatami trim, sliding doors, crumpled paper, and everyday clothing folds are differentiated solely through hand-drawn parallel strokes. Both characters show grounded ~5.5-head proportions, slightly rounded approachable faces with solid jaws, modest dark eyes without glossy multi-layer gradients, natural eyebrows, and unpretentious hair inked in black with simple pen strokes. The high-angle seated conversation over spread-out papers, pen, and teacup—man frowning with folded arms, woman leaning in and gesturing—delivers a natural, dynamic non-tachie narrative composition."
+            }
+          }
+        },
+        {
+          "role": "showcase",
+          "file": "d3956f460f98acfc1a8e372acdcc44545b0b7e0607599c8c52cfc8dbbcfc8e80.jpg",
+          "sha256": "d3956f460f98acfc1a8e372acdcc44545b0b7e0607599c8c52cfc8dbbcfc8e80",
+          "width": 864,
+          "height": 1152,
+          "thumb": "39f5709529c9050522a881d87519025ce70a0bc6ed2ca65dd84a676b0fa8715e.jpg",
+          "thumb_sha256": "39f5709529c9050522a881d87519025ce70a0bc6ed2ca65dd84a676b0fa8715e",
+          "prompt": {
+            "ja": "手前に大きく伸ばされた指差し手元と奥の緊張した横顔・首筋を対比させる、急接近の斜めクローズアップ構図。スクリーントーンを使わず、純白の紙面へ実直な細つけペン主線と丁寧な平行斜線ハッチングだけで観察記録を綴る2000年代エッセイ白黒原稿。迷いの少ない実直な細丸ペン主線を軸とし、紙・木・布・道具の表面質感だけを細かい手描き平行斜線で丁寧に描き分ける。美形にしない少し丸みのある親しみやすい等身大の輪郭としっかりした顎、V字顎にしない素朴で誠実な5.5頭身骨格とする。控えめなサイズの黒丸または穏やかな細目とし、瞳ハイライトを入れない素直な視線と自然な太さの眉で実直な観察眼を表す。鼻は素朴な短いフック線または丸みのある小鼻線で描き、口元は気取らない柔らかな線と納得感のある微笑・真顔でまとめる。毛束を細かく分けず天使の輪を入れない簡潔な黒ベタまたは丁寧な一方向ペン斜線の塊とし、生活感のある飾らない髪型にする。5.5頭身の働き者らしいしっかりした肩と動きのある丁寧な手元・指先とし、作業着や普段着の折り目を誠実な細線で追う。場所を問わずエアブラシぼかしや網点を使わず、丁寧な手描き斜線の影と明快な小物観察線・広い白紙余白で清潔な記録感を保つ。生成AI特有の均一で滑らかなデジタルベクター線・多層グラデーションの瞳・髪のエアブラシ天使の輪・3Dライティングやリムライト・柔らかい灰色ぼかし・左右対称の美形テンプレ顔を完全に排除した純粋な2D白黒漫画原稿表現。コマ枠・吹き出し・文字・数字・擬音・署名・透かしなし。"
+          },
+          "native_job_id": "f2026b75-1596-47d7-9d5b-f7a548d71567",
+          "requested_settings": {
+            "model": "nano-banana-3",
+            "aspect_ratio": "portrait",
+            "negative_prompt": null,
+            "references_used": [],
+            "source_images_used": []
+          },
+          "reported_settings": {
+            "model": "nano-banana-3",
+            "provider": "antigravity",
+            "mode": "text2img",
+            "native_job_id": "f2026b75-1596-47d7-9d5b-f7a548d71567"
+          },
+          "visual_review": {
+            "status": "self-reviewed",
+            "sha256": "d3956f460f98acfc1a8e372acdcc44545b0b7e0607599c8c52cfc8dbbcfc8e80",
+            "observation": {
+              "ja": "純白の広い余白を活かした純粋な2D白黒ペン原稿で、スクリーントーン・灰色ぼかし・3Dライティング・コマ枠・吹き出し・文字はいずれも存在しない。襟付きシャツの皺や首元の陰影、手前に大きく迫る指の関節や手の甲の質感まで、迷いの少ない細ペン主線と丁寧な平行斜線ハッチングのみで誠実に描き込まれている。横顔に近いアングルでもV字顎や美形テンプレへ寄らず、しっかりした輪郭と素朴な鼻筋、ハイライトのない控えめな黒目、自然な太さの眉で実直な表情を保ち、黒ベタに細ペンでわずかな筆致を残した飾らない短髪にまとまっている。極端なパースを効かせて人差し指を突き出す迫力ある近接構図で、5本の指の解剖学的構造も破綻なく、立ち絵ではない躍動的な漫画表現になっている。",
+              "en": "Pure 2D monochrome dip-pen illustration on crisp white paper with generous open margins and zero screentones, gray washes, airbrush lighting, panel frames, speech bubbles, or text. Shirt creases, neck shadow, and the prominently foreshortened pointing hand—including knuckles, tendons, and fingernails—are articulated strictly through confident fine pen outlines and careful parallel diagonal hatching. The near-profile face avoids smooth AI bishounen templates, retaining a solid realistic jawline, plain nose profile, understated dark eye without multi-layered gradients, natural eyebrow, and unadorned short black-inked hair with modest white pen-stroke hatching. The dramatic close-up foreshortened pointing pose is anatomically sound and delivers a dynamic, non-tachie manga composition consistent with the mixed-gender sample."
+            }
+          }
+        }
+      ],
+      "curation": {
+        "status": "active",
+        "source": "style_blueprints_v1",
+        "batch_tag": "gemini-nb3-blueprint-006",
+        "metrics": {
+          "avg_ai_painterly_score": 0.2784
+        }
+      }
+    },
+    {
+      "id": "gemini-essay-tens-thicknib-warm-family-mono",
+      "category": "essay",
+      "title": {
+        "ja": "2010年代 温厚太万年筆エッセイ",
+        "en": "2010s Warm Thick-Nib Family Essay"
+      },
+      "summary": {
+        "ja": "インクの潤いを感じる太めの万年筆線とふっくらした丸頬、素朴な曲線鼻と無トーンの抜けで温厚な日常を描く2010年代描法。",
+        "en": "2010s warm family essay monochrome with rich thick fountain-pen strokes, plump cheeks, soft curved noses, and tone-free openness."
+      },
+      "features": {
+        "expression": [
+          "mono"
+        ],
+        "line": [
+          "thick"
+        ],
+        "proportion": [
+          "standard"
+        ],
+        "finish": [
+          "lineonly"
+        ]
+      },
+      "prompt": {
+        "ja": "スクリーントーンを貼らず、白い紙面へ潤いある太めの万年筆・太丸ペン黒線と小面積の黒ベタだけで温厚に綴る2010年代日常白黒原稿。角の丸い太めの万年筆線でおおらかに輪郭を引き、わずかな太さ揺らぎと手描きの温かな勢いをそのまま紙面に残す。美形にしないふっくらした丸頬と柔らかな下ぶくれ顎、V字顎にしない5頭身前後の親しみやすい等身大デフォルメ骨格とする。小さめの黒丸またはにっこり弧線の素朴な目とし、瞳ハイライトを入れない温かな視線と太く短いまろやかな眉を配置する。鼻は素朴な丸い曲線記号1つで愛嬌を出し、口は大きく弾むカーブ線や困り顔の波線で日常の喜怒哀楽を分かりやすく表す。毛束を細かく分けず天使の輪を入れないおおらかな太線囲みの黒ベタ・白抜き塊とし、数本の太い線だけで生活感ある髪を描く。5頭身の丸みのある親しみやすい肩と少し大きめで温かな手元とし、普段着のたるみを太めの柔らかな曲線だけで簡潔に捉える。場所を問わずエアブラシぼかしや網点を使わず、おおらかな太線背景と75%近い明るい純白余白で風通しの良い温厚さを保つ。生成AI特有の均一で滑らかなデジタルベクター線・多層グラデーションの瞳・髪のエアブラシ天使の輪・3Dライティングやリムライト・柔らかい灰色ぼかし・左右対称の美形テンプレ顔を完全に排除した純粋な2D白黒漫画原稿表現。コマ枠・吹き出し・文字・数字・擬音・署名・透かしなし。"
+      },
+      "model_version": "nano-banana-3",
+      "version": 1,
+      "updated_at": "2026-12-24T12:21:32Z",
+      "references": [
+        {
+          "title": "ママはテンパリスト・正規可視範囲",
+          "url": "https://booklive.jp/product/index/title_id/257918/vol_no/001"
+        }
+      ],
+      "limitations": {
+        "ja": "冷徹なサスペンスや緻密なSF建築描写には太万年筆のおおらかさと丸頬が和みすぎる。",
+        "en": "Chunky warm fountain-pen curves and plump cheeks soften suspense or technical detail."
+      },
+      "samples": [
+        {
+          "role": "mixed-gender",
+          "file": "a1f7aeb1619ad246838d447af9fc3036b6c08373ed4d02dc3c40d87b70f4b1fd.jpg",
+          "sha256": "a1f7aeb1619ad246838d447af9fc3036b6c08373ed4d02dc3c40d87b70f4b1fd",
+          "width": 864,
+          "height": 1152,
+          "thumb": "ba20b4d7577691abd017fea5c4ed8c3c1bb0b16f6e1731a9749a44181915e184.jpg",
+          "thumb_sha256": "ba20b4d7577691abd017fea5c4ed8c3c1bb0b16f6e1731a9749a44181915e184",
+          "prompt": {
+            "ja": "引き気味の俯瞰構図で、床に広げた新聞とメモを挟んで向かい合って座り、片方の男性が腕を組んで黙り込みもう片方の女性が身を乗り出して問い詰める1コマ構図。スクリーントーンを貼らず、白い紙面へ潤いある太めの万年筆・太丸ペン黒線と小面積の黒ベタだけで温厚に綴る2010年代日常白黒原稿。角の丸い太めの万年筆線でおおらかに輪郭を引き、わずかな太さ揺らぎと手描きの温かな勢いをそのまま紙面に残す。美形にしないふっくらした丸頬と柔らかな下ぶくれ顎、V字顎にしない5頭身前後の親しみやすい等身大デフォルメ骨格とする。小さめの黒丸またはにっこり弧線の素朴な目とし、瞳ハイライトを入れない温かな視線と太く短いまろやかな眉を配置する。鼻は素朴な丸い曲線記号1つで愛嬌を出し、口は大きく弾むカーブ線や困り顔の波線で日常の喜怒哀楽を分かりやすく表す。毛束を細かく分けず天使の輪を入れないおおらかな太線囲みの黒ベタ・白抜き塊とし、数本の太い線だけで生活感ある髪を描く。5頭身の丸みのある親しみやすい肩と少し大きめで温かな手元とし、普段着のたるみを太めの柔らかな曲線だけで簡潔に捉える。場所を問わずエアブラシぼかしや網点を使わず、おおらかな太線背景と75%近い明るい純白余白で風通しの良い温厚さを保つ。生成AI特有の均一で滑らかなデジタルベクター線・多層グラデーションの瞳・髪のエアブラシ天使の輪・3Dライティングやリムライト・柔らかい灰色ぼかし・左右対称の美形テンプレ顔を完全に排除した純粋な2D白黒漫画原稿表現。コマ枠・吹き出し・文字・数字・擬音・署名・透かしなし。"
+          },
+          "native_job_id": "fc7b4d94-50ab-4aef-a1ac-9aff72fad31b",
+          "requested_settings": {
+            "model": "nano-banana-3",
+            "aspect_ratio": "portrait",
+            "negative_prompt": null,
+            "references_used": [],
+            "source_images_used": []
+          },
+          "reported_settings": {
+            "model": "nano-banana-3",
+            "provider": "antigravity",
+            "mode": "text2img",
+            "native_job_id": "fc7b4d94-50ab-4aef-a1ac-9aff72fad31b"
+          },
+          "visual_review": {
+            "status": "self-reviewed",
+            "sha256": "a1f7aeb1619ad246838d447af9fc3036b6c08373ed4d02dc3c40d87b70f4b1fd",
+            "observation": {
+              "ja": "スクリーントーンやエアブラシぼかしを一切使わず、角の丸い太めの万年筆黒線と黒ベタ・白抜き塊だけで描かれた純粋な白黒原稿。俯瞰アングルで畳の上の雑誌（判読不能な記号線のみ）や紙片を挟み、腕を組んでむくれる男性と両手をついて身を乗り出し言い返す女性の動きある日常構図になっている。ふっくらした丸頬、ハイライトのない小さな黒丸目、太く短い眉、単純な曲線記号の鼻と弾む口元が温厚な親しみやすさを出し、75%以上の明るい白余白が風通し良く保たれている（等身は5頭身よりやや小柄な3〜3.5頭身寄りのデフォルメだが、温かな日常エッセイ調に調和）。コマ枠・文字・吹き出し・擬音なし。",
+              "en": "Pure black-and-white monochrome manuscript with zero screentone or airbrush shading, rendered in warm, round-tipped thick fountain-pen outlines and simple solid black/white hair blocks. High-angle composition captures a lively everyday confrontation across scattered magazines with unreadable dummy tick lines on tatami, contrasting a cross-armed pouting man with a forward-leaning, shouting woman. Plump round cheeks, highlight-free small black dot eyes, short thick eyebrows, minimal curved noses, and expressive mouths avoid generic AI anime templates, framed by over 75% open white paper space (proportions lean slightly more compact at ~3-3.5 heads than strictly 5 heads, while remaining harmonious with the warm essay-manga style). No panel borders, speech bubbles, SFX, or readable text."
+            }
+          }
+        },
+        {
+          "role": "showcase",
+          "file": "6fc59bd73d6dbd7e2a9524101014c1f9ea2a950c4e93d7dce8dac2b8d8bba986.jpg",
+          "sha256": "6fc59bd73d6dbd7e2a9524101014c1f9ea2a950c4e93d7dce8dac2b8d8bba986",
+          "width": 864,
+          "height": 1152,
+          "thumb": "c75dc5126c5cc727203accd2fd688035c525ba9af543d855dcaecf57c8eaf7c6.jpg",
+          "thumb_sha256": "c75dc5126c5cc727203accd2fd688035c525ba9af543d855dcaecf57c8eaf7c6",
+          "prompt": {
+            "ja": "手前に大きく伸ばされた指差し手元と奥の緊張した横顔・首筋を対比させる、急接近の斜めクローズアップ構図。スクリーントーンを貼らず、白い紙面へ潤いある太めの万年筆・太丸ペン黒線と小面積の黒ベタだけで温厚に綴る2010年代日常白黒原稿。角の丸い太めの万年筆線でおおらかに輪郭を引き、わずかな太さ揺らぎと手描きの温かな勢いをそのまま紙面に残す。美形にしないふっくらした丸頬と柔らかな下ぶくれ顎、V字顎にしない5頭身前後の親しみやすい等身大デフォルメ骨格とする。小さめの黒丸またはにっこり弧線の素朴な目とし、瞳ハイライトを入れない温かな視線と太く短いまろやかな眉を配置する。鼻は素朴な丸い曲線記号1つで愛嬌を出し、口は大きく弾むカーブ線や困り顔の波線で日常の喜怒哀楽を分かりやすく表す。毛束を細かく分けず天使の輪を入れないおおらかな太線囲みの黒ベタ・白抜き塊とし、数本の太い線だけで生活感ある髪を描く。5頭身の丸みのある親しみやすい肩と少し大きめで温かな手元とし、普段着のたるみを太めの柔らかな曲線だけで簡潔に捉える。場所を問わずエアブラシぼかしや網点を使わず、おおらかな太線背景と75%近い明るい純白余白で風通しの良い温厚さを保つ。生成AI特有の均一で滑らかなデジタルベクター線・多層グラデーションの瞳・髪のエアブラシ天使の輪・3Dライティングやリムライト・柔らかい灰色ぼかし・左右対称の美形テンプレ顔を完全に排除した純粋な2D白黒漫画原稿表現。コマ枠・吹き出し・文字・数字・擬音・署名・透かしなし。"
+          },
+          "native_job_id": "b2696496-88b3-4316-8ded-84d0795e8f50",
+          "requested_settings": {
+            "model": "nano-banana-3",
+            "aspect_ratio": "portrait",
+            "negative_prompt": null,
+            "references_used": [],
+            "source_images_used": []
+          },
+          "reported_settings": {
+            "model": "nano-banana-3",
+            "provider": "antigravity",
+            "mode": "text2img",
+            "native_job_id": "b2696496-88b3-4316-8ded-84d0795e8f50"
+          },
+          "visual_review": {
+            "status": "self-reviewed",
+            "sha256": "6fc59bd73d6dbd7e2a9524101014c1f9ea2a950c4e93d7dce8dac2b8d8bba986",
+            "observation": {
+              "ja": "潤いと抑揚のある太めの万年筆・太丸ペン黒線と、手描き感のある黒ベタ塊だけで構成された力強く温厚な白黒原稿。画面左前方へ大きく突き出した丸みのある指差し手元と、右奥から睨みつける顔の強い遠近構図により、立ち絵ではない躍動感ある漫画表現になっている。ふっくらした丸頬と柔らかな顎、ハイライトなしの黒丸目、太く短い眉、素朴な曲線鼻と波線の口元が5頭身前後の親しみやすい骨格と一致し、髪にも天使の輪や細かい毛束分割がない。最小限の太線背景と広い純白余白でエアブラシや網点も皆無。コマ枠・文字・吹き出し・擬音なし。",
+              "en": "Expressive pure black-and-white ink manuscript built strictly from juicy, fluctuating thick-nib pen lines and a subtly textured solid-black hair mass with zero screentone or airbrush gradients. A bold forced-perspective composition thrusts a large, warm, rounded pointing hand into the foreground left while placing the frowning face in the upper right, creating dynamic non-tachie manga staging. Plump cheeks, soft rounded jaw, small solid black eyes without highlights, thick short eyebrows, a single-stroke curved nose, and a wavy frown closely match the approachable ~5-head-tall warm essay-manga blueprint, with zero angel rings or fine hair-strand splitting and abundant crisp white paper space. No panel borders, speech bubbles, SFX, or text."
+            }
+          }
+        }
+      ],
+      "curation": {
+        "status": "active",
+        "source": "style_blueprints_v1",
+        "batch_tag": "gemini-nb3-blueprint-006",
+        "metrics": {
+          "avg_ai_painterly_score": 0.1379
+        }
+      }
+    },
+    {
+      "id": "gemini-horror-nineties-charcoal-ghostgrain-mono",
+      "category": "horror",
+      "title": {
+        "ja": "90年代 木炭粒幽霊ホラー",
+        "en": "1990s Coarse Charcoal-Grain Horror"
+      },
+      "summary": {
+        "ja": "荒くざらつく木炭粒の黒い影と引っ掻くような細ペン線、落ち窪んだ眼窩と深い闇で不穏な実在感を刻む90年代ホラー描法。",
+        "en": "1990s horror monochrome fusing coarse charcoal-grain darkness, scratchy fine ink contours, sunken eye sockets, and stark gloom."
+      },
+      "features": {
+        "expression": [
+          "mono"
+        ],
+        "line": [
+          "rough"
+        ],
+        "proportion": [
+          "realistic"
+        ],
+        "finish": [
+          "solid"
+        ]
+      },
+      "prompt": {
+        "ja": "滑らかな霧ぼかしを排し、荒い画用紙へザラザラの木炭粒影・深い漆黒ベタ・引っ掻き細ペン線を重ねる90年代心霊・終末ホラー白黒原稿。震えながら紙を引っ掻く細いペン輪郭の上へ、粗い木炭や黒コンテを擦り付けた粒状の暗影を荒々しく重ねる。美形にしない痩せこけて眼窩が深く落ち窪んだ写実骨格と張った頬骨、V字顎にしない乾いて引きつった7頭身の生々しい顔とする。深く暗い木炭粒の眼窩の奥に広い白目と瞳ハイライトを入れない極小の黒点を沈め、引きつった細眉と深いクマで恐怖を凍らせる。高い鼻筋の片側へ荒い木炭粒の影を深く落とし、乾いて強張った半開きの唇と噛み締めた歯を粗い細線で生々しく刻む。毛束を綺麗に整えず天使の輪を入れない木炭で擦り潰したような荒い漆黒塊とし、乱れた細い毛先を震える線で頬へ這わせる。7頭身のこわばってすくめた肩と細く筋張った首・硬直して指の開いた手元とし、衣服の暗部へ粗い木炭粒の影を深く沈める。場所を問わず滑らかなエアブラシぼかしを使わず、粗い木炭粒のざらつき・漆黒塊・鋭く残る白いハイライト面の強い明暗で圧迫感を作る。生成AI特有の均一で滑らかなデジタルベクター線・多層グラデーションの瞳・髪のエアブラシ天使の輪・3Dライティングやリムライト・柔らかい灰色ぼかし・左右対称の美形テンプレ顔を完全に排除した純粋な2D白黒漫画原稿表現。コマ枠・吹き出し・文字・数字・擬音・署名・透かしなし。"
+      },
+      "model_version": "nano-banana-3",
+      "version": 1,
+      "updated_at": "2026-12-24T12:21:32Z",
+      "references": [
+        {
+          "title": "ドラゴンヘッド・正規可視範囲",
+          "url": "https://booklive.jp/product/index/title_id/20960/vol_no/001"
+        }
+      ],
+      "limitations": {
+        "ja": "明るい日常コメディやポップな児童漫画には木炭粒の闇と落ち窪む眼窩が暗すぎる。",
+        "en": "Coarse charcoal gloom and sunken eye sockets make lighthearted beats feel apocalyptic."
+      },
+      "samples": [
+        {
+          "role": "mixed-gender",
+          "file": "0a9bcebc62f679ed21ed4fb026ff05d75a8509737fe756c30357c5c929ab9fd5.jpg",
+          "sha256": "0a9bcebc62f679ed21ed4fb026ff05d75a8509737fe756c30357c5c929ab9fd5",
+          "width": 864,
+          "height": 1152,
+          "thumb": "e7f3433584ae50d6a67a005f1fc0ee3e8ae74202ae4ec5d5d369b9cc34b033bb.jpg",
+          "thumb_sha256": "e7f3433584ae50d6a67a005f1fc0ee3e8ae74202ae4ec5d5d369b9cc34b033bb",
+          "prompt": {
+            "ja": "引き気味の俯瞰構図で、床に広げた新聞とメモを挟んで向かい合って座り、片方の男性が腕を組んで黙り込みもう片方の女性が身を乗り出して問い詰める1コマ構図。滑らかな霧ぼかしを排し、荒い画用紙へザラザラの木炭粒影・深い漆黒ベタ・引っ掻き細ペン線を重ねる90年代心霊・終末ホラー白黒原稿。震えながら紙を引っ掻く細いペン輪郭の上へ、粗い木炭や黒コンテを擦り付けた粒状の暗影を荒々しく重ねる。美形にしない痩せこけて眼窩が深く落ち窪んだ写実骨格と張った頬骨、V字顎にしない乾いて引きつった7頭身の生々しい顔とする。深く暗い木炭粒の眼窩の奥に広い白目と瞳ハイライトを入れない極小の黒点を沈め、引きつった細眉と深いクマで恐怖を凍らせる。高い鼻筋の片側へ荒い木炭粒の影を深く落とし、乾いて強張った半開きの唇と噛み締めた歯を粗い細線で生々しく刻む。毛束を綺麗に整えず天使の輪を入れない木炭で擦り潰したような荒い漆黒塊とし、乱れた細い毛先を震える線で頬へ這わせる。7頭身のこわばってすくめた肩と細く筋張った首・硬直して指の開いた手元とし、衣服の暗部へ粗い木炭粒の影を深く沈める。場所を問わず滑らかなエアブラシぼかしを使わず、粗い木炭粒のざらつき・漆黒塊・鋭く残る白いハイライト面の強い明暗で圧迫感を作る。生成AI特有の均一で滑らかなデジタルベクター線・多層グラデーションの瞳・髪のエアブラシ天使の輪・3Dライティングやリムライト・柔らかい灰色ぼかし・左右対称の美形テンプレ顔を完全に排除した純粋な2D白黒漫画原稿表現。コマ枠・吹き出し・文字・数字・擬音・署名・透かしなし。"
+          },
+          "native_job_id": "1da97e61-ce27-4ab0-a28f-5d18325ffd8e",
+          "requested_settings": {
+            "model": "nano-banana-3",
+            "aspect_ratio": "portrait",
+            "negative_prompt": null,
+            "references_used": [],
+            "source_images_used": []
+          },
+          "reported_settings": {
+            "model": "nano-banana-3",
+            "provider": "antigravity",
+            "mode": "text2img",
+            "native_job_id": "1da97e61-ce27-4ab0-a28f-5d18325ffd8e"
+          },
+          "visual_review": {
+            "status": "self-reviewed",
+            "sha256": "0a9bcebc62f679ed21ed4fb026ff05d75a8509737fe756c30357c5c929ab9fd5",
+            "observation": {
+              "ja": "荒い画用紙の紙目とザラザラの木炭粒影・深い漆黒ベタ・震える引っ掻き細ペン線で構成された純粋な白黒原稿で、滑らかなエアブラシぼかしやAI量産美形への収束がない。男女とも美形化しない痩せこけた骨格で、深く窪んだ木炭粒の眼窩に広い白目とハイライトなしの極小黒点、天使の輪のない荒い漆黒の乱れ髪、硬直して指を開いた手元が指定通り。散乱する判読不能な落書き状の書籍を挟み、恐怖で前傾する女性と肩をすくめて抱え込む男性を俯瞰で捉えた緊張感ある非立ち絵構図で、文字・吹き出し・コマ枠も一切ない。",
+              "en": "Authentic monochrome horror manuscript on coarse paper grain combining trembling fine pen contours, gritty charcoal-grain shading, and heavy matte black fills with zero airbrush softness. Both figures avoid generic anime beauty in favor of gaunt, sunken facial anatomy, deeply hollowed charcoal-shaded eye sockets with wide whites and pinpoint highlight-free pupils, messy matte-black hair without glossy bands, and stiff splayed fingers. The high-angle claustrophobic tatami-room composition dynamically contrasts the crouching terrified woman leaning over scattered illegible scribbled books with the hunched, withdrawn man; no readable text, bubbles, or borders appear."
+            }
+          }
+        },
+        {
+          "role": "showcase",
+          "file": "05d98ebd627ca1b7695282ea40034eb44d20b025e199b6c29fe92696465fedf6.jpg",
+          "sha256": "05d98ebd627ca1b7695282ea40034eb44d20b025e199b6c29fe92696465fedf6",
+          "width": 864,
+          "height": 1152,
+          "thumb": "1ea58e3811b43150b6fa598249e6156483233140bf8ed8cef74e2debab86ca85.jpg",
+          "thumb_sha256": "1ea58e3811b43150b6fa598249e6156483233140bf8ed8cef74e2debab86ca85",
+          "prompt": {
+            "ja": "手前に大きく伸ばされた指差し手元と奥の緊張した横顔・首筋を対比させる、急接近の斜めクローズアップ構図。滑らかな霧ぼかしを排し、荒い画用紙へザラザラの木炭粒影・深い漆黒ベタ・引っ掻き細ペン線を重ねる90年代心霊・終末ホラー白黒原稿。震えながら紙を引っ掻く細いペン輪郭の上へ、粗い木炭や黒コンテを擦り付けた粒状の暗影を荒々しく重ねる。美形にしない痩せこけて眼窩が深く落ち窪んだ写実骨格と張った頬骨、V字顎にしない乾いて引きつった7頭身の生々しい顔とする。深く暗い木炭粒の眼窩の奥に広い白目と瞳ハイライトを入れない極小の黒点を沈め、引きつった細眉と深いクマで恐怖を凍らせる。高い鼻筋の片側へ荒い木炭粒の影を深く落とし、乾いて強張った半開きの唇と噛み締めた歯を粗い細線で生々しく刻む。毛束を綺麗に整えず天使の輪を入れない木炭で擦り潰したような荒い漆黒塊とし、乱れた細い毛先を震える線で頬へ這わせる。7頭身のこわばってすくめた肩と細く筋張った首・硬直して指の開いた手元とし、衣服の暗部へ粗い木炭粒の影を深く沈める。場所を問わず滑らかなエアブラシぼかしを使わず、粗い木炭粒のざらつき・漆黒塊・鋭く残る白いハイライト面の強い明暗で圧迫感を作る。生成AI特有の均一で滑らかなデジタルベクター線・多層グラデーションの瞳・髪のエアブラシ天使の輪・3Dライティングやリムライト・柔らかい灰色ぼかし・左右対称の美形テンプレ顔を完全に排除した純粋な2D白黒漫画原稿表現。コマ枠・吹き出し・文字・数字・擬音・署名・透かしなし。"
+          },
+          "native_job_id": "dc1100e1-e529-406e-9bd4-894d6de9f266",
+          "requested_settings": {
+            "model": "nano-banana-3",
+            "aspect_ratio": "portrait",
+            "negative_prompt": null,
+            "references_used": [],
+            "source_images_used": []
+          },
+          "reported_settings": {
+            "model": "nano-banana-3",
+            "provider": "antigravity",
+            "mode": "text2img",
+            "native_job_id": "dc1100e1-e529-406e-9bd4-894d6de9f266"
+          },
+          "visual_review": {
+            "status": "self-reviewed",
+            "sha256": "05d98ebd627ca1b7695282ea40034eb44d20b025e199b6c29fe92696465fedf6",
+            "observation": {
+              "ja": "荒い紙肌へ引っ掻き細ペン線・粗い木炭粒影・エッジの荒れた漆黒ベタ塊と鋭い白のハイライト面を対比させた純粋な白黒表現で、デジタルベクター線やエアブラシぼかしがない。張った頬骨と高い鼻筋の片側に濃い木炭粒影を落とした痩せこけた写実顔、深く暗い眼窩の広い白目と極小黒点、乾いて強張った半開きの唇と噛み締めた歯、天使の輪を入れない乱れた漆黒髪がレシピに忠実。手前へ強くパースを効かせて突き出された硬直した指先と筋張った首の極端なクローズアップ構図が圧迫感を生み、文字・吹き出し・枠線も一切ない。",
+              "en": "Pure high-contrast black-and-white monochrome combining scratchy fine pen linework, coarse dry charcoal-grain shadows, and ragged matte jet-black ink masses against stark paper whites, completely free of digital vector smoothness or 3D shading. The extreme close-up features a gaunt, non-idealized face with prominent cheekbones, deep charcoal shadow along one side of a high nose bridge, hollowed eye sockets with wide whites and tiny highlight-free pupils, clenched teeth in dry half-open lips, and wild matte-black hair strands. The strongly foreshortened, rigid splayed hand reaching toward the foreground creates an oppressive dynamic manga composition with no text, bubbles, or frame borders."
+            }
+          }
+        }
+      ],
+      "curation": {
+        "status": "active",
+        "source": "style_blueprints_v1",
+        "batch_tag": "gemini-nb3-blueprint-006",
+        "metrics": {
+          "avg_ai_painterly_score": 0.6686
+        }
+      }
+    },
+    {
+      "id": "gemini-horror-nineties-flat-cosmic-weird-mono",
+      "category": "horror",
+      "title": {
+        "ja": "90年代 平坦細線異界奇譚",
+        "en": "1990s Flat Fine-Line Cosmic Weird"
+      },
+      "summary": {
+        "ja": "不気味なほど平坦な細ペン線と微妙にズレた小点瞳、無トーンの虚無的な白余白で説明不能な違和感を漂わせる90年代奇譚描法。",
+        "en": "1990s uncanny weird-tale monochrome built on eerily flat fine ink, slightly off-kilter dot pupils, and tone-free void whitespace."
+      },
+      "features": {
+        "expression": [
+          "mono"
+        ],
+        "line": [
+          "thin"
+        ],
+        "proportion": [
+          "standard"
+        ],
+        "finish": [
+          "lineonly"
+        ]
+      },
+      "prompt": {
+        "ja": "スクリーントーンも黒霧も排し、虚無的な純白紙へ平坦で乾いた細つけペン線と硬い短い影線だけで不穏を滲ませる90年代異界奇譚白黒原稿。感情の起伏を抑えた硬く平坦な細ペン線を淡々と引き、不規則に途切れる輪郭と細かな平行斜線で乾いた古書挿絵のような異質さを出す。美形にしないわずかに縦へ間延びし左右のバランスが微細にズレた硬い面立ち、V字顎にしない平たく無感情な6頭身骨格とする。細く見開かれた左右微妙に非対称な目枠へ瞳ハイライトを入れない小さな黒点瞳を置き、視線がどこか噛み合わない不気味さを宿す。鼻は硬く長い直線とわずかな影線で平坦に描き、口元は表情の読めない平らな細い線やわずかに歪んだ無音開口とする。毛束を細かく分けず天使の輪を入れない乾いたマット黒ベタまたは均一な細い縦線束とし、不自然なほど静かに垂れ下がる塊とする。6頭身のどこか人形のようによそよそしく硬い立ち姿と平らな手元とし、衣服の折り目を乾いた直線で淡々と描写する。場所を問わずエアブラシぼかしや網点を使わず、不気味に広い純白の虚無余白と乾いた細ペン線・わずかな黒ベタだけで異界の静けさを張る。生成AI特有の均一で滑らかなデジタルベクター線・多層グラデーションの瞳・髪のエアブラシ天使の輪・3Dライティングやリムライト・柔らかい灰色ぼかし・左右対称の美形テンプレ顔を完全に排除した純粋な2D白黒漫画原稿表現。コマ枠・吹き出し・文字・数字・擬音・署名・透かしなし。"
+      },
+      "model_version": "nano-banana-3",
+      "version": 1,
+      "updated_at": "2026-12-24T12:21:32Z",
+      "references": [
+        {
+          "title": "妖怪ハンター・正規可視範囲",
+          "url": "https://booklive.jp/product/index/title_id/417678/vol_no/001"
+        }
+      ],
+      "limitations": {
+        "ja": "直球の派手なスプラッターや熱血バトルには平坦細線の静かな不穏さが地味に映る。",
+        "en": "Flat quiet uncanniness favors eerie weird fiction over visceral action or shock horror."
+      },
+      "samples": [
+        {
+          "role": "mixed-gender",
+          "file": "78958094bf5dfa58e202bb4a575b0443cbc079f5a886c637d1da60f9eed33af0.jpg",
+          "sha256": "78958094bf5dfa58e202bb4a575b0443cbc079f5a886c637d1da60f9eed33af0",
+          "width": 864,
+          "height": 1152,
+          "thumb": "00c92c2f65f0780f5316eeb564958cd1710f1116663d1f54dc5a37a61c4ed3d3.jpg",
+          "thumb_sha256": "00c92c2f65f0780f5316eeb564958cd1710f1116663d1f54dc5a37a61c4ed3d3",
+          "prompt": {
+            "ja": "引き気味の俯瞰構図で、床に広げた新聞とメモを挟んで向かい合って座り、片方の男性が腕を組んで黙り込みもう片方の女性が身を乗り出して問い詰める1コマ構図。スクリーントーンも黒霧も排し、虚無的な純白紙へ平坦で乾いた細つけペン線と硬い短い影線だけで不穏を滲ませる90年代異界奇譚白黒原稿。感情の起伏を抑えた硬く平坦な細ペン線を淡々と引き、不規則に途切れる輪郭と細かな平行斜線で乾いた古書挿絵のような異質さを出す。美形にしないわずかに縦へ間延びし左右のバランスが微細にズレた硬い面立ち、V字顎にしない平たく無感情な6頭身骨格とする。細く見開かれた左右微妙に非対称な目枠へ瞳ハイライトを入れない小さな黒点瞳を置き、視線がどこか噛み合わない不気味さを宿す。鼻は硬く長い直線とわずかな影線で平坦に描き、口元は表情の読めない平らな細い線やわずかに歪んだ無音開口とする。毛束を細かく分けず天使の輪を入れない乾いたマット黒ベタまたは均一な細い縦線束とし、不自然なほど静かに垂れ下がる塊とする。6頭身のどこか人形のようによそよそしく硬い立ち姿と平らな手元とし、衣服の折り目を乾いた直線で淡々と描写する。場所を問わずエアブラシぼかしや網点を使わず、不気味に広い純白の虚無余白と乾いた細ペン線・わずかな黒ベタだけで異界の静けさを張る。生成AI特有の均一で滑らかなデジタルベクター線・多層グラデーションの瞳・髪のエアブラシ天使の輪・3Dライティングやリムライト・柔らかい灰色ぼかし・左右対称の美形テンプレ顔を完全に排除した純粋な2D白黒漫画原稿表現。コマ枠・吹き出し・文字・数字・擬音・署名・透かしなし。"
+          },
+          "native_job_id": "9a3bcf06-6103-4017-ae88-bc1fadfbe3c4",
+          "requested_settings": {
+            "model": "nano-banana-3",
+            "aspect_ratio": "portrait",
+            "negative_prompt": null,
+            "references_used": [],
+            "source_images_used": []
+          },
+          "reported_settings": {
+            "model": "nano-banana-3",
+            "provider": "antigravity",
+            "mode": "text2img",
+            "native_job_id": "9a3bcf06-6103-4017-ae88-bc1fadfbe3c4"
+          },
+          "visual_review": {
+            "status": "self-reviewed",
+            "sha256": "78958094bf5dfa58e202bb4a575b0443cbc079f5a886c637d1da60f9eed33af0",
+            "observation": {
+              "ja": "純白の広大な虚無余白の中央に、胡座で腕を組む少年と床に広げた多数の書物へ手を伸ばす少女を俯瞰気味に配した非立ち絵の物語構図。スクリーントーンや灰色ぼかしを完全に排し、乾いた細いペン線・硬く短い平行斜線・天使の輪のないマットな黒ベタのみで純粋な白黒原稿に徹している。両名とも美形テンプレに寄らない平たく硬い面立ちとハイライトのない小さな黒点瞳で、不穏な静けさを的確に表現。書物内の線は判読不能な極小記号のみで文字・吹き出し・枠線なし。",
+              "en": "Non-tachie overhead narrative composition centering a cross-legged, arm-folded boy and a kneeling girl reaching toward scattered open books inside an eerie, expansive pure-white void. Strictly black-and-white monochrome with zero screentones, gray airbrush washes, or 3D shading—built solely from dry fine nib lines, short rigid parallel hatching, and matte solid black ink blocks without glossy hair highlights. Both characters have flat, stiff, non-template faces with small highlightless black-dot pupils that convey quiet unease. Book interiors contain only tiny unreadable abstract marks; no text, bubbles, SFX, watermarks, or panel borders."
+            }
+          }
+        },
+        {
+          "role": "showcase",
+          "file": "d00333f1162120e3463314371179e91155ed3aa630fd7a0a0098488c75a7ec35.jpg",
+          "sha256": "d00333f1162120e3463314371179e91155ed3aa630fd7a0a0098488c75a7ec35",
+          "width": 864,
+          "height": 1152,
+          "thumb": "10235b573f6166dee737d761b322419e16a4c6f799ebad3bb6fe320c3e0320d5.jpg",
+          "thumb_sha256": "10235b573f6166dee737d761b322419e16a4c6f799ebad3bb6fe320c3e0320d5",
+          "prompt": {
+            "ja": "手前に大きく伸ばされた指差し手元と奥の緊張した横顔・首筋を対比させる、急接近の斜めクローズアップ構図。スクリーントーンも黒霧も排し、虚無的な純白紙へ平坦で乾いた細つけペン線と硬い短い影線だけで不穏を滲ませる90年代異界奇譚白黒原稿。感情の起伏を抑えた硬く平坦な細ペン線を淡々と引き、不規則に途切れる輪郭と細かな平行斜線で乾いた古書挿絵のような異質さを出す。美形にしないわずかに縦へ間延びし左右のバランスが微細にズレた硬い面立ち、V字顎にしない平たく無感情な6頭身骨格とする。細く見開かれた左右微妙に非対称な目枠へ瞳ハイライトを入れない小さな黒点瞳を置き、視線がどこか噛み合わない不気味さを宿す。鼻は硬く長い直線とわずかな影線で平坦に描き、口元は表情の読めない平らな細い線やわずかに歪んだ無音開口とする。毛束を細かく分けず天使の輪を入れない乾いたマット黒ベタまたは均一な細い縦線束とし、不自然なほど静かに垂れ下がる塊とする。6頭身のどこか人形のようによそよそしく硬い立ち姿と平らな手元とし、衣服の折り目を乾いた直線で淡々と描写する。場所を問わずエアブラシぼかしや網点を使わず、不気味に広い純白の虚無余白と乾いた細ペン線・わずかな黒ベタだけで異界の静けさを張る。生成AI特有の均一で滑らかなデジタルベクター線・多層グラデーションの瞳・髪のエアブラシ天使の輪・3Dライティングやリムライト・柔らかい灰色ぼかし・左右対称の美形テンプレ顔を完全に排除した純粋な2D白黒漫画原稿表現。コマ枠・吹き出し・文字・数字・擬音・署名・透かしなし。"
+          },
+          "native_job_id": "c40362d1-167f-43c3-b248-fbb510510f45",
+          "requested_settings": {
+            "model": "nano-banana-3",
+            "aspect_ratio": "portrait",
+            "negative_prompt": null,
+            "references_used": [],
+            "source_images_used": []
+          },
+          "reported_settings": {
+            "model": "nano-banana-3",
+            "provider": "antigravity",
+            "mode": "text2img",
+            "native_job_id": "c40362d1-167f-43c3-b248-fbb510510f45"
+          },
+          "visual_review": {
+            "status": "self-reviewed",
+            "sha256": "d00333f1162120e3463314371179e91155ed3aa630fd7a0a0098488c75a7ec35",
+            "observation": {
+              "ja": "左下から大きく迫る指差しの手前手と、詰襟姿で視線を外す無表情な少年を対比させた緊張感ある非立ち絵の近接構図。わずかに縦長で左右に微細なズレのある硬い面立ち、直線的で平坦な鼻、表情の読めない無音開口、わずかに噛み合わない見開いた視線、天使の輪のないマットな黒ベタ髪が90年代異界奇譚の異質さを的確に再現している。途切れを含む乾いた細ペン線と硬く短い平行斜線のみで構成された純粋な白黒原稿であり、網点・ぼかし・枠線・文字・吹き出し・透かしはいずれも皆無。",
+              "en": "Tense non-tachie close-up contrasting a large foreground pointing hand entering from the lower left against an impassive boy in a stand-collar uniform gazing off-kilter into stark white space. The slightly elongated, subtly asymmetrical stiff face, rigid straight nose, flat slightly parted silent mouth, unsettled mismatched gaze, and matte black hair devoid of glossy highlights faithfully capture the uncanny 1990s weird-manga aesthetic. Rendered purely in black ink on white paper using dry, occasionally broken fine pen lines and short parallel hatching, with zero screentones, airbrush shading, text, bubbles, watermarks, or panel borders."
+            }
+          }
+        }
+      ],
+      "curation": {
+        "status": "active",
+        "source": "style_blueprints_v1",
+        "batch_tag": "gemini-nb3-blueprint-006",
+        "metrics": {
+          "avg_ai_painterly_score": 0.0952
+        }
+      }
+    },
+    {
+      "id": "gemini-gekiga-nineties-gaunt-hollow-noir-mono",
+      "category": "gekiga",
+      "title": {
+        "ja": "90年代 削げ頬乾線ノワール",
+        "en": "1990s Gaunt Dry-Ink Noir Gekiga"
+      },
+      "summary": {
+        "ja": "乾いた細ペンの硬い線と削げた頬・冷たい三白眼、画面を圧迫する重い漆黒ベタ塊で裏社会の現実を刻む90年代ノワール劇画描法。",
+        "en": "1990s noir gekiga monochrome pairing dry fine ink, gaunt hollow cheeks, cold sanpaku eyes, and oppressive heavy black masses."
+      },
+      "features": {
+        "expression": [
+          "mono"
+        ],
+        "line": [
+          "rough"
+        ],
+        "proportion": [
+          "realistic"
+        ],
+        "finish": [
+          "solid"
+        ]
+      },
+      "prompt": {
+        "ja": "純白の紙面へ乾いてざらつく細ペン線と画面を重く圧迫する漆黒ベタ塊・粗い斜線影だけで現実の冷たさを刻む90年代ノワール劇画白黒原稿。わずかにかすれ荒れた乾いた細付けペン主線とし、顔の疲労皺や衣服のくたびれた折り目を容赦なく硬い細線で刻み込む。美形にしない削げた頬・張り出した頬骨・少し歪んだ顎と疲れたほうれい線を持つ実在感あふれる7頭身骨格とする。重い上瞼と深い隈の奥へ瞳ハイライトを入れない冷たい小さな黒目の三白眼を据え、眉間の硬い縦皺で油断のない視線を作る。ごつごつした現実的な鼻梁と小鼻の張り・濃い影線を引き、乾いて歪んだ薄い唇と口角の冷たい引き締めで裏社会の空気を宿す。毛束を綺麗に整えず天使の輪を入れない乾いた黒ベタと荒い白カケアミの無造作な塊とし、疲れた生活感をそのまま残す。7頭身の少し猫背でくたびれた肩・無骨で関節の太い現実的な手元とし、くたびれた上着やシャツの重い皺を乾線と黒ベタで切る。場所を問わずエアブラシぼかしや淡いグレーを使わず、重い漆黒ベタの圧迫面・荒い細ペン斜線・切り取られた白抜きだけで冷徹に締める。生成AI特有の均一で滑らかなデジタルベクター線・多層グラデーションの瞳・髪のエアブラシ天使の輪・3Dライティングやリムライト・柔らかい灰色ぼかし・左右対称の美形テンプレ顔を完全に排除した純粋な2D白黒漫画原稿表現。コマ枠・吹き出し・文字・数字・擬音・署名・透かしなし。"
+      },
+      "model_version": "nano-banana-3",
+      "version": 1,
+      "updated_at": "2026-12-24T12:21:32Z",
+      "references": [
+        {
+          "title": "闇金ウシジマくん・正規可視範囲",
+          "url": "https://booklive.jp/product/index/title_id/183214/vol_no/001"
+        }
+      ],
+      "limitations": {
+        "ja": "華やかなアイドル・学園恋愛には削げた頬と重い黒塊の現実味が厳しすぎる。",
+        "en": "Hollow gaunt realism and oppressive black masses overwhelm bright romantic themes."
+      },
+      "samples": [
+        {
+          "role": "mixed-gender",
+          "file": "d319fce953783c4fa391d91bae21fae9d3a2f403e6ca64956283bb50e9e12d61.jpg",
+          "sha256": "d319fce953783c4fa391d91bae21fae9d3a2f403e6ca64956283bb50e9e12d61",
+          "width": 864,
+          "height": 1152,
+          "thumb": "c719bf679a39caee7ce0d099ea60afa34d61e6fd103931b9f780fda1ac60a7cd.jpg",
+          "thumb_sha256": "c719bf679a39caee7ce0d099ea60afa34d61e6fd103931b9f780fda1ac60a7cd",
+          "prompt": {
+            "ja": "引き気味の俯瞰構図で、床に広げた新聞とメモを挟んで向かい合って座り、片方の男性が腕を組んで黙り込みもう片方の女性が身を乗り出して問い詰める1コマ構図。純白の紙面へ乾いてざらつく細ペン線と画面を重く圧迫する漆黒ベタ塊・粗い斜線影だけで現実の冷たさを刻む90年代ノワール劇画白黒原稿。わずかにかすれ荒れた乾いた細付けペン主線とし、顔の疲労皺や衣服のくたびれた折り目を容赦なく硬い細線で刻み込む。美形にしない削げた頬・張り出した頬骨・少し歪んだ顎と疲れたほうれい線を持つ実在感あふれる7頭身骨格とする。重い上瞼と深い隈の奥へ瞳ハイライトを入れない冷たい小さな黒目の三白眼を据え、眉間の硬い縦皺で油断のない視線を作る。ごつごつした現実的な鼻梁と小鼻の張り・濃い影線を引き、乾いて歪んだ薄い唇と口角の冷たい引き締めで裏社会の空気を宿す。毛束を綺麗に整えず天使の輪を入れない乾いた黒ベタと荒い白カケアミの無造作な塊とし、疲れた生活感をそのまま残す。7頭身の少し猫背でくたびれた肩・無骨で関節の太い現実的な手元とし、くたびれた上着やシャツの重い皺を乾線と黒ベタで切る。場所を問わずエアブラシぼかしや淡いグレーを使わず、重い漆黒ベタの圧迫面・荒い細ペン斜線・切り取られた白抜きだけで冷徹に締める。生成AI特有の均一で滑らかなデジタルベクター線・多層グラデーションの瞳・髪のエアブラシ天使の輪・3Dライティングやリムライト・柔らかい灰色ぼかし・左右対称の美形テンプレ顔を完全に排除した純粋な2D白黒漫画原稿表現。コマ枠・吹き出し・文字・数字・擬音・署名・透かしなし。"
+          },
+          "native_job_id": "de30a049-09ee-49db-bb2c-bbf4e7b02c9f",
+          "requested_settings": {
+            "model": "nano-banana-3",
+            "aspect_ratio": "portrait",
+            "negative_prompt": null,
+            "references_used": [],
+            "source_images_used": []
+          },
+          "reported_settings": {
+            "model": "nano-banana-3",
+            "provider": "antigravity",
+            "mode": "text2img",
+            "native_job_id": "de30a049-09ee-49db-bb2c-bbf4e7b02c9f"
+          },
+          "visual_review": {
+            "status": "self-reviewed",
+            "sha256": "d319fce953783c4fa391d91bae21fae9d3a2f403e6ca64956283bb50e9e12d61",
+            "observation": {
+              "ja": "古びた木床に新聞紙が散乱する室内を俯瞰で捉え、腕を組んで胡座をかく男と前傾して詰め寄る女を配した非立ち絵の劇的な構図。乾いてざらつく細ペン線と床板の粗い斜線影、隅を圧迫する漆黒ベタが冷徹な白黒90年代ノワール劇画の質感を作っており、コマ枠・吹き出し・読める文字や数字・擬音・透かしはない（紙面は判読不能な模様線のみ）。男女とも削げた頬・深い隈・ハイライトのない冷たい小さな黒目・無造作な黒ベタ髪を備え、AI的な滑らかな美形テンプレや3Dツヤ表現への収束は見られない。",
+              "en": "High-angle overhead two-shot of a gaunt man sitting cross-legged with folded arms and an intense woman leaning forward over scattered newspapers on a worn wooden floor—a dynamic, non-tachie narrative composition. Dry, gritty fine-pen linework, heavy diagonal floor hatching, and dense black shadows establish a stark monochrome 1990s noir gekiga atmosphere with no speech bubbles, readable text (only unreadable squiggled newsprint lines), or panel borders. Both faces reject generic AI attractiveness, showing hollowed cheeks, dark under-eye bags, unhighlighted small dark pupils, furrowed brows, and unkempt dark hair without angel rings."
+            }
+          }
+        },
+        {
+          "role": "showcase",
+          "file": "a92936aade19fab9f061b0ea80ab026d3f3d3ab0bde799f3a97477d6aaa0df0c.jpg",
+          "sha256": "a92936aade19fab9f061b0ea80ab026d3f3d3ab0bde799f3a97477d6aaa0df0c",
+          "width": 864,
+          "height": 1152,
+          "thumb": "f43d30f88cba99e31e3b185f9076a9b79c642a659911392fa18c56ed33dcedf0.jpg",
+          "thumb_sha256": "f43d30f88cba99e31e3b185f9076a9b79c642a659911392fa18c56ed33dcedf0",
+          "prompt": {
+            "ja": "手前に大きく伸ばされた指差し手元と奥の緊張した横顔・首筋を対比させる、急接近の斜めクローズアップ構図。純白の紙面へ乾いてざらつく細ペン線と画面を重く圧迫する漆黒ベタ塊・粗い斜線影だけで現実の冷たさを刻む90年代ノワール劇画白黒原稿。わずかにかすれ荒れた乾いた細付けペン主線とし、顔の疲労皺や衣服のくたびれた折り目を容赦なく硬い細線で刻み込む。美形にしない削げた頬・張り出した頬骨・少し歪んだ顎と疲れたほうれい線を持つ実在感あふれる7頭身骨格とする。重い上瞼と深い隈の奥へ瞳ハイライトを入れない冷たい小さな黒目の三白眼を据え、眉間の硬い縦皺で油断のない視線を作る。ごつごつした現実的な鼻梁と小鼻の張り・濃い影線を引き、乾いて歪んだ薄い唇と口角の冷たい引き締めで裏社会の空気を宿す。毛束を綺麗に整えず天使の輪を入れない乾いた黒ベタと荒い白カケアミの無造作な塊とし、疲れた生活感をそのまま残す。7頭身の少し猫背でくたびれた肩・無骨で関節の太い現実的な手元とし、くたびれた上着やシャツの重い皺を乾線と黒ベタで切る。場所を問わずエアブラシぼかしや淡いグレーを使わず、重い漆黒ベタの圧迫面・荒い細ペン斜線・切り取られた白抜きだけで冷徹に締める。生成AI特有の均一で滑らかなデジタルベクター線・多層グラデーションの瞳・髪のエアブラシ天使の輪・3Dライティングやリムライト・柔らかい灰色ぼかし・左右対称の美形テンプレ顔を完全に排除した純粋な2D白黒漫画原稿表現。コマ枠・吹き出し・文字・数字・擬音・署名・透かしなし。"
+          },
+          "native_job_id": "d9075d28-0594-470c-8db5-d82dfae1e557",
+          "requested_settings": {
+            "model": "nano-banana-3",
+            "aspect_ratio": "portrait",
+            "negative_prompt": null,
+            "references_used": [],
+            "source_images_used": []
+          },
+          "reported_settings": {
+            "model": "nano-banana-3",
+            "provider": "antigravity",
+            "mode": "text2img",
+            "native_job_id": "d9075d28-0594-470c-8db5-d82dfae1e557"
+          },
+          "visual_review": {
+            "status": "self-reviewed",
+            "sha256": "a92936aade19fab9f061b0ea80ab026d3f3d3ab0bde799f3a97477d6aaa0df0c",
+            "observation": {
+              "ja": "純白の紙面から無骨で関節の太い右手を強いパースで手前へ突き出す、迫力ある非立ち絵の対峙構図。エアブラシぼかしや淡いグレーを一切排した純粋な黒インクと白抜きだけで構成され、かすれた乾いた細付けペン主線・緻密で荒い斜線カケアミ・襟元や袖下の重い漆黒ベタが際立ち、コマ枠・文字・吹き出し・透かしもない。削げた頬・張り出した頬骨・無精髭の硬い顎・深いほうれい線、重い上瞼と深い隈の奥にハイライトなしの冷たい三白眼、ごつごつした鼻と引き締まった薄い唇、天使の輪のない荒い白カケアミ混じりの黒ベタ髪までレシピを極めて忠実に体現している。",
+              "en": "Extreme-foreshortened confrontation close-up of a weary, slightly hunched man thrusting a knobby, thick-jointed pointing hand straight toward the viewer against stark white paper—a bold non-tachie manga composition. Strictly pure black ink and crisp white paper with zero gray washes, zero airbrush blur, and no borders, text, bubbles, or watermarks; volume is built solely from dry, scratchy dip-pen lines, dense crosshatching, and heavy solid black ink fills. The face nails the blueprint with hollowed cheeks, prominent cheekbones, hard stubble-dotted jaw, deep nasolabial folds, heavy upper eyelids over cold highlightless sanpaku eyes, a rugged nose, tight downturned lips, and messy unstyled hair with rough white ink streaks instead of angel rings."
+            }
+          }
+        }
+      ],
+      "curation": {
+        "status": "active",
+        "source": "style_blueprints_v1",
+        "batch_tag": "gemini-nb3-blueprint-006",
+        "metrics": {
+          "avg_ai_painterly_score": 0.5121
+        }
+      }
+    },
+    {
+      "id": "gemini-gekiga-showa-ochre-twocolor-gekiga-color",
+      "category": "gekiga",
+      "title": {
+        "ja": "昭和劇画誌2色刷り 焦げ黄土版",
+        "en": "Showa Gekiga Two-Color Black & Burnt-Ochre"
+      },
+      "summary": {
+        "ja": "昭和劇画誌の巻頭2色刷りを再現し、剛筆の黒ベタと焦げ黄土1版のフラット粗網点・広い無印刷白紙で渋く迫る非AI2色描法。",
+        "en": "Showa gekiga magazine two-color print combining bold brush-pen blacks, a single flat burnt-ochre coarse halftone plate, and unprinted white paper."
+      },
+      "features": {
+        "expression": [
+          "color"
+        ],
+        "line": [
+          "thick"
+        ],
+        "proportion": [
+          "realistic"
+        ],
+        "finish": [
+          "tone"
+        ]
+      },
+      "prompt": {
+        "ja": "フルカラー塗装やグラデーションを完全に禁止し、無印刷の白紙を60%近く残したうえへ剛筆黒ペン・漆黒ベタと焦げ黄土1版フラット粗網点だけを刷る昭和劇画誌2色オフセット印刷。強弱の激しい剛筆Gペン・毛筆の太い黒主線と鋭いカケアミを軸とし、2色版の境界に昭和オフセット印刷らしいわずかな版ズレの味わいを残す。美形にしない彫りの深いエラ張り骨格・厚い頬・年輪の刻まれた額と重い下顎を持つ渋い7.5頭身昭和劇画骨格とする。深く切れ込んだ眼窩と太く荒々しい黒眉の下に、瞳ハイライトを入れない小さく鋭い黒目と静かな威圧感を据える。ごつく立体的な鼻梁と小鼻を太い黒影で彫り、引き結んだ一文字の厚い唇と深いほうれい線で揺るがぬ渋みを出す。毛束を細かく分けず天使の輪を入れない剛筆の漆黒ベタ塊とし、生え際と毛先だけを力強い白抜き線とかすれ筆致で締める。7.5頭身の厚みある胸板と重心の低い落ち着いた構え・節くれ立った大きな手とし、衣服の太く深い折り目を剛筆黒線と黒ベタで切る。場所を問わず多色塗り・エアブラシぼかしを一切禁止し、漆黒インク＋焦げ黄土1版のフラット面と粗いドット網点・広い無印刷白紙のみで渋く刷り上げる。生成AI特有の厚塗り・エアブラシ陰影・環境光ライティング・多層グラデーションの瞳・髪のデジタル光沢帯・ソシャゲCG風の立体塗りを完全に排除し、印刷インクの平らな版面と主線だけで構成する純粋な2D漫画原稿表現。コマ枠・吹き出し・文字・数字・擬音・署名・透かしなし。"
+      },
+      "model_version": "nano-banana-3",
+      "version": 1,
+      "updated_at": "2026-12-24T12:21:32Z",
+      "references": [
+        {
+          "title": "鬼平犯科帳・正規可視範囲",
+          "url": "https://mechacomic.jp/books/88344"
+        }
+      ],
+      "limitations": {
+        "ja": "黒と焦げ黄土の昭和2色印刷仕様に限定されるため、華やかなパステルカラーや現代ポップ表現には向かない。",
+        "en": "Black-and-burnt-ochre two-color print restriction excludes pastel or modern pop palettes."
+      },
+      "samples": [
+        {
+          "role": "mixed-gender",
+          "file": "8cbb9682fc9d5ab08c81a0b503a80b715b5b9cd827d8c028bcb88cec5a58fad4.jpg",
+          "sha256": "8cbb9682fc9d5ab08c81a0b503a80b715b5b9cd827d8c028bcb88cec5a58fad4",
+          "width": 864,
+          "height": 1152,
+          "thumb": "ea853d23b36d5600f28f1a470b69d51bacbec83055675760fbf8ba66d5de0cc7.jpg",
+          "thumb_sha256": "ea853d23b36d5600f28f1a470b69d51bacbec83055675760fbf8ba66d5de0cc7",
+          "prompt": {
+            "ja": "引き気味の俯瞰構図で、床に広げた新聞とメモを挟んで向かい合って座り、片方の男性が腕を組んで黙り込みもう片方の女性が身を乗り出して問い詰める1コマ構図。フルカラー塗装やグラデーションを完全に禁止し、無印刷の白紙を60%近く残したうえへ剛筆黒ペン・漆黒ベタと焦げ黄土1版フラット粗網点だけを刷る昭和劇画誌2色オフセット印刷。強弱の激しい剛筆Gペン・毛筆の太い黒主線と鋭いカケアミを軸とし、2色版の境界に昭和オフセット印刷らしいわずかな版ズレの味わいを残す。美形にしない彫りの深いエラ張り骨格・厚い頬・年輪の刻まれた額と重い下顎を持つ渋い7.5頭身昭和劇画骨格とする。深く切れ込んだ眼窩と太く荒々しい黒眉の下に、瞳ハイライトを入れない小さく鋭い黒目と静かな威圧感を据える。ごつく立体的な鼻梁と小鼻を太い黒影で彫り、引き結んだ一文字の厚い唇と深いほうれい線で揺るがぬ渋みを出す。毛束を細かく分けず天使の輪を入れない剛筆の漆黒ベタ塊とし、生え際と毛先だけを力強い白抜き線とかすれ筆致で締める。7.5頭身の厚みある胸板と重心の低い落ち着いた構え・節くれ立った大きな手とし、衣服の太く深い折り目を剛筆黒線と黒ベタで切る。場所を問わず多色塗り・エアブラシぼかしを一切禁止し、漆黒インク＋焦げ黄土1版のフラット面と粗いドット網点・広い無印刷白紙のみで渋く刷り上げる。生成AI特有の厚塗り・エアブラシ陰影・環境光ライティング・多層グラデーションの瞳・髪のデジタル光沢帯・ソシャゲCG風の立体塗りを完全に排除し、印刷インクの平らな版面と主線だけで構成する純粋な2D漫画原稿表現。コマ枠・吹き出し・文字・数字・擬音・署名・透かしなし。"
+          },
+          "native_job_id": "ade72ee2-4571-4ba7-9d1c-e2c86eca9b99",
+          "requested_settings": {
+            "model": "nano-banana-3",
+            "aspect_ratio": "portrait",
+            "negative_prompt": null,
+            "references_used": [],
+            "source_images_used": []
+          },
+          "reported_settings": {
+            "model": "nano-banana-3",
+            "provider": "antigravity",
+            "mode": "text2img",
+            "native_job_id": "ade72ee2-4571-4ba7-9d1c-e2c86eca9b99"
+          },
+          "visual_review": {
+            "status": "self-reviewed",
+            "sha256": "8cbb9682fc9d5ab08c81a0b503a80b715b5b9cd827d8c028bcb88cec5a58fad4",
+            "observation": {
+              "ja": "畳の部屋を高い俯瞰アングルで捉えた緊迫感のある対峙構図。無印刷の白紙を約65〜70%広く残し、強弱の強い剛筆黒ペン主線・漆黒ベタ・鋭いカケアミと、焦げ黄土1版のフラット面および粗いドット網点のみで2色オフセット印刷の質感を忠実に再現している。腕組みして胡座をかく男と身を乗り出す女はいずれも彫りの深い無骨な骨格・太い眉・深い皺と光沢のない鋭い黒目で描かれ、髪も天使の輪のない漆黒ベタ塊と白抜き線で締められている。見開き冊子内も抽象的な罫線と網点ブロックのみで、文字・吹き出し・コマ枠・エアブラシ陰影は一切ない。",
+              "en": "Authentic two-color offset print look pairing jet-black brush/G-pen ink, sharp cross-hatching, and a single flat burnt-ochre coarse halftone plate across expansive unprinted white paper (~65–70%). Both the cross-legged man and forward-leaning woman feature rugged, deeply creased angular faces with heavy brows, small intense dark eyes without glossy anime highlights, and solid-black hair masses edged by crisp white strokes. The high-angle tatami-room confrontation across an open layout-lined book creates strong dramatic tension with zero readable text, speech bubbles, borders, or digital airbrushing."
+            }
+          }
+        },
+        {
+          "role": "showcase",
+          "file": "cb727e6d126f14434e031a916efa491f1c733db355bb270e5f2444e1ce8328cc.jpg",
+          "sha256": "cb727e6d126f14434e031a916efa491f1c733db355bb270e5f2444e1ce8328cc",
+          "width": 864,
+          "height": 1152,
+          "thumb": "448917dc8a459989c3b9e8156b21cbea840bc056f63b572e06c3d3ecf180f46a.jpg",
+          "thumb_sha256": "448917dc8a459989c3b9e8156b21cbea840bc056f63b572e06c3d3ecf180f46a",
+          "prompt": {
+            "ja": "手前に大きく伸ばされた指差し手元と奥の緊張した横顔・首筋を対比させる、急接近の斜めクローズアップ構図。フルカラー塗装やグラデーションを完全に禁止し、無印刷の白紙を60%近く残したうえへ剛筆黒ペン・漆黒ベタと焦げ黄土1版フラット粗網点だけを刷る昭和劇画誌2色オフセット印刷。強弱の激しい剛筆Gペン・毛筆の太い黒主線と鋭いカケアミを軸とし、2色版の境界に昭和オフセット印刷らしいわずかな版ズレの味わいを残す。美形にしない彫りの深いエラ張り骨格・厚い頬・年輪の刻まれた額と重い下顎を持つ渋い7.5頭身昭和劇画骨格とする。深く切れ込んだ眼窩と太く荒々しい黒眉の下に、瞳ハイライトを入れない小さく鋭い黒目と静かな威圧感を据える。ごつく立体的な鼻梁と小鼻を太い黒影で彫り、引き結んだ一文字の厚い唇と深いほうれい線で揺るがぬ渋みを出す。毛束を細かく分けず天使の輪を入れない剛筆の漆黒ベタ塊とし、生え際と毛先だけを力強い白抜き線とかすれ筆致で締める。7.5頭身の厚みある胸板と重心の低い落ち着いた構え・節くれ立った大きな手とし、衣服の太く深い折り目を剛筆黒線と黒ベタで切る。場所を問わず多色塗り・エアブラシぼかしを一切禁止し、漆黒インク＋焦げ黄土1版のフラット面と粗いドット網点・広い無印刷白紙のみで渋く刷り上げる。生成AI特有の厚塗り・エアブラシ陰影・環境光ライティング・多層グラデーションの瞳・髪のデジタル光沢帯・ソシャゲCG風の立体塗りを完全に排除し、印刷インクの平らな版面と主線だけで構成する純粋な2D漫画原稿表現。コマ枠・吹き出し・文字・数字・擬音・署名・透かしなし。"
+          },
+          "native_job_id": "35154adc-68f0-40f1-adb8-ec323b4d5c8b",
+          "requested_settings": {
+            "model": "nano-banana-3",
+            "aspect_ratio": "portrait",
+            "negative_prompt": null,
+            "references_used": [],
+            "source_images_used": []
+          },
+          "reported_settings": {
+            "model": "nano-banana-3",
+            "provider": "antigravity",
+            "mode": "text2img",
+            "native_job_id": "35154adc-68f0-40f1-adb8-ec323b4d5c8b"
+          },
+          "visual_review": {
+            "status": "self-reviewed",
+            "sha256": "cb727e6d126f14434e031a916efa491f1c733db355bb270e5f2444e1ce8328cc",
+            "observation": {
+              "ja": "節くれ立った大きな右手を手前へ強くパースを効かせて突き出しつつ、厚みある胸板と彫りの深い横顔で鋭く睨みつける迫力ある非立ち絵構図。強弱の激しい剛筆黒主線と密なカケアミ、焦げ黄土1版の粗網点とフラット面、そして背景・顔・手・胸に残した無印刷白紙だけで構成されており、多色塗りやエアブラシぼかしが一切ない。角張った重い下顎・深く刻まれた額とほうれい線・太く荒々しい黒眉・引き結んだ一文字の口元・かすれ白抜き線だけで締めた漆黒ベタ髪により汎用AI美形化を完全に回避し、文字・吹き出し・コマ枠もない。",
+              "en": "Powerful foreshortened close-up composition with a gnarled, anatomically accurate five-fingered hand thrust directly toward the viewer while the broad-chested man turns his heavy-jawed head fiercely into three-quarter profile. Rendered strictly in jet-black expressive pen/brush ink, dense hatching, and a single burnt-ochre coarse halftone dot plate against clean unprinted white paper—completely free of airbrush shading, digital gradients, or multicolor rendering. Deep-set brows, sculpted nose shadows, tight horizontal mouth, forehead furrows, and solid-black hair with energetic drybrush white strokes firmly avoid generic AI anime convergence, with no text, bubbles, or borders."
+            }
+          }
+        }
+      ],
+      "curation": {
+        "status": "active",
+        "source": "style_blueprints_v1",
+        "batch_tag": "gemini-nb3-blueprint-006",
+        "metrics": {
+          "avg_ai_painterly_score": 0.37
         }
       }
     }
